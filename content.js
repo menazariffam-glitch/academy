@@ -1,23 +1,250 @@
 /* Casino Academy - course content. Bilingual EN / AR (Egyptian-friendly Arabic, English casino terms kept). */
 window.CONTENT = {
-  version: "1.0.0",
+  version: "1.1.0",
   app: {
     name: { en: "Casino Academy", ar: "أكاديمية الكازينو" },
     tag: { en: "Learn · Practise · Get certified", ar: "اتعلم · اتمرن · خد شهادة" }
   },
   careers: [
-    { en: "Dealer", ar: "ديلر" },
+    { en: "Behaviours & guests", ar: "السلوك والضيوف" },
+    { en: "Games & payouts", ar: "الألعاب والحسابات" },
     { en: "Inspector", ar: "انسبكتور" },
     { en: "Shift manager", ar: "شيفت مانجر" }
   ],
   courses: [
     {
+      id: "behaviour",
+      live: true,
+      glyph: "🤝",
+      minutes: 40,
+      title: { en: "Behaviours & guests", ar: "السلوك والضيوف" },
+      tag: { en: "How we work with each other and with guests", ar: "إزاي بنتعامل مع بعض ومع الضيوف" },
+      desc: {
+        en: "Four short lessons on the floor as it really is: colleagues, guests, the situations that go wrong, and the kinds of guest you meet every shift.",
+        ar: "أربع دروس قصيرة عن الأرض زي ما هي: الزملاء، الضيوف، المواقف اللي بتغلط، وأنواع الضيوف اللي بتقابلهم كل شيفت."
+      },
+      lessons: [
+        {
+          id: "b1",
+          minutes: 9,
+          title: { en: "Dealing with colleagues", ar: "التعامل مع الزملاء" },
+          body: [
+            { t: "p", en: "The floor runs on two things: the procedure, and the way the team talks to each other. A dealer who is right but loud breaks more tables than a dealer who is wrong and quiet.", ar: "الأرض ماشية على حاجتين: الإجراء، وطريقة كلام الفريق مع بعضه. الديلر اللي عنده حق بس صوته عالي بيكسر طاولات أكتر من الديلر اللي غلط وساكت." },
+            { t: "h", en: "With your inspector", ar: "مع الانسبكتور" },
+            { t: "ul", en: [
+              "On the floor the inspector's word is final. You can disagree, but not at the table and not in front of a guest.",
+              "If you think a call was wrong, say it quietly after the hand, or in the break room. Never across the table.",
+              "When the inspector corrects you, take it, fix it, and keep the game moving. Nothing is gained by explaining yourself while guests are waiting.",
+              "If the inspector is wrong and it costs money, it still goes through him. You report, he decides."
+            ], ar: [
+              "على الأرض كلمة الانسبكتور هي الأخيرة. ممكن تختلف، بس مش على الطاولة ومش قدام ضيف.",
+              "لو شايف إن القرار غلط، قولها بهدوء بعد الإيد، أو في غرفة البريك. عمرك ما تقولها على الطاولة.",
+              "لما الانسبكتور يصححلك، خدها وظبطها وكمّل اللعب. مفيش مكسب إنك تشرح نفسك والضيوف مستنيين.",
+              "لو الانسبكتور غلط والغلط بيكلّف فلوس، برضه بيمشي من خلاله. انت تبلّغ وهو يقرر."
+            ]},
+            { t: "h", en: "With the dealer beside you", ar: "مع الديلر اللي جنبك" },
+            { t: "ul", en: [
+              "A handover is counted out loud by both of you. No side comments, no \"later\", no \"it was fine when I left\".",
+              "You do not leave the table until your relief is standing next to you and has taken the float.",
+              "Coming back late from your break pushes the whole rotation, not just you.",
+              "If a new dealer is making a mistake, correct him quietly and away from the guests. Never correct him out loud at the table to look sharp.",
+              "You never hide a colleague's payout error. Covering for a mistake is the real betrayal; reporting it early is the help."
+            ], ar: [
+              "التسليم بيتعد بصوت الاتنين. مفيش تعليقات جانبية، ولا \"بعدين\"، ولا \"كان مظبوط وأنا ماشي\".",
+              "مش بتسيب الطاولة غير لما اللي بيستلم يقف جنبك وياخد الفلوت.",
+              "التأخير في الرجوع من البريك بيأخر الدور كله، مش انت بس.",
+              "لو ديلر جديد بيغلط، صححله بهدوء وبعيد عن الضيوف. عمرك ما تصححله بصوت عالي على الطاولة عشان تبان شاطر.",
+              "عمرك ما تخبي غلطة دفع لزميلك. التغطية على الغلطة هي الخيانة الحقيقية؛ التبليغ بدري هو المساعدة."
+            ]},
+            { t: "p", en: "Tokes are shared by the house system, not by argument. If you think your share is wrong, you ask the inspector after the shift, not on the floor and not in front of the guest who tipped.", ar: "التووك بتتقسم بنظام البيت، مش بالجدال. لو شايف إن نصيبك غلط، بتسأل الانسبكتور بعد الشيفت، مش على الأرض ومش قدام الضيف اللي دفع." }
+          ],
+          quiz: [
+            { q: { en: "The inspector gives you a call you think is wrong, in the middle of a busy hand. What do you do?", ar: "الانسبكتور أدّى قرار شايف إنه غلط، في نص إيد فيها زحمة. تعمل إيه؟" },
+              o: [{ en: "Say it now, the guests can see you were right", ar: "تقولها دلوقتي، الضيوف يشوفوا إنك كنت صح" }, { en: "Do it, keep the game moving, and raise it quietly afterwards", ar: "تنفذ وكمّل اللعب، وتتكلم فيه بهدوء بعدين" }, { en: "Do it, then tell the guests the inspector was wrong", ar: "تنفذ وبعدين تقول للضيوف إن الانسبكتور غلط" }, { en: "Refuse until he changes the call", ar: "ترفض لحد ما يغيّر القرار" }], a: 1,
+              why: { en: "The floor takes the inspector's call; disagreements go to him privately after the hand, never in front of guests.", ar: "الأرض بتمشي بقرار الانسبكتور؛ الخلاف بيتقال له لوحده بعد الإيد، مش قدام الضيوف." } },
+            { q: { en: "Your relief has not arrived and your break is due. What do you do?", ar: "اللي بيستلمك لسه مجاش ووقت البريك بتاعك جه. تعمل إيه؟" },
+              o: [{ en: "Leave, the inspector can watch the table", ar: "تمشي، الانسبكتور يقدر يراقب الطاولة" }, { en: "Call the inspector, but stay at the table until someone is beside you", ar: "تندّي الانسبكتور، بس تفضل على الطاولة لحد ما حد يقف جنبك" }, { en: "Close the table and go", ar: "تقفل الطاولة وتمشي" }, { en: "Ask a guest to wait", ar: "تطلب من ضيف يستنى" }], a: 1,
+              why: { en: "You never leave a live float and a live game unattended; you call and wait.", ar: "عمرك ما تسيب فلوت ولعب شغال من غير حد؛ بتندّي وتستنى." } },
+            { q: { en: "You realise you paid a 700 payout as 7,000 an hour ago. What do you do?", ar: "اكتشفت إنك دفعت 700 وطلعت 7000 من ساعة. تعمل إيه؟" },
+              o: [{ en: "Say nothing and hope the count balances", ar: "متقولش حاجة وتتمنى العدّ يظبط" }, { en: "Tell the inspector now, yourself", ar: "تقول للانسبكتور دلوقتي، بنفسك" }, { en: "Ask a colleague to cover it", ar: "تطلب من زميل يغطيها" }, { en: "Wait until the end of the shift", ar: "تستنى آخر الشيفت" }], a: 1,
+              why: { en: "A difference you declare yourself is a procedure; one found later is a suspicion. Say it early, in your own words.", ar: "الفرق اللي بتعلنه بنفسك إجراء؛ اللي بيتكشف بعدين شبهة. قولها بدري وبكلامك." } },
+            { q: { en: "A new dealer next to you is paying outside bets in the wrong chips. What do you do?", ar: "ديلر جديد جنبك بيدفع الرهانات الخارجية بشيبس غلط. تعمل إيه؟" },
+              o: [{ en: "Correct him loudly so the guests see you know", ar: "تصححله بصوت عالي عشان الضيوف يشوفوا إنك فاهم" }, { en: "Say nothing, it is not your table", ar: "متقولش حاجة، مش طاولتك" }, { en: "Correct him quietly, away from the guests", ar: "تصححله بهدوء وبعيد عن الضيوف" }, { en: "Tell the guests he is new", ar: "تقول للضيوف إنه جديد" }], a: 2,
+              why: { en: "You help a colleague without shaming him in front of a guest; the guest never needs to see the team correcting itself.", ar: "بتساعد زميلك من غير ما تحرجه قدام ضيف؛ الضيف مش محتاج يشوف الفريق بيصحح نفسه." } }
+          ]
+        },
+        {
+          id: "b2",
+          minutes: 10,
+          title: { en: "Dealing with guests", ar: "التعامل مع الضيوف" },
+          body: [
+            { t: "p", en: "A guest decides what kind of night he is having in the first few seconds: whether you looked at him, whether you said hello, whether he understood where to put his chips. The spin is the last thing he remembers.", ar: "الضيف بيقرر ليلته عاملة إزاي في أول ثواني: بصيتله ولا لأ، سلّمت عليه ولا لأ، فهم يحط شيبسه فين ولا لأ. اللفة آخر حاجة بيفتكرها." },
+            { t: "h", en: "The first minute", ar: "أول دقيقة" },
+            { t: "ul", en: [
+              "Greet before he sits: \"Good evening, welcome.\" Eye contact, not the wheel.",
+              "A new player gets the table explained in one short sentence: the minimum, where the numbers are, when bets close.",
+              "A regular wants to be recognised and to be served fast. \"Welcome back\" and his usual spot does more than any explanation.",
+              "Never say \"I don't know\". Say \"one moment, let me check for you\" and go to the inspector."
+            ], ar: [
+              "سلّم قبل ما يقعد: \"مساء الخير، أهلاً بيك.\" عينك في عينه، مش على العجلة.",
+              "اللاعب الجديد بتشرحله الطاولة في جملة قصيرة: الحد الأدنى، الأرقام فين، الرهانات بتقفل امتى.",
+              "الزبون الدايم عايز يتعرف ويتخدم بسرعة. \"أهلاً بيك تاني\" ومكانه المعتاد بيعملوا أكتر من أي شرح.",
+              "عمرك ما تقول \"مش عارف\". قول \"لحظة أتأكدلك\" وروح للانسبكتور."
+            ]},
+            { t: "h", en: "Money, chips and hands", ar: "الفلوس والشيبس والإيد" },
+            { t: "ul", en: [
+              "Chips go to his hand area, counted in front of him. You never drop them in a pile.",
+              "You never count a guest's money for him, and you never take cash from his hand. Cash goes through the inspector or the box.",
+              "A guest's chips are his. You move bets only when the procedure says so, and you say what you are doing before you touch anything."
+            ], ar: [
+              "الشيبس بتروح لمكان إيده، وبتتعد قدامه. عمرك ما ترميها كوم.",
+              "عمرك ما تعد فلوس الضيف بدله، وعمرك ما تاخد كاش من إيده. الكاش بيمشي عن طريق الانسبكتور أو البوكس.",
+              "شيبس الضيف بتاعته. بتحرك الرهانات بس لما الإجراء يقول، وبتقول بتعمل إيه قبل ما تلمس حاجة."
+            ]},
+            { t: "h", en: "Winning and losing", ar: "الكسب والخسارة" },
+            { t: "ul", en: [
+              "Pay a winner the way you would want to be paid: counted, announced, placed beside the bet.",
+              "When a guest loses, do not console him with \"bad luck\" and do not explain why he lost. A quiet \"hard luck, sir\" and the next spin is enough.",
+              "Never celebrate loudly at a table where the neighbour just lost.",
+              "When a guest asks you to bend a rule — a bet after \"no more bets\", a bet for a friend who is not there, a phone call at the table — refuse politely, give the reason in one line, and offer what you can do instead."
+            ], ar: [
+              "ادفع للكسبان زي ما تحب حد يدفعلك: معدود، ومعلن، وجنب الرهان.",
+              "لما الضيف يخسر، متواسيهوش بـ\"حظ أوحش\" ومتشرحلوش ليه خسر. \"حظ أوحش يا فندم\" بهدوء واللفة اللي بعدها كفاية.",
+              "عمرك ما تحتفل بصوت عالي على طاولة جارك فيها خسر.",
+              "لما الضيف يطلب تكسير قاعدة — رهان بعد \"no more bets\"، رهان لصاحبه اللي مش موجود، تليفون على الطاولة — ارفض بأدب، ادي السبب في سطر، واعرض اللي تقدر تعمله بدالها."
+            ]},
+            { t: "p", en: "Names and titles: \"فندم\", \"كابتن\", \"باشا\" — read the guest and use what fits him, not what you use for everyone. Over-familiarity with a stranger is as bad as coldness with a regular.", ar: "الألقاب: \"فندم\"، \"كابتن\"، \"باشا\" — اقرا الضيف واستخدم اللي يناسبه، مش اللي بتقوله لكل الناس. التقرب الزيادة من غريب زي الجفاء مع زبون دايم." }
+          ],
+          quiz: [
+            { q: { en: "A guest sits down for the first time and puts chips in the middle of the layout. What is the right move?", ar: "ضيف قعد أول مرة وحط شيبس في نص اللاي أوت. الصح إيه؟" },
+              o: [{ en: "Take the chips and place the bet for him silently", ar: "تاخد الشيبس وتحط الرهان عنه في صمت" }, { en: "Explain in one short sentence where bets go, then help him place it", ar: "تشرحله في جملة قصيرة الرهان بيتحط فين، وبعدين تساعده يحطه" }, { en: "Tell him to read the sign", ar: "تقوله يقرا اللوحة" }, { en: "Call the inspector and stop the game", ar: "تندّي الانسبكتور وتوقف اللعب" }], a: 1,
+              why: { en: "A new guest needs one clear sentence and a hand, not a correction and not silence.", ar: "الضيف الجديد محتاج جملة واضحة وإيد تساعد، مش تصحيح ولا سكوت." } },
+            { q: { en: "A guest loses a big bet and is clearly upset. What do you say?", ar: "ضيف خسر رهان كبير وواضح إنه متضايق. تقول إيه؟" },
+              o: [{ en: "\"You should have bet on red, I told you\"", ar: "\"كان لازم تلعب على الأحمر، أنا قلتلك\"" }, { en: "Nothing at all, look away", ar: "ولا حاجة، تبص في حاجة تانية" }, { en: "\"Hard luck, sir\" quietly, and keep the game moving", ar: "\"حظ أوحش يا فندم\" بهدوء، وكمّل اللعب" }, { en: "Explain the odds so he understands he was wrong", ar: "تشرحله الاحتمالات عشان يفهم إنه كان غلط" }], a: 2,
+              why: { en: "Short, quiet sympathy and a moving game; no lectures and no advice after a loss.", ar: "تعاطف قصير وهادي ولعب ماشي؛ مفيش محاضرات ولا نصائح بعد الخسارة." } },
+            { q: { en: "A guest asks you to put a bet down for his friend who has gone to the cashier. What do you do?", ar: "ضيف بيطلب منك تحط رهان لصاحبه اللي راح الكاشير. تعمل إيه؟" },
+              o: [{ en: "Place it, the friend is a regular", ar: "تحطه، صاحبه زبون دايم" }, { en: "Refuse politely and explain the bet has to come from the player himself", ar: "ترفض بأدب وتشرح إن الرهان لازم ييجي من اللاعب نفسه" }, { en: "Place it and take the chips from the guest", ar: "تحطه وتاخد الشيبس من الضيف" }, { en: "Ask the other guests to decide", ar: "تسأل باقي الضيوف يقرروا" }], a: 1,
+              why: { en: "A bet belongs to the person who placed it, in person; a polite refusal with the reason keeps both guests calm.", ar: "الرهان للي حطه بنفسه؛ رفض بأدب مع السبب بيحافظ على الضيفين." } },
+            { q: { en: "A guest asks you something you do not know, about another table's limits. What do you say?", ar: "ضيف بيسألك عن حاجة مش عارفها، عن حدود طاولة تانية. تقول إيه؟" },
+              o: [{ en: "\"I don't know\" and turn away", ar: "\"مش عارف\" وتلف وشك" }, { en: "Guess a number so he is not kept waiting", ar: "تخمّن رقم عشان ميتأخرش" }, { en: "\"One moment, let me check for you\" and ask the inspector", ar: "\"لحظة أتأكدلك\" وتسأل الانسبكتور" }, { en: "Send him to the cashier", ar: "تبعتله الكاشير" }], a: 2,
+              why: { en: "Never guess and never brush a guest off; check and come back with the right answer.", ar: "عمرك ما تخمّن وعمرك ما تتخلص من الضيف؛ اتأكد وارجعله بالإجابة الصح." } }
+          ]
+        },
+        {
+          id: "b3",
+          minutes: 11,
+          title: { en: "Situations and problems", ar: "المواقف والمشاكل" },
+          body: [
+            { t: "p", en: "Every problem on the floor has the same first move: stop, say nothing you cannot take back, and get the inspector. The dealer who fixes a problem alone usually makes a second one.", ar: "كل مشكلة على الأرض أول حركة فيها واحدة: وقّف، متقولش حاجة مش هتقدر ترجع فيها، وندّي الانسبكتور. الديلر اللي بيصلّح المشكلة لوحده عادة بيعمل مشكلة تانية." },
+            { t: "h", en: "A bet in dispute", ar: "رهان عليه خلاف" },
+            { t: "ul", en: [
+              "Freeze. Do not pay, do not clear, do not move the chips.",
+              "Say once: \"one moment, I am calling the inspector.\" Then stop talking about it.",
+              "You never argue with a guest and you never pay to end the conversation.",
+              "Keep the other players playing while the inspector handles it."
+            ], ar: [
+              "وقّف. متدفعش، متشيلش، متحركش الشيبس.",
+              "قول مرة واحدة: \"لحظة، هنادي الانسبكتور.\" وبعدها بلاش كلام في الموضوع.",
+              "عمرك ما تجادل ضيف وعمرك ما تدفع عشان تقفل الكلام.",
+              "خلّي باقي اللاعبين بيلعبوا والانسبكتور بيتصرف."
+            ]},
+            { t: "h", en: "A guest who is losing control", ar: "ضيف فقد السيطرة" },
+            { t: "ul", en: [
+              "Lower your voice when his rises. Never match volume.",
+              "Do not touch him, do not point at him, do not smile at him.",
+              "Call the inspector early — before it becomes a scene, not after.",
+              "A guest who has had too much: do not serve more, do not comment, do not joke about it with the table."
+            ], ar: [
+              "وطّي صوتك لما صوته يعلى. عمرك ما تباريه في الصوت.",
+              "متلمسوش، متأوشرش عليه، متبتسمش في وشه.",
+              "اندّي الانسبكتور بدري — قبل ما تبقى مشهد، مش بعدها.",
+              "الضيف اللي شرب زيادة: متخدمهوش تاني، متعلّقش، ومتهزرش مع الطاولة في الموضوع."
+            ]},
+            { t: "h", en: "When the equipment goes wrong", ar: "لما المعدة تبوظ" },
+            { t: "ul", en: [
+              "Ball out of the wheel, a wheel that slows or a damaged chip: stop the game, call the inspector, do not improvise a rule.",
+              "A guest who reaches across the layout: \"let me do that for you, sir\" — you take the action, not his hand.",
+              "Lost property goes to the inspector immediately, in front of the guest who found it.",
+              "A mistake at the table next to you is not your conversation. You do not discuss it at your table, in front of guests."
+            ], ar: [
+              "الكورة تطلع من العجلة، أو العجلة تهدى، أو شيب يتكسر: وقّف اللعب، اندّي الانسبكتور، ومتخترعش قاعدة.",
+              "الضيف اللي بيمد إيده على اللاي أوت: \"أنا هعملك ده يا فندم\" — انت اللي بتعمل الحركة، مش إيده.",
+              "الحاجة الضايعة بتروح للانسبكتور على طول، وقدام الضيف اللي لاقاها.",
+              "الغلط على الطاولة اللي جنبك مش موضوعك. مش بتتكلم فيه على طاولتك ولا قدام ضيوف."
+            ]},
+            { t: "p", en: "The rule under all of them: you are never the last word. The house has an inspector, a manager and a camera. Your job in a problem is to be the calm, clear first step, not the judge.", ar: "القاعدة اللي تحت كل ده: انت عمرك ما بتبقى آخر كلمة. البيت فيه انسبكتور ومانجر وكاميرا. شغلك في أي مشكلة إنك تبقى أول خطوة هادية وواضحة، مش القاضي." }
+          ],
+          quiz: [
+            { q: { en: "A guest swears he had 200 on 17 and you cleared it as a loser. What do you do first?", ar: "ضيف بيقسم إنه كان حاطط 200 على 17 وانت شيلته خسران. أول حاجة تعملها إيه؟" },
+              o: [{ en: "Pay him, it is only 200", ar: "تدفعله، ماهو 200 بس" }, { en: "Freeze the table, say you are calling the inspector, and stop arguing", ar: "توقف الطاولة، تقول إنك بتندّي الانسبكتور، وتبطل جدال" }, { en: "Explain loudly how the layout works", ar: "تشرح بصوت عالي اللاي أوت شغال إزاي" }, { en: "Ask the other guests what they saw", ar: "تسأل باقي الضيوف شافوا إيه" }], a: 1,
+              why: { en: "A disputed bet is never settled by the dealer: freeze, call, and let the inspector and the camera decide.", ar: "الرهان اللي عليه خلاف عمره ما بيتحسم من الديلر: وقّف، اندّي، وسيب الانسبكتور والكاميرا يقرروا." } },
+            { q: { en: "A guest is shouting at you about a loss and his voice is rising. What do you do?", ar: "ضيف بيزعق عليك بسبب خسارة وصوته بيعلى. تعمل إيه؟" },
+              o: [{ en: "Raise your voice so he knows you are serious", ar: "تعلّي صوتك عشان يعرف إنك جاد" }, { en: "Lower your voice, do not argue, and call the inspector", ar: "توطّي صوتك، متجادلش، واندّي الانسبكتور" }, { en: "Laugh it off with the table", ar: "تضحك عليها مع الطاولة" }, { en: "Walk away from the table", ar: "تسيب الطاولة وتمشي" }], a: 1,
+              why: { en: "Calm is the only thing that lowers a scene, and the inspector needs to be in it before it grows.", ar: "الهدوء هو الحاجة الوحيدة اللي بتهدي الموقف، والانسبكتور لازم يبقى موجود قبل ما يكبر." } },
+            { q: { en: "The ball jumps out of the wheel and lands on the floor. What do you do?", ar: "الكورة طلعت من العجلة ووقعت على الأرض. تعمل إيه؟" },
+              o: [{ en: "Use the last number as the result", ar: "تستخدم آخر رقم كنت فيه كنتيجة" }, { en: "Re-spin immediately, nobody lost anything", ar: "تعيد اللف على طول، محدش خسر حاجة" }, { en: "Stop the game and call the inspector", ar: "توقف اللعب وتندّي الانسبكتور" }, { en: "Ask the guests to vote on the number", ar: "تسأل الضيوف يصوتوا على الرقم" }], a: 2,
+              why: { en: "A no-spin is not a result; the game stops and the inspector decides how it is handled.", ar: "اللفة الباطلة مش نتيجة؛ اللعب بيقف والانسبكتور بيقرر." } },
+            { q: { en: "A guest puts his hand across the layout to move his own chips mid-spin. What do you do?", ar: "ضيف مد إيده على اللاي أوت عشان يحرك شيبسه في نص اللفة. تعمل إيه؟" },
+              o: [{ en: "Slap his hand away", ar: "تزق إيده" }, { en: "\"Let me do that for you, sir\" — you take the action", ar: "\"أنا هعملك ده يا فندم\" — انت اللي بتعمل الحركة" }, { en: "Say nothing and let him move them", ar: "متقولش حاجة وسيبه يحركهم" }, { en: "Close the table for the night", ar: "تقفل الطاولة لآخر الليل" }], a: 1,
+              why: { en: "You never touch a guest, and you never let chips move after the call; you take over the action politely.", ar: "عمرك ما تلمس ضيف، وعمرك ما تسيب شيبس تتحرك بعد النداء؛ بتاخد الحركة بأدب." } }
+          ]
+        },
+        {
+          id: "b4",
+          minutes: 10,
+          title: { en: "Types of guests and their natures", ar: "أنواع الضيوف وطبائعهم" },
+          body: [
+            { t: "p", en: "There is no such thing as a difficult guest, only a guest you have not read yet. The same words work on one and fail on another, and reading which one is in front of you is the skill.", ar: "مفيش حاجة اسمها ضيف صعب، فيه ضيف لسه ما قريتوش. نفس الكلام بيظبط مع واحد وبيفشل مع التاني، ومهارتك إنك تقرا مين اللي قدامك." },
+            { t: "table", head: [{ en: "The guest", ar: "الضيف" }, { en: "What he wants", ar: "عايز إيه" }, { en: "What works", ar: "اللي بيظبط معاه" }], rows: [
+              [{ en: "First timer", ar: "أول مرة" }, { en: "To not look lost", ar: "ميبانش تايه" }, { en: "One clear sentence, a hand with the chips, no rush", ar: "جملة واضحة، إيد بتساعده، ومن غير استعجال" }],
+              [{ en: "Regular", ar: "زبون دايم" }, { en: "Recognition and speed", ar: "إنه يتعرف ويتخدم بسرعة" }, { en: "His name if the house allows it, his usual spot, no long talk", ar: "اسمه لو البيت بيسمح، مكانه المعتاد، ومن غير كلام كتير" }],
+              [{ en: "Big player", ar: "لاعب كبير" }, { en: "Precision and discretion", ar: "دقة وخصوصية" }, { en: "Exact payouts, no chat, the inspector for anything above your limits", ar: "دفع مظبوط، من غير دردشة، والانسبكتور لأي حاجة فوق حدودك" }],
+              [{ en: "The nervous one", ar: "القلقان" }, { en: "To feel safe with small money", ar: "يحس بالأمان بفلوس صغيرة" }, { en: "Slow down, confirm his bets, never push him to bet more", ar: "اتمهّل، أكّد رهاناته، ومتزقّهوش يلعب أكتر" }],
+              [{ en: "The one who knows everything", ar: "اللي فاهم في كل حاجة" }, { en: "To be right", ar: "يكون هو الصح" }, { en: "If he is right, fix it and thank him; if he is wrong, say it once, then the inspector", ar: "لو معاه حق ظبطها واشكره؛ لو غلط قولها مرة، وبعدها الانسبكتور" }],
+              [{ en: "The one who is here for company", ar: "اللي جاي يتسلّى" }, { en: "Someone to talk to", ar: "حد يتكلم معاه" }, { en: "Warm, short answers, and keep the table moving", ar: "رد دافي وقصير، وخلّي الطاولة ماشية" }],
+              [{ en: "The one who has had too much", ar: "اللي شرب زيادة" }, { en: "Another drink", ar: "كمان كاس" }, { en: "No more service, no comment, the inspector early", ar: "مفيش خدمة زيادة، مفيش تعليق، والانسبكتور بدري" }]
+            ]},
+            { t: "h", en: "Reading a table, not a person", ar: "تقرا الطاولة، مش شخص" },
+            { t: "ul", en: [
+              "In a group, one person usually decides for the rest. Address the table, but watch the one the others look at.",
+              "A guest who wants to be your friend is still a guest: friendly, never personal. No phone numbers, no meeting outside, no private conversations about your life.",
+              "A guest who tips you is not buying a different rule. The rule does not change with the tip.",
+              "Silence is a tool. A guest who is winning does not need your commentary; a guest who is losing does not need your analysis."
+            ], ar: [
+              "في أي مجموعة، عادة واحد بيقرر عن الباقي. اتكلم مع الطاولة، بس راقب اللي الناس بتبصله.",
+              "الضيف اللي عايز يبقى صاحبك برضه ضيف: ودود، مش شخصي. مفيش أرقام تليفون، مفيش مقابلات بره، مفيش كلام عن حياتك.",
+              "الضيف اللي بيديك تووك مش بيشتري قاعدة تانية. القاعدة مش بتتغير بالتووك.",
+              "السكوت أداة. الضيف اللي بيكسب مش محتاج تعليقك، واللي بيخسر مش محتاج تحليلك."
+            ]},
+            { t: "p", en: "And the one rule above all of them: the guest remembers how you made him feel, not whether he won. He comes back for the way he was treated on the night he lost.", ar: "والقاعدة اللي فوق كل ده: الضيف بيفتكر إحساسه معاك، مش إذا كان كسب. بيرجع بسبب طريقة معاملته في الليلة اللي خسر فيها." }
+          ],
+          quiz: [
+            { q: { en: "A nervous guest keeps asking whether his bet is placed correctly. What do you do?", ar: "ضيف قلقان بيسأل كل شوية إذا كان رهانه متحط صح. تعمل إيه؟" },
+              o: [{ en: "Tell him to relax, it is only a game", ar: "تقوله اهدى، دي لعبة بس" }, { en: "Confirm each bet calmly, and never push him to bet more", ar: "تأكدله كل رهان بهدوء، ومتزقّهوش يلعب أكتر" }, { en: "Ignore him and serve the faster players", ar: "تتجاهله وتخدم اللاعبين الأسرع" }, { en: "Ask the inspector to move him", ar: "تطلب من الانسبكتور ينقله" }], a: 1,
+              why: { en: "The nervous guest needs confirmation, not advice, and never pressure to raise his bet.", ar: "الضيف القلقان محتاج تأكيد، مش نصايح، وعمرك ما تضغط عليه يزوّد رهانه." } },
+            { q: { en: "A guest tells you that you paid him wrong, and he is right. What do you do?", ar: "ضيف بيقولك إنك دفعتله غلط، وهو معاه حق. تعمل إيه؟" },
+              o: [{ en: "Fix it, thank him, and tell the inspector", ar: "تظبطها، تشكره، وتقول للانسبكتور" }, { en: "Fix it quietly so nobody notices", ar: "تظبطها بهدوء من غير ما حد ياخد باله" }, { en: "Explain that he should have said earlier", ar: "تقوله كان لازم يقول بدري" }, { en: "Say the payout was correct", ar: "تقول إن الدفع كان صح" }], a: 0,
+              why: { en: "A correction you own is a procedure; hiding it is a difference found later. Thank him and report it.", ar: "التصحيح اللي بتعلنه إجراء؛ إخفاؤه فرق بيتكشف بعدين. اشكره وبلّغ." } },
+            { q: { en: "A guest has had a lot to drink and asks for another round of chips. What do you do?", ar: "ضيف شرب كتير وبيطلب شيبس تاني. تعمل إيه؟" },
+              o: [{ en: "Serve him, he is an adult", ar: "تخدمه، هو كبير ويعرف" }, { en: "Serve him but joke about it with the table", ar: "تخدمه وتضحك عليها مع الطاولة" }, { en: "Stop, say nothing about his state, and call the inspector", ar: "توقف، متعلّقش على حالته، وتندّي الانسبكتور" }, { en: "Refuse and ask him to leave the casino", ar: "ترفض وتطلب منه يسيب الكازينو" }], a: 2,
+              why: { en: "It is the inspector's call, not yours; you stop serving, you do not comment, and you do not humiliate him.", ar: "القرار للانسبكتور مش ليك؛ بتوقف الخدمة، متعلّقش، ومتحرجوش." } },
+            { q: { en: "A guest keeps chatting with you and asks for your phone number. What do you do?", ar: "ضيف بيفضل يتكلم معاك وبيطلب رقم تليفونك. تعمل إيه؟" },
+              o: [{ en: "Give it, he is a good tipper", ar: "تديله، هو بيدي تووك كويس" }, { en: "Stay friendly, keep it professional, and do not give personal details", ar: "تفضل ودود وتحافظ على الرسمية ومتديش تفاصيل شخصية" }, { en: "Ignore him for the rest of the night", ar: "تتجاهله باقي الليل" }, { en: "Tell him it is against the law", ar: "تقوله إن ده مخالف للقانون" }], a: 1,
+              why: { en: "Friendly is part of the job, personal is not; you decline without making him feel rejected.", ar: "الود جزء من الشغل، الشخصي مش جزء؛ بترفض من غير ما تحسسه بالرفض." } },
+            { q: { en: "A group of guests arrives, and one of them decides for everybody. How do you handle the table?", ar: "مجموعة ضيوف وصلوا، وواحد فيهم بيقرر عن الكل. تتعامل مع الطاولة إزاي؟" },
+              o: [{ en: "Talk only to the one who is deciding", ar: "تكلم بس اللي بيقرر" }, { en: "Talk to the table, and watch the one the others look at", ar: "تكلم الطاولة، وتراقب اللي الناس بتبصله" }, { en: "Ask them to speak one at a time", ar: "تطلب منهم يتكلموا واحد واحد" }, { en: "Call the inspector before they bet", ar: "تندّي الانسبكتور قبل ما يلعبوا" }], a: 1,
+              why: { en: "The whole table is your guest; the leader is where the decisions form.", ar: "الطاولة كلها ضيفك؛ والقائد هو مكان القرار." } }
+          ]
+        }
+      ]
+    },
+    {
       id: "dealer",
       live: true,
       glyph: "🎯",
       minutes: 48,
-      title: { en: "Dealer", ar: "ديلر" },
-      tag: { en: "Core table craft", ar: "أساسيات الطاولة" },
+      title: { en: "Games & payouts", ar: "الألعاب والحسابات" },
+      tag: { en: "Each game, how it is calculated and paid", ar: "كل لعبة وحسابها ودفعها" },
       desc: {
         en: "The wheel and the layout, every payout, chips and change, running a spin, call bets, guest service, handover and security.",
         ar: "العجلة واللاي أوت، كل الحسابات، الشيبس والتغيير، إدارة اللفة، الكول بيتس، خدمة الضيوف، التسليم والأمان."
@@ -249,9 +476,6 @@ window.CONTENT = {
         { q: { en: "At handover you count the float and it is 20 short. What do you do?", ar: "في التسليم عدّيت الفلوت ولقيته ناقص 20. تعمل إيه؟" }, 
           o: [{ en: "Sign and tell the inspector later", ar: "توقّع وتقول للانسبكتور بعدين" }, { en: "Add 20 of your own", ar: "تحط 20 من جيبك" }, { en: "Say it before you sign", ar: "تقولها قبل ما توقّع" }, { en: "Recount until it matches", ar: "تعد تاني لحد ما يظبط" }], a: 2,
           why: { en: "A difference declared before signing is a procedure; after signing it is a suspicion.", ar: "الفرق اللي بتعلنه قبل التوقيع إجراء؛ بعده بيبقى شبهة." } },
-        { q: { en: "Which numbers does the second dozen cover?", ar: "الدستة التانية بتغطي أنهي أرقام؟" },
-          o: [{ en: "1 to 12", ar: "1 لـ 12" }, { en: "13 to 24", ar: "13 لـ 24" }, { en: "25 to 36", ar: "25 لـ 36" }, { en: "0 to 12", ar: "0 لـ 12" }], a: 1,
-          why: { en: "First dozen 1-12, second 13-24, third 25-36. Each pays 2 to 1.", ar: "الأولى 1-12، التانية 13-24، التالتة 25-36. كل واحدة بتدفع 2 إلى 1." } },
         { q: { en: "How many chips is a Voisins du Zéro call?", ar: "الـ Voisins du Zéro كام شيب؟" },
           o: [{ en: "5", ar: "5" }, { en: "6", ar: "6" }, { en: "9", ar: "9" }, { en: "17", ar: "17" }], a: 2,
           why: { en: "Voisins is 9 chips over 17 numbers. Tiers is 6, Orphelins is 5.", ar: "الـ Voisins 9 شيبس على 17 رقم. الـ Tiers 6، والـ Orphelins 5." } },

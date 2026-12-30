@@ -9,9 +9,14 @@ Built for Mina Fam's casino staff. Arabic and English, switchable in the header.
 ## What is in the demo
 
 - **Sign in** with name and password. Roles: admin, manager, employee.
-- **Dealer course**: eight short lessons (wheel and layout, payouts, running a spin, chips and
-  the float, call bets, guest service, handover, security), then a ten-question quiz, pass at
-  8 out of 10.
+- **Behaviours & guests** (first course): four lessons - dealing with colleagues, dealing with
+  guests, situations and problems, types of guests and their natures. Each lesson ends with
+  multiple-choice questions that mark the answer, show the right one and give the reason.
+  The course certificate opens when every lesson is done and at least 80% of the questions
+  are right.
+- **Games & payouts** (second course): eight lessons (wheel and layout, payouts, running a
+  spin, chips and the float, call bets, guest service, handover, security), then a
+  ten-question quiz, pass at 8 out of 10.
 - **Inspector** and **Shift manager**: lesson outlines visible, marked as coming next.
 - **Progress** saved per account: lessons done, best quiz score, level, certificate page.
 - **Messages** tab: an admin writes to everyone or to one department; staff read them.
