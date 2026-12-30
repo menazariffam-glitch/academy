@@ -106,24 +106,29 @@ function today() { try { return new Date().toLocaleDateString(S.lang === 'ar' ? 
 var seq = 0;
 function api(params) {
   return new Promise(function (resolve, reject) {
-    if (!API || API.indexOf('PASTE') === 0) { reject(new Error('no endpoint')); return; }
-    var cb = '__ca' + (++seq) + '_' + Date.now();
+    if (!API) { reject(new Error('no endpoint')); return; }
     var q = [];
     Object.keys(params).forEach(function (k) {
       var v = params[k];
       if (v === undefined || v === null) return;
       q.push(encodeURIComponent(k) + '=' + encodeURIComponent(v));
     });
-    q.push('callback=' + cb);
     q.push('_=' + Date.now());
-    var s = document.createElement('script');
+    var url = API + (API.indexOf('?') >= 0 ? '&' : '?') + q.join('&');
     var done = false;
-    var to = setTimeout(function () { finish(); reject(new Error('timeout')); }, 25000);
-    function finish() { if (done) return; done = true; clearTimeout(to); try { delete window[cb]; } catch (e) { window[cb] = undefined; } if (s.parentNode) s.parentNode.removeChild(s); }
-    window[cb] = function (data) { finish(); resolve(data); };
-    s.onerror = function () { finish(); reject(new Error('network')); };
-    s.src = API + (API.indexOf('?') >= 0 ? '&' : '?') + q.join('&');
-    document.head.appendChild(s);
+    var timer = setTimeout(function () { if (!done) { done = true; reject(new Error('timeout')); } }, 25000);
+    fetch(url, { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.text(); }).then(function (txt) {
+      if (done) return;
+      done = true; clearTimeout(timer);
+      var s = String(txt || '').trim();
+      var m = s.match(/^[A-Za-z0-9_$.]+\(([\s\S]*)\)\s*;?$/);
+      if (m) s = m[1];
+      try { resolve(JSON.parse(s)); } catch (e) { reject(new Error('bad response')); }
+    }).catch(function (e) {
+      if (done) return;
+      done = true; clearTimeout(timer);
+      reject(e);
+    });
   });
 }
 
@@ -139,6 +144,8 @@ function hashPass(pw) {
 }
 
 /* ---------------- progress model ---------------- */
+function passMark(c) { return Math.ceil((c.quiz.length) * 0.8); }
+function passText(c) { return S.lang === 'ar' ? ('النجاح ' + passMark(c) + ' من ' + c.quiz.length) : ('Pass mark ' + passMark(c) + ' of ' + c.quiz.length); }
 function courseById(id) { var c = window.CONTENT.courses; for (var i = 0; i < c.length; i++) if (c[i].id === id) return c[i]; return null; }
 function prog(courseId) {
   var p = S.progress[courseId] || { lessons: [], best: 0, attempts: 0 };
@@ -151,7 +158,7 @@ function xpFor() {
     var p = prog(cid), c = courseById(cid);
     if (!c || !c.live) return;
     total += p.lessons.length * 10;
-    if (p.best >= 8) total += 50 + p.best * 2;
+    if (p.best >= passMark(c)) total += 50 + p.best * 2;
   });
   return total;
 }
@@ -173,7 +180,7 @@ function levelInfo() {
 function dealerProgress() {
   var c = courseById('dealer'), p = prog('dealer');
   var total = c.lessons.length + 1;
-  var done = p.lessons.length + (p.best >= 8 ? 1 : 0);
+  var done = p.lessons.length + (p.best >= passMark(c) ? 1 : 0);
   return { done: Math.min(done, total), total: total, pct: Math.round(Math.min(done, total) / total * 100) };
 }
 
@@ -432,6 +439,7 @@ function routeView() {
     case 'quiz': return viewQuiz(S.view.id);
     case 'cert': return viewCert(S.view.id);
     case 'messages': return viewMessages();
+    case 'compose': return viewCompose();
     case 'team': return viewTeam();
     case 'profile': return viewProfile();
     default: return viewHome();
@@ -570,13 +578,15 @@ function openNext() {
 
 function courseCard(c) {
   var p = c.live ? prog(c.id) : { lessons: [], best: 0 };
-  var pct = c.live ? Math.round(((p.lessons.length + (p.best >= 8 ? 1 : 0)) / (c.lessons.length + 1)) * 100) : 0;
+  var pct = c.live ? Math.round(((p.lessons.length + (p.best >= passMark(c) ? 1 : 0)) / (c.lessons.length + 1)) * 100) : 0;
+  var pill = c.live
+    ? (pct >= 100 ? '<span class="pill green">' + esc(t('passed')) + '</span>' : '<span class="pill">' + pct + '%</span>')
+    : '<span class="pill soon">' + esc(t('comingNext')) + '</span>';
+  var meta = esc(L(c.tag)) + (c.live ? ' · ' + c.lessons.length + ' ' + esc(t('lessons')) + ' · ' + c.minutes + ' ' + esc(S.lang === 'ar' ? 'دقيقة' : 'min') : '');
   var card = h('div', 'card course' + (c.live ? '' : ' soon'));
   card.innerHTML = '<div class="glyph">' + c.glyph + '</div>' +
-    '<div class="t"><div class="row"><h3 style="flex:1">' + esc(L(c.title)) + '</h3>' +
-    (c.live ? (pct >= 100 ? '<span class="pill green">' + esc(t('passed')) + '</span>' : '<span class="pill">' + pct + '%</span>') : '<span class="pill soon">' + esc(t('comingNext')) + '</span>') + '</div>' +
-    '<div class="small muted">' + esc(L(c.tag)) + ' · ' + c.lessons ? '' : '';
-  card.querySelector('.t').innerHTML += '<div class="small muted">' + esc(L(c.tag)) + (c.live ? ' · ' + c.lessons.length + ' ' + esc(t('lessons')) + ' · ' + c.minutes + ' ' + esc(S.lang === 'ar' ? 'دقيقة' : 'min') : '') + '</div>' +
+    '<div class="t"><div class="row"><h3 style="flex:1">' + esc(L(c.title)) + '</h3>' + pill + '</div>' +
+    '<div class="small muted">' + meta + '</div>' +
     '<div class="small" style="margin-top:6px;opacity:.8">' + esc(L(c.desc)) + '</div>' +
     (c.live ? '<div class="bar"><i style="width:' + pct + '%"></i></div>' : '') + '</div>';
   card.onclick = function () { go('course', { id: c.id }); };
@@ -602,7 +612,7 @@ function viewCourse(id) {
     '<div class="row"><div class="glyph" style="width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:20px;background:#0d1217;border:1px solid #2a343f">' + c.glyph + '</div>' +
     '<div><h1 style="margin:0;font-size:22px">' + esc(L(c.title)) + '</h1><div class="small muted">' + esc(L(c.tag)) + ' · ' + c.minutes + ' ' + esc(S.lang === 'ar' ? 'دقيقة' : 'min') + '</div></div></div>' +
     '<p class="small" style="margin-top:12px;color:#c8d2dc">' + esc(L(c.desc)) + '</p>' +
-    (c.live ? '<div class="bar" style="height:8px;border-radius:99px;background:#0d1217;border:1px solid #2a343f;overflow:hidden"><i style="display:block;height:100%;width:' + Math.round(((p.lessons.length + (p.best >= 8 ? 1 : 0)) / (c.lessons.length + 1)) * 100) + '%;background:linear-gradient(90deg,#d4af37,#f0d47a)"></i></div>' : '');
+    (c.live ? '<div class="bar" style="height:8px;border-radius:99px;background:#0d1217;border:1px solid #2a343f;overflow:hidden"><i style="display:block;height:100%;width:' + Math.round(((p.lessons.length + (p.best >= passMark(c) ? 1 : 0)) / (c.lessons.length + 1)) * 100) + '%;background:linear-gradient(90deg,#d4af37,#f0d47a)"></i></div>' : '');
   wrap.appendChild(head);
   head.querySelector('#bk').onclick = function () { go('courses'); };
 
@@ -632,8 +642,8 @@ function viewCourse(id) {
   var allDone = p.lessons.length >= c.lessons.length;
   var qc = h('div', 'card');
   qc.innerHTML = '<div class="row"><div style="flex:1"><h3 style="margin:0">' + esc(t('quiz')) + '</h3>' +
-    '<div class="small muted">' + esc(t('passMark')) + ' · ' + c.quiz.length + ' ' + esc(S.lang === 'ar' ? 'أسئلة' : 'questions') + '</div></div>' +
-    (p.best >= 8 ? '<span class="pill green">' + p.best + '/10</span>' : (p.best ? '<span class="pill">' + p.best + '/10</span>' : '')) + '</div>' +
+    '<div class="small muted">' + esc(passText(c)) + ' · ' + c.quiz.length + ' ' + esc(S.lang === 'ar' ? 'أسئلة' : 'questions') + '</div></div>' +
+    (p.best >= passMark(c) ? '<span class="pill green">' + p.best + '/' + c.quiz.length + '</span>' : (p.best ? '<span class="pill">' + p.best + '/' + c.quiz.length + '</span>' : '')) + '</div>' +
     '<div style="margin-top:12px"><button class="btn block" id="qs">' + esc(p.attempts ? t('retake') : t('startQuiz')) + '</button></div>' +
     (allDone ? '' : '<div class="small muted" style="margin-top:8px">' + esc(S.lang === 'ar' ? 'خلّص الدروس الأول، بعدين الاختبار.' : 'Finish the lessons first, then the quiz.') + '</div>');
   wrap.appendChild(qc);
@@ -642,7 +652,7 @@ function viewCourse(id) {
     go('quiz', { id: id });
   };
 
-  if (p.best >= 8) {
+  if (p.best >= passMark(c)) {
     var cc = h('div', 'card');
     cc.innerHTML = '<div class="row"><div style="flex:1"><h3 style="margin:0">' + esc(t('certificate')) + '</h3><div class="small muted">' + esc(t('passed')) + ' · ' + p.best + '/10</div></div>' +
       '<button class="btn sm" id="cv">' + esc(t('viewCertificate')) + '</button></div>';
@@ -768,13 +778,13 @@ function finishQuiz(c) {
 
 function quizResult(c) {
   var wrap = h('div');
-  var pass = Q.score >= 8;
+  var pass = Q.score >= passMark(c);
   var card = h('div', 'card center');
   card.innerHTML = '<div class="big-emoji">' + (pass ? '🏆' : '📘') + '</div>' +
     '<h1 style="margin:8px 0 2px">' + esc(pass ? t('passed') : t('failed')) + '</h1>' +
     '<div class="muted small">' + esc(t('youScored')) + '</div>' +
     '<div class="score gold">' + Q.score + ' / ' + c.quiz.length + '</div>' +
-    '<div class="muted small" style="margin-bottom:16px">' + esc(t('passMark')) + '</div>' +
+    '<div class="muted small" style="margin-bottom:16px">' + esc(passText(c)) + '</div>' +
     (pass ? '<button class="btn block" id="cv" style="margin-bottom:10px">' + esc(t('viewCertificate')) + '</button>' : '') +
     '<button class="btn ghost block" id="rt">' + esc(t('retake')) + '</button>' +
     '<button class="btn ghost block" id="bk" style="margin-top:10px">' + esc(t('back')) + '</button>';
@@ -790,7 +800,7 @@ function viewCert(id) {
   var c = courseById(id);
   var p = prog(id);
   var wrap = h('div');
-  if (p.best < 8) {
+  if (p.best < passMark(c)) {
     var nc = h('div', 'card center');
     nc.innerHTML = '<p class="muted">' + esc(S.lang === 'ar' ? 'الشهادة بتفتح بعد ما تنجح في الاختبار.' : 'The certificate opens once you pass the quiz.') + '</p>';
     wrap.appendChild(nc);
@@ -806,7 +816,7 @@ function viewCert(id) {
     '<div class="small muted">' + esc(t('forCompleting')) + '</div>' +
     '<div class="crs">' + esc(L(c.title)) + ' · ' + esc(L(c.tag)) + '</div>' +
     '<div class="small" style="max-width:420px;margin:6px auto 0;color:#c8d2dc">' + esc(t('certificateNote')) + '</div>' +
-    '<div class="meta"><div>' + esc(t('score')) + ': <b>' + p.best + '/10</b></div><div>' + esc(t('level')) + ': <b>' + li.n + ' · ' + esc(L(li.name)) + '</b></div>' +
+    '<div class="meta"><div>' + esc(t('score')) + ': <b>' + p.best + '/' + c.quiz.length + '</b></div><div>' + esc(t('level')) + ': <b>' + li.n + ' · ' + esc(L(li.name)) + '</b></div>' +
     '<div>' + esc(t('date')) + ': <b>' + esc(today()) + '</b></div><div>' + esc(t('certNo')) + ': <b>' + esc(certNo) + '</b></div></div>' +
     '<div class="small" style="margin-top:18px;color:#f0d47a;font-weight:700">Mina Fam</div>' +
     '<div class="small muted" style="font-size:11px">Founder · Casino Academy</div>';
@@ -981,7 +991,7 @@ function viewProfile() {
     window.CONTENT.courses.filter(function (c) { return c.live; }).map(function (c) {
       var p = prog(c.id);
       return '<div class="lrow" style="cursor:default"><div class="n' + (p.best >= 8 ? ' done' : '') + '">' + (p.best >= 8 ? '✓' : '•') + '</div>' +
-        '<div class="lt"><b>' + esc(L(c.title)) + '</b><span>' + p.lessons.length + '/' + c.lessons.length + ' ' + esc(t('lessons')) + ' · ' + esc(t('quizBest')) + ': ' + (p.best ? p.best + '/10' : esc(t('notTaken'))) + '</span></div></div>';
+        '<div class="lt"><b>' + esc(L(c.title)) + '</b><span>' + p.lessons.length + '/' + c.lessons.length + ' ' + esc(t('lessons')) + ' · ' + esc(t('quizBest')) + ': ' + (p.best ? p.best + '/' + c.quiz.length : esc(t('notTaken'))) + '</span></div></div>';
     }).join('');
   wrap.appendChild(pc);
 
