@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.1.5",
+  "version": "1.1.7",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -43,8 +43,8 @@ window.CONTENT = {
         "ar": "إزاي بنتعامل مع بعض ومع الضيوف"
       },
       "desc": {
-        "en": "Four short lessons on the floor as it really is: colleagues, guests, the situations that go wrong, and the kinds of guest you meet every shift.",
-        "ar": "أربع دروس قصيرة عن الأرض زي ما هي: الزملاء، والضيوف، والمواقف اللي بتغلط، وأنواع الضيوف اللي بتقابلهم كل شيفت."
+        "en": "Five lessons built for the floor: colleagues, guests, the situations that go wrong, the kinds of guest you meet every shift, and keeping it clean at work. Each one ends with questions that test judgement, not memory.",
+        "ar": "خمس دروس معمولة للأرض: الزملاء، والضيوف، والمواقف اللي بتغلط، وأنواع الضيوف اللي بتقابلهم كل شيفت، والنضافة في الشغل. كل درس بيقفل بأسئلة بتختبر حكمك، مش حفظك."
       },
       "lessons": [
         {
@@ -932,6 +932,258 @@ window.CONTENT = {
               "why": {
                 "en": "The whole table is your guest; the leader is where the decisions form.",
                 "ar": "الطاولة كلها ضيفك، والقائد هو اللي بيتاخد عنده القرار."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b5",
+          "minutes": 12,
+          "title": {
+            "en": "Keeping it clean at work",
+            "ar": "النضافة في الشغل"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The sharpest one in the room is not the one who goes furthest. The one who goes furthest is the one who stays clean, because a position you take at someone else's expense gives you the chair and takes the respect.",
+              "ar": "أشطر واحد في الأوضة مش هو اللي بيوصل أبعد. اللي بيوصل أبعد هو اللي بيفضل نضيف. لأن المكان اللي بتاخده على حساب حد بيديك الكرسي، وبياخد منك الاحترام."
+            },
+            {
+              "t": "h",
+              "en": "What clean means, in four lines",
+              "ar": "النضافة معناها إيه، في أربع سطور"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Clean in your intention: you want the shift to go well, not to look better than a colleague.",
+                "Clean in your words: you say what you saw, not what you heard.",
+                "Clean in how you compete: you get better, you do not make someone else look worse.",
+                "Clean on your way up: you do not step on anyone on the way to the chair."
+              ],
+              "ar": [
+                "نضيف في نيتك: عايز الشيفت يمشي حلو، مش عايز تبان أحسن من زميلك.",
+                "نضيف في كلامك: بتقول اللي شفته، مش اللي سمعته.",
+                "نضيف في منافستك: بتتحسن إنت، مش بتخلي حد يبان وحش.",
+                "نضيف وإنت طالع لفوق: مش بتدوس على حد وإنت رايح للكرسي."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor: what it looks like in a shift",
+              "ar": "على الأرض: بتبان إزاي في شيفت"
+            },
+            {
+              "t": "p",
+              "en": "A colleague on your table pays out wrong and the inspector has not seen it yet. The clean move is to catch it with him in that same moment, not to wait for it to come out in front of the shift manager. The words: let us check the count together. Not: I saw you get it wrong.",
+              "ar": "زميلك على الطربيزة دفع غلط والإنسپكتور لسه ما شافش. الحركة النضيفة إنك تمسكها معاه في نفس اللحظة، مش تستناها تطلع قدام الشيفت مانجر. الجملة: «تعالى نتأكد من الحساب سوا». مش: «أنا شفتك غلطت»."
+            },
+            {
+              "t": "p",
+              "en": "The inspector asks you about a colleague: where was he yesterday? Say exactly what you saw, nothing added and nothing taken off. The words: all I know is he was on table 4, after that I do not know. Do not say I do not know when you do know, and do not paint a nice picture to protect him.",
+              "ar": "الإنسپكتور بيسألك عن زميل: «هو كان فين امبارح؟» قول اللي شفته بالظبط، لا تزوّد ولا تقلل. الجملة: «اللي أعرفه إنه كان على الطربيزة ٤، وبعد كده مش عارف». ما تقولش «مش عارف» وإنت عارف، وما تجمّلش الصورة عشان تحميه."
+            },
+            {
+              "t": "p",
+              "en": "Someone on the team is slow at calling the game and shy about it. Stand with him five minutes after the shift. Do not tell the shift manager he cannot do it, and do not correct him in front of the guests.",
+              "ar": "واحد في الفريق لسه بيتعلم الإعلان وبيتكسف. اقف معاه خمس دقايق بعد الشيفت. ما تقولش للشيفت مانجر إنه «مش بيعرف»، وما تصلحلهوش قدام الضيوف."
+            },
+            {
+              "t": "p",
+              "en": "Something lands with you about a person: a problem at home, an old mistake, money trouble. It does not become a weapon later. The rule is simple: what a person tells you while you are helping him does not leave you, and it does not come out in an argument three months later.",
+              "ar": "وصلتك حاجة عن حد: مشكلة في البيت، غلطة قديمة، ضيقة فلوس. دي ما تتحولش لسلاح بعدين. القاعدة بسيطة: اللي بيتقالك وإنت بتساعد، ما بيخرجش منك، وما بيطلعش في خلاف بعد تلات شهور."
+            },
+            {
+              "t": "p",
+              "en": "A colleague gets stuck in front of guests. Close it fast with him, and do not retell it in the break room as a joke. The clean one does not celebrate somebody falling so his own place looks better.",
+              "ar": "زميل اتزنق قدام الضيوف. لمّها معاه بسرعة، وما تحكيهاش في البريك بعدين كأنها نكتة. النضيف ما بيحتفلش بوقعة حد عشان مكانه يبان أحسن."
+            },
+            {
+              "t": "p",
+              "en": "The promotion goes to someone else. Say congratulations and mean it, then ask yourself one question: what did he do that I did not? and work on that. Do not play down his work in front of people.",
+              "ar": "الترقية جت لواحد تاني. قول مبروك من قلبك، وبعدين اسأل نفسك سؤال واحد: هو عمل إيه وأنا لأ؟ واشتغل على ده. ما تقللش من شغله قدام الناس."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Slyness wins once and loses ten times. The one who used a colleague's mistake once finds the whole shift careful with him after that, and nobody tells him anything important, so he becomes the last one to know there is a problem on the table. And the last one to know is the one who gets blamed when it blows up.",
+              "ar": "الخبث بيكسب مرة وبيخسر عشرة. اللي استغل غلطة زميل مرة، الشيفت كله بيبقى حريص معاه بعدها، ومحدش بيقوله حاجة مهمة، فبيبقى آخر واحد يعرف إن في مشكلة على الطربيزة. وآخر واحد يعرف هو اللي بيتحاسب لما الموضوع يكبر."
+            },
+            {
+              "t": "p",
+              "en": "The mistake most people make is thinking clean means silent. It does not. The clean one says the truth, but in a way that fixes the problem, not in a way that exposes the person. The difference is one question: am I saying this so it gets fixed, or so it gets known?",
+              "ar": "أكبر غلطة إنك تفتكر النضافة معناها السكوت. لأ. النضيف بيقول الحق، بس بطريقة تتحل بيها المشكلة، مش بطريقة تفضح صاحبها. الفرق سؤال واحد: أنا بقول ده عشان يتصلح، ولا عشان يتعرف؟"
+            },
+            {
+              "t": "p",
+              "en": "And there is one place where staying quiet is not clean at all: money, someone's safety, or cheating on the table. There silence is not protecting a person, it is protecting the mistake, and it lands on the whole floor. The test: are you covering a person, or covering a wrong?",
+              "ar": "وفي حالة واحدة السكوت مش نضافة خالص: الفلوس، أو سلامة حد، أو غش على الطربيزة. السكوت ساعتها مش بيحمي إنسان، ده بيحمي الغلط، والغلط بيرجع على الأرض كلها. الاختبار: إنت بتستر على حد، ولا بتستر على غلط؟"
+            },
+            {
+              "t": "p",
+              "en": "And when the trust goes, the work goes with it. People stop helping each other, everyone gets busy protecting his own back, and mistakes get hidden instead of fixed. Productivity is not only systems and numbers. Productivity is also safety: people who work among clean people ask without fear and learn from a mistake instead of burying it.",
+              "ar": "ولما الثقة تقل، الشغل يمشي معاها. الناس تبطّل تساعد بعض، وكل واحد يبقى مشغول يحمي ضهره، والغلط يتخبى بدل ما يتصلح. الإنتاجية مش سيستم وأرقام بس، الإنتاجية كمان أمان: ناس بتشتغل وسط ناس نضيفة بتسأل من غير خوف، وبتتعلم من الغلطة بدل ما تدفنها."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one situation this week where you saw a colleague get something wrong, and catch it with him before it reaches the inspector. Then notice two things: what he said to you after it, and whether the same mistake happened again on your shift.",
+              "ar": "اختار موقف واحد الأسبوع ده شفت فيه زميل غلط، وامسكها معاه قبل ما توصل للإنسپكتور. وبعدها خد بالك من حاجتين: قالك إيه بعدها، والغلطة نفسها اتكررت على شيفتك ولا لأ."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Your colleague on the table pays out wrong and the inspector has not seen it yet. What do you do?",
+                "ar": "زميلك على الطربيزة دفع غلط والإنسپكتور لسه ما شافش. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Leave it until the inspector catches it",
+                  "ar": "تسيبه لحد ما الإنسپكتور يكتشفه"
+                },
+                {
+                  "en": "Catch it with him right then: let us check the count together",
+                  "ar": "تمسكها معاه في نفس اللحظة: «تعالى نتأكد من الحساب سوا»"
+                },
+                {
+                  "en": "Tell the inspector straight away",
+                  "ar": "تقول للإنسپكتور على طول"
+                },
+                {
+                  "en": "Fix it yourself and say nothing",
+                  "ar": "تصلحها بنفسك وتسكت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The point is to fix the mistake without a scandal; that is what builds trust in the team.",
+                "ar": "الغرض إن الغلطة تتصلح من غير فضيحة، وده اللي بيبني ثقة الفريق."
+              }
+            },
+            {
+              "q": {
+                "en": "The inspector asks where a colleague was yesterday. You know part of it. What do you say?",
+                "ar": "الإنسپكتور بيسألك زميلك كان فين امبارح، وإنت عارف جزء. تقول إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Everything you heard about him",
+                  "ar": "كل حاجة سمعتها عنه"
+                },
+                {
+                  "en": "Exactly what you saw, nothing added and nothing taken off",
+                  "ar": "اللي شفته بالظبط، لا زيادة ولا تقليل"
+                },
+                {
+                  "en": "I do not know, even though you do",
+                  "ar": "«مش عارف» وإنت عارف"
+                },
+                {
+                  "en": "A nice picture to protect him",
+                  "ar": "صورة جميلة عشان تحميه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Adding and beautifying both drop someone else, and both make your word worthless next time.",
+                "ar": "الزيادة والتجميل الاتنين بيوقعوا حد تاني، وبيخلوا كلمتك ما تساويش حاجة بعدها."
+              }
+            },
+            {
+              "q": {
+                "en": "A colleague is still learning to call the game and is shy about it. What is better?",
+                "ar": "زميل لسه بيتعلم الإعلان وبيتكسف. الأفضل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Say in front of the team that he needs training",
+                  "ar": "تقول قدام الفريق إنه محتاج تدريب"
+                },
+                {
+                  "en": "Stand with him five minutes after the shift",
+                  "ar": "تقف معاه خمس دقايق بعد الشيفت"
+                },
+                {
+                  "en": "Leave him to learn alone",
+                  "ar": "تسيبه يتعلم لوحده"
+                },
+                {
+                  "en": "Tell the shift manager he cannot do it",
+                  "ar": "تقول للشيفت مانجر إنه مش بيعرف"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Helping without exposing is what makes a team ask without fear.",
+                "ar": "المساعدة من غير فضيحة هي اللي بتخلي الفريق يسأل من غير خوف."
+              }
+            },
+            {
+              "q": {
+                "en": "In one case staying quiet is not clean at all. Which one?",
+                "ar": "في حالة واحدة السكوت مش نضافة خالص. إيه هي؟"
+              },
+              "o": [
+                {
+                  "en": "When a colleague counts wrong",
+                  "ar": "لما زميل يغلط في الحساب"
+                },
+                {
+                  "en": "When it is the casino's money, someone's safety, or cheating on the table",
+                  "ar": "لما يبقى فيه فلوس الكازينو، أو سلامة حد، أو غش على الطربيزة"
+                },
+                {
+                  "en": "When a colleague talked about you",
+                  "ar": "لما زميل يتكلم عليك"
+                },
+                {
+                  "en": "When you need a promotion",
+                  "ar": "لما تحتاج ترقية"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "There silence protects the mistake, not the person, and the whole floor pays for it.",
+                "ar": "السكوت ساعتها بيحمي الغلط مش الإنسان، والأرض كلها بتدفع التمن."
+              }
+            },
+            {
+              "q": {
+                "en": "The promotion goes to someone else. What does the clean one do?",
+                "ar": "الترقية جت لواحد تاني. النضيف بيعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Play down his work in front of people",
+                  "ar": "يقلل من شغله قدام الناس"
+                },
+                {
+                  "en": "Say congratulations and ask himself what the other one did that he did not",
+                  "ar": "يقول مبروك ويسأل نفسه هو عمل إيه وأنا لأ"
+                },
+                {
+                  "en": "Cut off his road",
+                  "ar": "يقطع طريقه"
+                },
+                {
+                  "en": "Go quiet, get upset and stop trying",
+                  "ar": "يسكت ويزعل ويبطّل يحاول"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Being happy without feeling your share got smaller, then working on the real gap, is what moves you.",
+                "ar": "الفرح من غير إحساس إن رزقك نقص، وبعدها الشغل على الفرق الحقيقي، هو اللي بيوصلك."
               }
             }
           ]
