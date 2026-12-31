@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -7176,6 +7176,153 @@ window.CONTENT = {
                 ]
               ]
             }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "The ball lands on zero on a single-zero wheel. Did the red bet win?",
+                "ar": "الكورة وقعت على الصفر في عجلة بصفر واحد. الرهان على الأحمر كسب؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, red wins",
+                  "ar": "أيوه، الأحمر كسب"
+                },
+                {
+                  "en": "No, it loses",
+                  "ar": "لأ، خسر"
+                },
+                {
+                  "en": "Half of it is returned",
+                  "ar": "نصه بيرجع"
+                },
+                {
+                  "en": "It depends on the table",
+                  "ar": "حسب الطاولة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Zero is neither red nor black, so the even-money bets lose.",
+                "ar": "الصفر مش أحمر ولا أسود، فالرهانات البسيطة بتخسر."
+              }
+            },
+            {
+              "q": {
+                "en": "How many pockets are on a single-zero wheel?",
+                "ar": "كام خانة في العجلة بصفر واحد؟"
+              },
+              "o": [
+                {
+                  "en": "36",
+                  "ar": "٣٦"
+                },
+                {
+                  "en": "37",
+                  "ar": "٣٧"
+                },
+                {
+                  "en": "38",
+                  "ar": "٣٨"
+                },
+                {
+                  "en": "39",
+                  "ar": "٣٩"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Thirty-six numbers plus the zero is thirty-seven.",
+                "ar": "ستة وتلاتين رقم مع الصفر يبقوا سبعة وتلاتين."
+              }
+            },
+            {
+              "q": {
+                "en": "The chip sits in the middle of a number square. What bet is it?",
+                "ar": "الشيب في نص مربع الرقم. الرهان إيه؟"
+              },
+              "o": [
+                {
+                  "en": "A split",
+                  "ar": "سبليت"
+                },
+                {
+                  "en": "A straight up",
+                  "ar": "ستريت أب"
+                },
+                {
+                  "en": "A corner",
+                  "ar": "كورنر"
+                },
+                {
+                  "en": "A six line",
+                  "ar": "ستة لاين"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Chip in the middle of a number is one number: a straight up.",
+                "ar": "الشيب في نص الرقم معناه رقم واحد: ستريت أب."
+              }
+            },
+            {
+              "q": {
+                "en": "The chip is on the line between two numbers. What bet is it?",
+                "ar": "الشيب على الخط بين رقمين. الرهان إيه؟"
+              },
+              "o": [
+                {
+                  "en": "A street",
+                  "ar": "ستريت"
+                },
+                {
+                  "en": "A split",
+                  "ar": "سبليت"
+                },
+                {
+                  "en": "A corner",
+                  "ar": "كورنر"
+                },
+                {
+                  "en": "A dozen",
+                  "ar": "دستة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Two numbers sharing one chip is a split.",
+                "ar": "رقمين على شيب واحد يبقوا سبليت."
+              }
+            },
+            {
+              "q": {
+                "en": "You want to know how many numbers a chip covers. What do you do?",
+                "ar": "عايز تعرف الشيب بيغطي كام رقم. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Ask the player",
+                  "ar": "تسأل اللاعب"
+                },
+                {
+                  "en": "Read the layout: the chip position tells you the cover",
+                  "ar": "تقرا اللاي أوت: مكان الشيب بيقول التغطية"
+                },
+                {
+                  "en": "Guess from the payout",
+                  "ar": "تخمّن من الدفعة"
+                },
+                {
+                  "en": "Count the chips",
+                  "ar": "تعدّ الشيبس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The dealer reads the layout like a map; the position is the answer.",
+                "ar": "الديلر بيقرا اللاي أوت كخريطة، والمكان هو الجواب."
+              }
+            }
           ]
         },
         {
@@ -7345,6 +7492,153 @@ window.CONTENT = {
               "en": "Never round a payout. 20 straight up on 17 pays 700: seven hundreds if the float has them, otherwise six hundreds and two fifties. If you are not sure of a figure, ask the inspector before you pay. A wrong payout is your money and your name on it, not the table's.",
               "ar": "عمرك ما تقرّب الحساب. 20 straight up على 17 بيدفع 700: سبع ميات لو الفلوت فيه، أو ست ميات وخمسينتين. لو مش متأكد من رقم، اسأل الانسبكتور قبل ما تدفع. الدفع الغلط بيتحسب عليك انت، مش على الطاولة."
             }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Five chips straight up wins. What is the total going back to the player?",
+                "ar": "خمسة شيب ستريت أب كسب. الإجمالي اللي بيرجع للاعب كام؟"
+              },
+              "o": [
+                {
+                  "en": "175",
+                  "ar": "١٧٥"
+                },
+                {
+                  "en": "180",
+                  "ar": "١٨٠"
+                },
+                {
+                  "en": "170",
+                  "ar": "١٧٠"
+                },
+                {
+                  "en": "185",
+                  "ar": "١٨٥"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Five times thirty-five is 175 won, plus the five bet is 180.",
+                "ar": "خمسة في خمسة وتلاتين = ١٧٥ مكسب، زائد الخمسة رهان = ١٨٠."
+              }
+            },
+            {
+              "q": {
+                "en": "Five chips on red wins. What is the total?",
+                "ar": "خمسة شيب على الأحمر كسب. الإجمالي كام؟"
+              },
+              "o": [
+                {
+                  "en": "5",
+                  "ar": "٥"
+                },
+                {
+                  "en": "10",
+                  "ar": "١٠"
+                },
+                {
+                  "en": "15",
+                  "ar": "١٥"
+                },
+                {
+                  "en": "20",
+                  "ar": "٢٠"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Even money pays five, plus the five bet is ten.",
+                "ar": "الرهان البسيط بيدفع ٥، زائد الخمسة رهان = ١٠."
+              }
+            },
+            {
+              "q": {
+                "en": "The win comes to 700 and your float has 500 and 200. What do you pay?",
+                "ar": "المكسب طلع ٧٠٠ والفلوت فيه ٥٠٠ و٢٠٠. تدفع إيه؟"
+              },
+              "o": [
+                {
+                  "en": "700 in chips",
+                  "ar": "٧٠٠ شيب"
+                },
+                {
+                  "en": "750 to round it",
+                  "ar": "٧٥٠ تقريب"
+                },
+                {
+                  "en": "650 and settle later",
+                  "ar": "٦٥٠ ونظبط بعدين"
+                },
+                {
+                  "en": "Ask the player what he prefers",
+                  "ar": "تسأل اللاعب"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "You never round a payout: pay the exact number, 500 and 200.",
+                "ar": "عمرك ما تقرّب: ادفع الرقم بالظبط، ٥٠٠ و٢٠٠."
+              }
+            },
+            {
+              "q": {
+                "en": "Before you touch a winning chip, what is the first thing?",
+                "ar": "قبل ما تلمس شيب كسبان، أول حاجة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Count the win",
+                  "ar": "تعدّ المكسب"
+                },
+                {
+                  "en": "Make sure where the chip actually sits",
+                  "ar": "تتأكد الشيب فين بالظبط"
+                },
+                {
+                  "en": "Pay immediately",
+                  "ar": "تدفع على طول"
+                },
+                {
+                  "en": "Call the inspector",
+                  "ar": "تنده الإنسپكتور"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Position first, then the payout follows from it.",
+                "ar": "المكان الأول، والدفعة بتتبعه."
+              }
+            },
+            {
+              "q": {
+                "en": "You are not sure of the payout number. What do you do?",
+                "ar": "مش متأكد من رقم الدفعة. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Round it up",
+                  "ar": "تقرّب لفوق"
+                },
+                {
+                  "en": "Ask the inspector before you move a chip",
+                  "ar": "تسأل الإنسپكتور قبل ما تحرك شيب"
+                },
+                {
+                  "en": "Pay and fix it after",
+                  "ar": "تدفع وتصحح بعدين"
+                },
+                {
+                  "en": "Ask the player",
+                  "ar": "تسأل اللاعب"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The wrong payout is counted on you, not on the table.",
+                "ar": "الدفعة الغلط بتتحسب عليك، مش على الطربيزة."
+              }
+            }
           ]
         },
         {
@@ -7409,6 +7703,153 @@ window.CONTENT = {
               "en": "The pace of the table belongs to the dealer. A slow table loses hands and tips; a rushed table makes mistakes. Keep a steady rhythm: clear, pay, push, call. Never start the next spin with chips still in your hand from the last one.",
               "ar": "إيقاع الطاولة مسؤولية الديلر. الطاولة البطيئة بتخسر إيدين وتيبس، والمستعجلة بتعمل غلطات. خلّي عندك رِتم ثابت: اشيل، ادفع، ارجّع، نادي. وعمرك ما تبدأ لفة جديدة وفي إيدك شيبس من اللي قبلها."
             }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A chip goes down after no more bets and the ball lands on that number. What do you do?",
+                "ar": "شيب اتحط بعد «no more bets» والكرة وقعت على الرقم ده. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Pay it",
+                  "ar": "تدفعه"
+                },
+                {
+                  "en": "Return the chip, win or lose",
+                  "ar": "ترجع الشيب، كسب أو خسر"
+                },
+                {
+                  "en": "Take it for the house",
+                  "ar": "تاخده للكازينو"
+                },
+                {
+                  "en": "Pay half",
+                  "ar": "تدفع نص"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A late bet is returned to the player whether it won or lost.",
+                "ar": "الرهان المتأخر بيرجع للاعب، كسب أو خسر."
+              }
+            },
+            {
+              "q": {
+                "en": "What do you watch while calling place your bets?",
+                "ar": "تراقب إيه وانت بتقول «الرهانات»؟"
+              },
+              "o": [
+                {
+                  "en": "The chips",
+                  "ar": "الشيبس"
+                },
+                {
+                  "en": "The hands",
+                  "ar": "الإيد"
+                },
+                {
+                  "en": "The wheel",
+                  "ar": "العجلة"
+                },
+                {
+                  "en": "The clock",
+                  "ar": "الساعة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Watch the hands, not the chips: hands are what place a bet.",
+                "ar": "راقب الإيد مش الشيبس، الإيد هي اللي بتحط."
+              }
+            },
+            {
+              "q": {
+                "en": "The table is too slow. What does it cost?",
+                "ar": "الطاولة بطيئة زيادة. بتكلّف إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش"
+                },
+                {
+                  "en": "Hands and tips",
+                  "ar": "إيدين وتيبس"
+                },
+                {
+                  "en": "Angry guests only",
+                  "ar": "زعل الضيوف بس"
+                },
+                {
+                  "en": "Better accuracy",
+                  "ar": "دقة أعلى"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A slow table loses hands and tips; a rushed one makes mistakes.",
+                "ar": "الطاولة البطيئة بتخسر إيدين وتيبس، والمستعجلة بتعمل غلطات."
+              }
+            },
+            {
+              "q": {
+                "en": "The table is rushed. What is the risk?",
+                "ar": "الطاولة مستعجلة. الخطر إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Guests complain",
+                  "ar": "الضيوف يشتكوا"
+                },
+                {
+                  "en": "Mistakes",
+                  "ar": "غلطات"
+                },
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش"
+                },
+                {
+                  "en": "Lower tips only",
+                  "ar": "تيبس أقل بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Speed above the rhythm is where the errors come from.",
+                "ar": "السرعة فوق الإيقاع هي مصدر الغلط."
+              }
+            },
+            {
+              "q": {
+                "en": "A player disputes a bet after the spin. Who decides?",
+                "ar": "لاعب اعترض على رهان بعد اللفة. مين يقرر؟"
+              },
+              "o": [
+                {
+                  "en": "You",
+                  "ar": "إنت"
+                },
+                {
+                  "en": "The inspector",
+                  "ar": "الإنسپكتور"
+                },
+                {
+                  "en": "The player",
+                  "ar": "اللاعب"
+                },
+                {
+                  "en": "The camera",
+                  "ar": "الكاميرا"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The inspector decides, and you never argue on the table.",
+                "ar": "الإنسپكتور هو اللي يقرر، وانت عمرك ما تجادل على الطاولة."
+              }
+            }
           ]
         },
         {
@@ -7457,6 +7898,153 @@ window.CONTENT = {
               "t": "p",
               "en": "When the float runs low you call the inspector for a fill. When there is too much on the table, you take a credit. Both are written on a slip, signed, and counted twice: once by you, once by the inspector. Nothing moves on the table without a slip.",
               "ar": "لما الفلوت يقل بتندّي الانسبكتور يعمل fill. ولما يزيد عن الحاجة بتعمل credit. الاتنين بيتكتبوا على سليپ وبيتوقّعوا وبيتعدّوا مرتين: مرة انت ومرة الانسبكتور. ومفيش حاجة بتتحرك على الطاولة من غير سليپ."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "How many chips are in a stack?",
+                "ar": "الستاك فيه كام شيب؟"
+              },
+              "o": [
+                {
+                  "en": "10",
+                  "ar": "١٠"
+                },
+                {
+                  "en": "20",
+                  "ar": "٢٠"
+                },
+                {
+                  "en": "25",
+                  "ar": "٢٥"
+                },
+                {
+                  "en": "50",
+                  "ar": "٥٠"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A stack is twenty chips, cut ten and ten then five and five.",
+                "ar": "الستاك عشرين شيب، بيتقطع ١٠+١٠ وبعدها ٥+٥."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest puts cash on the table. What do you do?",
+                "ar": "ضيف حط كاش على الطاولة. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Take it and change it",
+                  "ar": "تاخده وتغيّر"
+                },
+                {
+                  "en": "Call the inspector or the box",
+                  "ar": "تنده الإنسپكتور أو البوكس"
+                },
+                {
+                  "en": "Put it on the layout",
+                  "ar": "تحطه على اللاي أوت"
+                },
+                {
+                  "en": "Leave it there",
+                  "ar": "تسيبه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Cash never sits on the layout and never comes from the guest's hand to yours.",
+                "ar": "الكاش عمره ما يقعد على اللاي أوت ولا بييجي من إيد الضيف لإيدك."
+              }
+            },
+            {
+              "q": {
+                "en": "A chip from another table shows up. What do you do?",
+                "ar": "شيب من طاولة تانية ظهر. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Accept it",
+                  "ar": "تقبله"
+                },
+                {
+                  "en": "Send it to the inspector",
+                  "ar": "تروح بيه للإنسپكتور"
+                },
+                {
+                  "en": "Swap it quietly",
+                  "ar": "تستبدله في سكوت"
+                },
+                {
+                  "en": "Drop it in the float",
+                  "ar": "تحطه في الفلوت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Foreign chips go to the inspector, never into your float.",
+                "ar": "الشيب الغريب بيروح للإنسپكتور، وعمره ما يدخل الفلوت."
+              }
+            },
+            {
+              "q": {
+                "en": "The float is running low. What happens?",
+                "ar": "الفلوت قل. بيحصل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "You take from your pocket",
+                  "ar": "تسحب من جيبك"
+                },
+                {
+                  "en": "The inspector makes a fill on a signed slip",
+                  "ar": "الإنسپكتور بيعمل fill على سليپ متوقّع"
+                },
+                {
+                  "en": "You borrow from the next table",
+                  "ar": "تستلف من الطاولة اللي جنبك"
+                },
+                {
+                  "en": "You stop the game",
+                  "ar": "توقف اللعب"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Fill and credit are written, signed and counted twice; nothing moves without a slip.",
+                "ar": "الفل والكريت بيتكتبوا ويتوقّعوا ويتعدّوا مرتين، ومفيش حاجة بتتحرك من غير سليپ."
+              }
+            },
+            {
+              "q": {
+                "en": "Where do the tips go?",
+                "ar": "التووك بتروح فين؟"
+              },
+              "o": [
+                {
+                  "en": "Into the float",
+                  "ar": "في الفلوت"
+                },
+                {
+                  "en": "Kept separately and announced",
+                  "ar": "بتتحفظ لوحدها وبتتعلن"
+                },
+                {
+                  "en": "Into your pocket",
+                  "ar": "في جيبك"
+                },
+                {
+                  "en": "With the losing chips",
+                  "ar": "مع الشيبس الخسرانة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Tips never mix with the float.",
+                "ar": "التووك عمرها ما تختلط بالفلوت."
+              }
             }
           ]
         },
@@ -7568,6 +8156,153 @@ window.CONTENT = {
                 "حط الشيبس وبعدين قول الإجمالي بصوت واضح.",
                 "لو اللاعب غيّر النداء، شيل الشيبس وابدأ من الأول. وعمرك ما تعدّل كول بيت من غير ما تقول."
               ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A player calls a bet instead of placing chips. First thing?",
+                "ar": "لاعب نادى على رهان بدل ما يحط شيبس. أول حاجة؟"
+              },
+              "o": [
+                {
+                  "en": "Place the chips",
+                  "ar": "تحط الشيبس"
+                },
+                {
+                  "en": "Repeat the call out loud",
+                  "ar": "تعيد النداء بصوت واضح"
+                },
+                {
+                  "en": "Ask the inspector",
+                  "ar": "تسأل الإنسپكتور"
+                },
+                {
+                  "en": "Collect the chips",
+                  "ar": "تلمّ الشيبس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You repeat the call before you place anything.",
+                "ar": "بتعيد النداء قبل ما تحط أي حاجة."
+              }
+            },
+            {
+              "q": {
+                "en": "After the chips are down, what do you say?",
+                "ar": "بعد ما الشيبس تتحط، تقول إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش"
+                },
+                {
+                  "en": "The total, clearly",
+                  "ar": "الإجمالي بوضوح"
+                },
+                {
+                  "en": "Ask the player to confirm",
+                  "ar": "تسأل اللاعب يأكد"
+                },
+                {
+                  "en": "Call no more bets",
+                  "ar": "تنادي no more bets"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The total said out loud is what closes the call.",
+                "ar": "الإجمالي بصوت واضح هو اللي بيقفل النداء."
+              }
+            },
+            {
+              "q": {
+                "en": "The player changes his call mid-way. What do you do?",
+                "ar": "اللاعب غيّر النداء في النص. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Adjust the chips quietly",
+                  "ar": "تعدّل الشيبس في سكوت"
+                },
+                {
+                  "en": "Pick up the chips and start again",
+                  "ar": "تشيل الشيبس وتبدأ من الأول"
+                },
+                {
+                  "en": "Keep the old call",
+                  "ar": "تكمّل بالنداء القديم"
+                },
+                {
+                  "en": "Ask him to choose",
+                  "ar": "تسأله يختار"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You never adjust a call bet without saying so; you start again.",
+                "ar": "عمرك ما تعدّل كول بيت من غير ما تقول، بتبدأ من الأول."
+              }
+            },
+            {
+              "q": {
+                "en": "Can you change a call bet without announcing it?",
+                "ar": "ينفع تعدّل كول بيت من غير ما تعلن؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, if it is small",
+                  "ar": "أيوه لو صغير"
+                },
+                {
+                  "en": "No",
+                  "ar": "لأ"
+                },
+                {
+                  "en": "Only with the inspector's nod",
+                  "ar": "بموافقة الإنسپكتور بس"
+                },
+                {
+                  "en": "Only after no more bets",
+                  "ar": "بعد no more bets بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Every change is said out loud, or it did not happen.",
+                "ar": "كل تغيير بيتقال بصوت، أو مفيش تغيير."
+              }
+            },
+            {
+              "q": {
+                "en": "How are the chips of a call bet placed?",
+                "ar": "شيبس الكول بيت بتتحط إزاي؟"
+              },
+              "o": [
+                {
+                  "en": "Exactly as the call said",
+                  "ar": "بالظبط زي ما النداء قال"
+                },
+                {
+                  "en": "Approximately",
+                  "ar": "تقريب"
+                },
+                {
+                  "en": "On the nearest number",
+                  "ar": "على أقرب رقم"
+                },
+                {
+                  "en": "On the colour",
+                  "ar": "على اللون"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "The call is a promise about positions, so the chips follow it exactly.",
+                "ar": "النداء وعد بأماكن، فالشيبس بتمشي عليه بالظبط."
+              }
             }
           ]
         },
@@ -7706,6 +8441,153 @@ window.CONTENT = {
               "en": "You never pay a disputed bet yourself and you never refuse a guest outright. You hand it to the inspector with the facts, in front of the player: what you saw, where the chip was, what the call was.",
               "ar": "انت عمرك ما تدفع رهان عليه خلاف، وعمرك ما ترفض ضيف على طول. بتحوّله للانسبكتور بالحقائق وقدام اللاعب: شفت إيه، والشيب كان فين، والنداء كان إيه."
             }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A guest says something sarcastic. First thing?",
+                "ar": "ضيف قال حاجة فيها سخرية. أول حاجة؟"
+              },
+              "o": [
+                {
+                  "en": "Answer with sarcasm",
+                  "ar": "ترد بسخرية"
+                },
+                {
+                  "en": "Hear the whole sentence before you answer",
+                  "ar": "تسمع الجملة كلها قبل ما ترد"
+                },
+                {
+                  "en": "Call security",
+                  "ar": "تنده الأمن"
+                },
+                {
+                  "en": "Ignore him",
+                  "ar": "تتجاهله"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Hearing it out is what keeps the table calm.",
+                "ar": "سماعها لآخرها هو اللي بيحافظ على هدوء الطاولة."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest disputes a bet. What do you do?",
+                "ar": "ضيف بيجادل على رهان. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Argue it out",
+                  "ar": "تجادل"
+                },
+                {
+                  "en": "Call the inspector and give him the facts in front of the player",
+                  "ar": "تنده الإنسپكتور وتقول الحقائق قدام اللاعب"
+                },
+                {
+                  "en": "Pay to end it",
+                  "ar": "تدفع عشان تخلص"
+                },
+                {
+                  "en": "Refuse to serve him",
+                  "ar": "ترفض تخدمه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You never pay a disputed bet and never refuse a guest: you hand it over with facts.",
+                "ar": "عمرك ما بتدفع رهان عليه خلاف ولا بترفض ضيف: بتحوّله بالحقائق."
+              }
+            },
+            {
+              "q": {
+                "en": "Can you touch a player's chips to prove your point?",
+                "ar": "ينفع تلمس شيبس اللاعب عشان تثبت رأيك؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, briefly",
+                  "ar": "أيوه لحظة"
+                },
+                {
+                  "en": "No",
+                  "ar": "لأ"
+                },
+                {
+                  "en": "Only with gloves",
+                  "ar": "بقفازات بس"
+                },
+                {
+                  "en": "Only if he agrees",
+                  "ar": "لو وافق بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Your hands stay off the player's chips.",
+                "ar": "إيدك ما تلمسش شيبس اللاعب."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest is unhappy and the table has other players. What do you do?",
+                "ar": "ضيف مش مبسوط والطاولة فيها لاعبين تانيين. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Stop the game for everyone",
+                  "ar": "توقف اللعب للكل"
+                },
+                {
+                  "en": "Handle it, keep the others playing, and call the inspector",
+                  "ar": "تلمّها معاه وتخلي الباقي بيلعب وتنده الإنسپكتور"
+                },
+                {
+                  "en": "Carry on as if nothing happened",
+                  "ar": "تكمّل كأن مفيش حاجة"
+                },
+                {
+                  "en": "Walk away",
+                  "ar": "تمشي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The rest of the table keeps playing while the inspector takes it.",
+                "ar": "باقي الطاولة بيكمل لعب، والإنسپكتور بياخد الموضوع."
+              }
+            },
+            {
+              "q": {
+                "en": "What does the guest actually remember from the night?",
+                "ar": "الضيف بيفتكر إيه من الليلة؟"
+              },
+              "o": [
+                {
+                  "en": "The number",
+                  "ar": "الرقم"
+                },
+                {
+                  "en": "How you spoke to him",
+                  "ar": "طريقة كلامك معاه"
+                },
+                {
+                  "en": "The chips",
+                  "ar": "الشيبس"
+                },
+                {
+                  "en": "The time",
+                  "ar": "الوقت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "He forgets the number and remembers how you treated him.",
+                "ar": "بينسى الرقم وبيفتكر معاملتك."
+              }
+            }
           ]
         },
         {
@@ -7753,6 +8635,153 @@ window.CONTENT = {
               "en": "If the count is short or over, say it before you sign. A difference declared at the table is a procedure; a difference found later is a suspicion. The difference between the two is one word: before.",
               "ar": "لو العدّ طلع ناقص أو زايد، قولها قبل ما توقّع. الفرق اللي بتعلنه على الطاولة بيتحسب إجراء، واللي بيتكتشف بعدين بيتحسب شبهة. والفرق بين الاتنين كلمة واحدة: قبل."
             }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Before you sign the handover, what must happen?",
+                "ar": "قبل ما توقّع التسليم، لازم يحصل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "You count it yourself",
+                  "ar": "تعدّه بنفسك"
+                },
+                {
+                  "en": "You trust the man before you",
+                  "ar": "تثق في اللي قبلك"
+                },
+                {
+                  "en": "You read the log",
+                  "ar": "تقرا اللوج"
+                },
+                {
+                  "en": "You ask the inspector",
+                  "ar": "تسأل الإنسپكتور"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "Never sign a float you have not counted yourself.",
+                "ar": "عمرك ما توقّع فلوت ما عدّتوش بنفسك."
+              }
+            },
+            {
+              "q": {
+                "en": "The count comes out short. When do you say it?",
+                "ar": "العدّ طلع ناقص. تقوله إمتى؟"
+              },
+              "o": [
+                {
+                  "en": "After signing",
+                  "ar": "بعد التوقيع"
+                },
+                {
+                  "en": "Before signing",
+                  "ar": "قبل التوقيع"
+                },
+                {
+                  "en": "At the end of the shift",
+                  "ar": "آخر الشيفت"
+                },
+                {
+                  "en": "Only to the manager",
+                  "ar": "للمدير بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Announced before signing is a procedure; found after is a suspicion.",
+                "ar": "اللي بيتعلن قبل التوقيع إجراء، واللي بيتكتشف بعده شبهة."
+              }
+            },
+            {
+              "q": {
+                "en": "A difference announced on the table counts as what?",
+                "ar": "الفرق اللي بيتعلن على الطاولة بيتحسب إيه؟"
+              },
+              "o": [
+                {
+                  "en": "A suspicion",
+                  "ar": "شبهة"
+                },
+                {
+                  "en": "A procedure",
+                  "ar": "إجراء"
+                },
+                {
+                  "en": "Theft",
+                  "ar": "سرقة"
+                },
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The difference is one word: before.",
+                "ar": "الفرق كلمة واحدة: قبل."
+              }
+            },
+            {
+              "q": {
+                "en": "Who signs the log at handover?",
+                "ar": "مين يوقّع في اللوج في التسليم؟"
+              },
+              "o": [
+                {
+                  "en": "The new dealer",
+                  "ar": "الديلر الجديد"
+                },
+                {
+                  "en": "Both dealers and the inspector",
+                  "ar": "الديلرين الاتنين والانسپكتور"
+                },
+                {
+                  "en": "The inspector only",
+                  "ar": "الإنسپكتور بس"
+                },
+                {
+                  "en": "The shift manager",
+                  "ar": "الشيفت مانجر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Both dealers and the inspector sign, so the count has three witnesses.",
+                "ar": "الديلرين والانسپكتور بيوقّعوا، فالعدّ ليه تلات شهود."
+              }
+            },
+            {
+              "q": {
+                "en": "You find a damaged chip or something lost. What do you do?",
+                "ar": "لقيت شيب تالف أو حاجة ضايعة. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Write it in the handover",
+                  "ar": "تكتبها في التسليم"
+                },
+                {
+                  "en": "Leave it",
+                  "ar": "تسيّبها"
+                },
+                {
+                  "en": "Throw it away",
+                  "ar": "ترميها"
+                },
+                {
+                  "en": "Keep it",
+                  "ar": "تاخدها"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "Anything strange gets written in the handover, or it becomes your problem later.",
+                "ar": "أي حاجة غريبة بتتكتب في التسليم، وإلا تبقى مشكلتك بعدين."
+              }
+            }
           ]
         },
         {
@@ -7791,6 +8820,153 @@ window.CONTENT = {
               "t": "p",
               "en": "The player never touches the float, and you never touch the player. Everything else at the table is procedure and can be taught. These two are the job.",
               "ar": "اللاعب عمره ما يلمس الفلوت، وانت عمرك ما تلمس اللاعب. أي حاجة تانية على الطاولة إجراء وبتتعلّم. الاتنين دول هما الشغل نفسه."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A guest looks under age. What do you do?",
+                "ar": "ضيف شكله أصغر من السن. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Serve him",
+                  "ar": "تخدمه"
+                },
+                {
+                  "en": "Ask for the card and call the inspector",
+                  "ar": "تطلب البطاقة وتنده الإنسپكتور"
+                },
+                {
+                  "en": "Ask his age and take the answer",
+                  "ar": "تسأله عن سنه وتصدّقه"
+                },
+                {
+                  "en": "Refuse him loudly",
+                  "ar": "ترفضه بصوت عالي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Any doubt means the card and the inspector, politely and without argument.",
+                "ar": "أي شك معناه البطاقة والإنسپكتور، بأدب ومن غير جدال."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest has had too much to drink. What do you do?",
+                "ar": "ضيف شرب زيادة. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Keep serving him",
+                  "ar": "تكمّل خدمته"
+                },
+                {
+                  "en": "Call the inspector and stop serving",
+                  "ar": "تنده الإنسپكتور وتبطّل تخدمه"
+                },
+                {
+                  "en": "Make a joke of it",
+                  "ar": "تهزر معاه"
+                },
+                {
+                  "en": "Leave him alone",
+                  "ar": "تسيبه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You stop serving and hand it to the inspector, without a comment or a joke.",
+                "ar": "بتبطّل الخدمة وتسلمها للإنسپكتور، من غير تعليق ولا هزار."
+              }
+            },
+            {
+              "q": {
+                "en": "Can an employee play in his own casino?",
+                "ar": "الموظف يلعب في الكازينو بتاعه؟"
+              },
+              "o": [
+                {
+                  "en": "On his day off",
+                  "ar": "في يوم الأجازة"
+                },
+                {
+                  "en": "Never",
+                  "ar": "عمره"
+                },
+                {
+                  "en": "Only on another table",
+                  "ar": "على طربيزة تانية بس"
+                },
+                {
+                  "en": "Only with small stakes",
+                  "ar": "بمبالغ صغيرة بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Employees never play where they work, never lend a guest money, never take a personal bet.",
+                "ar": "الموظف عمره ما يلعب في مكانه، ولا يسلف ضيف، ولا ياخد رهان شخصي."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest says he had a winning bet you took away. What do you do?",
+                "ar": "ضيف قال إن له رهان كسبان وانت شيلته. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Pay him",
+                  "ar": "تدفعه"
+                },
+                {
+                  "en": "Stop, do not pay, do not argue, call the inspector",
+                  "ar": "توقف، متدفعش، متجادلش، وتنده الإنسپكتور"
+                },
+                {
+                  "en": "Argue the facts",
+                  "ar": "تجادل بالحقائق"
+                },
+                {
+                  "en": "Ignore him",
+                  "ar": "تتجاهله"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You stop and hand it over; the camera decides.",
+                "ar": "بتوقف وتسلمها، والكاميرا هي اللي تحكم."
+              }
+            },
+            {
+              "q": {
+                "en": "What are the two rules with no discussion?",
+                "ar": "القاعدتين اللي مفيش فيهم كلام؟"
+              },
+              "o": [
+                {
+                  "en": "No phones and no cash",
+                  "ar": "مفيش موبايل ومفيش كاش"
+                },
+                {
+                  "en": "The player never touches the float and you never touch the player",
+                  "ar": "اللاعب عمره ما يلمس الفلوت وانت عمرك ما تلمس اللاعب"
+                },
+                {
+                  "en": "No tips and no breaks",
+                  "ar": "مفيش تيبس ومفيش بريك"
+                },
+                {
+                  "en": "No hats and no drinks",
+                  "ar": "مفيش طاقية ومفيش شرب"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Everything else on the table is procedure and gets learned; those two are the job.",
+                "ar": "أي حاجة تانية إجراء وبتتعلّم، والاتنين دول هما الشغل نفسه."
+              }
             }
           ]
         },
@@ -7887,6 +9063,153 @@ window.CONTENT = {
               "t": "p",
               "en": "Before every payout today, work it out from the rule in your head, then pay. Five payouts are enough for the rule to settle, and after that the number comes without the arithmetic.",
               "ar": "النهاردة، قبل كل دفعة، احسبها في دماغك من القاعدة وبعدها ادفع. خمس دفعات كفاية عشان القاعدة تثبت، وبعدها الرقم ييجي من غير حساب."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Five chips on a corner (four numbers). What is the win?",
+                "ar": "خمسة شيب على كورنر (أربع أرقام). المكسب كام؟"
+              },
+              "o": [
+                {
+                  "en": "32",
+                  "ar": "٣٢"
+                },
+                {
+                  "en": "40",
+                  "ar": "٤٠"
+                },
+                {
+                  "en": "45",
+                  "ar": "٤٥"
+                },
+                {
+                  "en": "36",
+                  "ar": "٣٦"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "36 ÷ 4 = 9, so it pays 8, and 5 × 8 = 40.",
+                "ar": "٣٦ ÷ ٤ = ٩، فالدفعة ٨، و٥ × ٨ = ٤٠."
+              }
+            },
+            {
+              "q": {
+                "en": "Ten chips on a split. What is the win?",
+                "ar": "عشرة شيب على سبليت. المكسب كام؟"
+              },
+              "o": [
+                {
+                  "en": "180",
+                  "ar": "١٨٠"
+                },
+                {
+                  "en": "170",
+                  "ar": "١٧٠"
+                },
+                {
+                  "en": "160",
+                  "ar": "١٦٠"
+                },
+                {
+                  "en": "340",
+                  "ar": "٣٤٠"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "36 ÷ 2 = 18, so it pays 17, and 10 × 17 = 170.",
+                "ar": "٣٦ ÷ ٢ = ١٨، فالدفعة ١٧، و١٠ × ١٧ = ١٧٠."
+              }
+            },
+            {
+              "q": {
+                "en": "Why does a single number pay 35 and not 36?",
+                "ar": "ليه الرقم الواحد بيدفع ٣٥ مش ٣٦؟"
+              },
+              "o": [
+                {
+                  "en": "Because the casino takes a commission",
+                  "ar": "لأن الكازينو بياخد عمولة"
+                },
+                {
+                  "en": "Because 36 ÷ 1 = 36, and taking one off gives 35",
+                  "ar": "لأن ٣٦ ÷ ١ = ٣٦، وناقص واحد تبقى ٣٥"
+                },
+                {
+                  "en": "Because the zero takes a share",
+                  "ar": "لأن الصفر بياخد نصيب"
+                },
+                {
+                  "en": "Because the wheel has 37 numbers",
+                  "ar": "لأن العجلة ٣٧ رقم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The rule is always 36 over the numbers covered, minus one.",
+                "ar": "القاعدة دايمًا ٣٦ على عدد الأرقام، ناقص واحد."
+              }
+            },
+            {
+              "q": {
+                "en": "Which bet does not come out of the rule cleanly?",
+                "ar": "أنهي رهان مش طالع من القاعدة نظيف؟"
+              },
+              "o": [
+                {
+                  "en": "A six line",
+                  "ar": "الستة لاين"
+                },
+                {
+                  "en": "The first five on 0 and 00",
+                  "ar": "الفرست فايف على ٠ و٠٠"
+                },
+                {
+                  "en": "A dozen",
+                  "ar": "الدستة"
+                },
+                {
+                  "en": "A corner",
+                  "ar": "الكورنر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "36 ÷ 5 = 7.2 and it pays 6, so it is the approximate one.",
+                "ar": "٣٦ ÷ ٥ = ٧.٢ وبيتدفع ٦، فهو الرهان التقريبي."
+              }
+            },
+            {
+              "q": {
+                "en": "A bet is spread over three different spots. How do you pay it?",
+                "ar": "رهان متوزع على تلات أماكن. تدفعه إزاي؟"
+              },
+              "o": [
+                {
+                  "en": "Work the whole thing on the biggest part",
+                  "ar": "تحسبه كله على أكبر جزء"
+                },
+                {
+                  "en": "Work each piece on its own, then add them",
+                  "ar": "تحسب كل جزء لوحده وبعدها تجمع"
+                },
+                {
+                  "en": "Ask the player to split it",
+                  "ar": "تطلب من اللاعب يقسمه"
+                },
+                {
+                  "en": "Pay the average",
+                  "ar": "تدفع المتوسط"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Each piece carries its own payout, and the total is their sum.",
+                "ar": "كل جزء ليه دفعته، والإجمالي مجموعهم."
+              }
             }
           ]
         },
@@ -7990,6 +9313,153 @@ window.CONTENT = {
               "t": "p",
               "en": "This week, count the chips in your hand out loud before they go into the float on every round, and read every slip before you sign it. At the end of the shift, notice whether the count came out clean.",
               "ar": "الأسبوع ده، عدّ الشيبس اللي في إيدك بصوت عالي قبل الفلوت في كل لفة، واقرا كل ورقة قبل ما توقّعها. آخر الشيفت خد بالك العدّ طلع نضيف ولا لأ."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A payout does not feel right. What do you do?",
+                "ar": "دفعة مش مريحالك. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Pay it, the player is waiting",
+                  "ar": "تدفعها، اللاعب مستني"
+                },
+                {
+                  "en": "Say one moment, let me check, and count it again",
+                  "ar": "تقول «لحظة أتأكد» وتعدّها تاني"
+                },
+                {
+                  "en": "Pay half and move on",
+                  "ar": "تدفع نص وتكمّل"
+                },
+                {
+                  "en": "Ask the player what he thinks",
+                  "ar": "تسأل اللاعب رأيه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A second of checking is cheaper than a wrong payout counted on you.",
+                "ar": "ثانية تأكد أرخص من دفعة غلط بتتحسب عليك."
+              }
+            },
+            {
+              "q": {
+                "en": "When do you count the chips in your hand?",
+                "ar": "إمتى تعدّ الشيبس اللي في إيدك؟"
+              },
+              "o": [
+                {
+                  "en": "After they go into the float",
+                  "ar": "بعد ما تدخل الفلوت"
+                },
+                {
+                  "en": "Before they go into the float",
+                  "ar": "قبل ما تدخل الفلوت"
+                },
+                {
+                  "en": "At the end of the shift only",
+                  "ar": "آخر الشيفت بس"
+                },
+                {
+                  "en": "Never, the float is counted at handover",
+                  "ar": "عمرها، الفلوت بيتعد في التسليم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "After is where the argument starts.",
+                "ar": "«بعد» هو المكان اللي الخناق بيبدأ فيه."
+              }
+            },
+            {
+              "q": {
+                "en": "You find a difference in the count mid-shift. What now?",
+                "ar": "لقيت فرق في العدّ في نص الشيفت. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Cover it and keep going",
+                  "ar": "تغطيه وتكمّل"
+                },
+                {
+                  "en": "Say it in that moment",
+                  "ar": "تقوله في نفس اللحظة"
+                },
+                {
+                  "en": "Wait until the handover",
+                  "ar": "تستنى التسليم"
+                },
+                {
+                  "en": "Write it in your own notes only",
+                  "ar": "تكتبه في ورقتك بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A hidden difference grows until nobody can trace it.",
+                "ar": "الفرق المخبّي بيكبر لحد ما محدش يعرف مصدره."
+              }
+            },
+            {
+              "q": {
+                "en": "The inspector tells you to carry on and you are not sure. What is right?",
+                "ar": "الإنسپكتور قالك كمّل وانت مش متأكد. الصح إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Refuse until he agrees with you",
+                  "ar": "ترفض لحد ما يوافقك"
+                },
+                {
+                  "en": "Say your objection once, carry on as told, and write that you raised it",
+                  "ar": "تقول اعتراضك مرة، وتكمّل باللي اتقال، وتكتب إنك قلت اعتراضك"
+                },
+                {
+                  "en": "Carry on and say nothing",
+                  "ar": "تكمّل وتسكت"
+                },
+                {
+                  "en": "Ask another dealer what to do",
+                  "ar": "تسأل ديلر تاني"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Objection once, then the record, keeps the shift moving and protects you.",
+                "ar": "اعتراض مرة وبعدها السجل: بيمشي الشيفت ويحميك."
+              }
+            },
+            {
+              "q": {
+                "en": "Why count out loud?",
+                "ar": "ليه العدّ بصوت عالي؟"
+              },
+              "o": [
+                {
+                  "en": "So the inspector can hear",
+                  "ar": "عشان الإنسپكتور يسمع"
+                },
+                {
+                  "en": "So your head does not skip a stack",
+                  "ar": "عشان دماغك ما تعدّيش على ستاك"
+                },
+                {
+                  "en": "Because it is the rule",
+                  "ar": "لأنها القاعدة"
+                },
+                {
+                  "en": "So the player trusts you",
+                  "ar": "عشان اللاعب يثق فيك"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The voice is a check on your own eyes.",
+                "ar": "الصوت رقابة على عينك إنت."
+              }
             }
           ]
         }
@@ -8579,9 +10049,9 @@ window.CONTENT = {
     },
     {
       "id": "inspector",
-      "live": false,
+      "live": true,
       "glyph": "🔍",
-      "minutes": 55,
+      "minutes": 12,
       "title": {
         "en": "Inspector",
         "ar": "انسبكتور"
@@ -8619,13 +10089,277 @@ window.CONTENT = {
           "en": "Writing the shift report and reporting incidents",
           "ar": "تكتب تقرير الشيفت وتقول للمانجر لو حصلت مشكلة"
         }
+      ],
+      "lessons": [
+        {
+          "id": "n1",
+          "minutes": 12,
+          "title": {
+            "en": "Manners are not a luxury",
+            "ar": "الأدب مش رفاهية"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Rudeness at work is not a small thing. The one who is treated badly pays for it, and so does everyone who watched.",
+              "ar": "الخشونة في الشغل مش حاجة صغيرة. اللي بيتعامل وحش بيدفع تمنها، واللي بيتفرج بيدفع كمان."
+            },
+            {
+              "t": "h",
+              "en": "What it actually costs",
+              "ar": "بتكلّف إيه فعلًا"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Of people who were treated rudely once: 66% cut back their effort, 80% lost time worrying about what happened, and 12% left the job.",
+                "One company put the bill at about 12 million dollars a year.",
+                "The ones watching are hit too: in a study where a group member was insulted, the performance of the people who only watched dropped, even though nothing was said to them.",
+                "It spreads. Being around it makes people carriers of it without noticing."
+              ],
+              "ar": [
+                "من اللي اتعاملوا بخشونة مرة واحدة: ٦٦٪ قللوا مجهودهم، و٨٠٪ ضيعوا وقت في التفكير في اللي حصل، و١٢٪ سابوا الشغل.",
+                "شركة واحدة حسبت الفاتورة بحوالي ١٢ مليون دولار في السنة.",
+                "واللي بيتفرج بيتأثر كمان: في دراسة اتقالت فيها إهانة لواحد في مجموعة، أداء اللي شافوا بس نزل، من غير ما حد يكلمهم.",
+                "والحكاية بتنتقل: القعدة جنب الخشونة بتخلي الناس ناقلين ليها من غير ما يحسوا."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "Why it keeps happening",
+              "ar": "ليه بتفضل موجودة"
+            },
+            {
+              "t": "p",
+              "en": "Two reasons: pressure, and the belief that being civil makes you look less like a leader. The opposite is what the evidence says: in one firm, people seen as civil were twice as likely to be seen as leaders, and their work was rated better. Warmth and competence read together, not against each other.",
+              "ar": "سببين: الضغط، والاعتقاد إن الأدب بيخليك تبان أقل قيادة. العكس هو اللي بيحصل: في شركة، اللي بيتعاملوا بأدب اتشافوا كقادة ضعف التانيين، وشغلهم اتقيّم أحسن. الدفء والكفاءة بيتقروا مع بعض، مش ضد بعض."
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "An inspector corrects a dealer in front of the team. The dealer is embarrassed, and the ones standing next to him learn two things: that a mistake gets exposed, and that it is not safe to be seen making one. After that they hide mistakes instead of raising them, and the floor loses its early warning.",
+              "ar": "إنسپكتور بيصحح ديلر قدام الفريق. الديلر بيتكسف، واللي واقفين جنبه بيتعلموا حاجتين: إن الغلط بيتفضح، وإنه مش آمن إن حد يشوفك بتغلط. بعدها يخبوا الغلط بدل ما يقولوه، والأرض بتخسر الإنذار المبكر بتاعها."
+            },
+            {
+              "t": "p",
+              "en": "A shift manager says one sharp sentence to one man in the briefing. The sentence takes a second. The people who heard it think about it for the whole shift, and two of them are careful with him from then on.",
+              "ar": "شيفت مانجر قال جملة حادة لواحد في البريفينج. الجملة بتاخد ثانية. اللي سمعها بيفضل يفكر فيها الشيفت كله، واتنين منهم بيبقوا حريصين معاه من بعدها."
+            },
+            {
+              "t": "p",
+              "en": "A joke about a colleague in the break. The room laughs, the man it was about remembers it for years, and everyone who laughed learned that this is allowed here.",
+              "ar": "نكتة عن زميل في البريك. الأوضة بتضحك، واللي عليها بيفتكرها سنين، وكل اللي ضحك اتعلم إن ده مسموح هنا."
+            },
+            {
+              "t": "p",
+              "en": "The phone in the meeting. The man talking sees you looking at your screen, and next time he does not bring the idea. Nobody says anything, and the ideas stop.",
+              "ar": "الموبايل في الاجتماع. اللي بيتكلم شافك بتبص في شاشتك، والمرة الجاية مش هيجيب فكرة. محدش قال حاجة، والأفكار بتوقف."
+            },
+            {
+              "t": "p",
+              "en": "And the small things that work are genuinely small: thank you, that fixed the shift, said about one specific thing. Sharing the credit in front of the people above you. Listening to the end. Asking a question you do not know the answer to.",
+              "ar": "والحاجات الصغيرة اللي بتشتغل صغيرة فعلًا: «شكرًا، ده ظبط الشيفت» على حاجة محددة. إنك تدي الفضل قدام اللي فوقك. تسمع لآخر الكلام. تسأل سؤال إنت مش عارف جوابه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Manners are not softness. You can say no clearly and stay respectful in the same sentence, and people hear both halves. The manager who cannot say no without raising his voice is not strong, he is limited.",
+              "ar": "الأدب مش ميوعة. تقدر تقول «لأ» بوضوح وتفضل محترم في نفس الجملة، والناس بتسمع النصين. المدير اللي مش قادر يقول لأ من غير ما يعلّي صوته مش قوي، هو محدود."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking sharpness makes people listen. People obey the one they fear until they find a way out, and they listen to the one who respects them. Fear gets you a quiet shift; respect gets you a shift that tells you the truth.",
+              "ar": "الغلطة الشائعة إنك تفتكر الحدّة بتخلي الناس تسمع. الناس بتطيع اللي بتخافه لحد ما تلاقي مخرج، وبتسمع اللي بيحترمها. الخوف بيجيب شيفت ساكت، والاحترام بيجيب شيفت بيقولك الحق."
+            },
+            {
+              "t": "p",
+              "en": "One exception: danger or cheating. There firmness is required, and firmness is a clear decision in a normal voice. Firmness is not an insult, and an insult in a crisis costs you the team's attention at the moment you need it most.",
+              "ar": "وفي استثناء: الخطر أو الغش. هناك الحسم مطلوب، والحسم قرار واضح بصوت عادي. الحسم مش إهانة، والإهانة في لحظة أزمة بتكلفك انتباه الفريق في اللحظة اللي إنت محتاجه فيها."
+            },
+            {
+              "t": "p",
+              "en": "And one more: it travels. A team where people say thank you gets more thank you back, and a team where the manager snaps gets snapping back. You are setting the tone whether you mean to or not.",
+              "ar": "ونقطة كمان: الحكاية بتنتقل. الفريق اللي فيه شكر بيرجع له شكر، والفريق اللي مديره بيصرخ بيرجع له صراخ. إنت بتحدد النغمة، سواء قصدت أو لأ."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the team decides whether you are safe to work with by watching how you treat someone who has nothing to give you. That decision is made in seconds, and it is very hard to reverse.",
+              "ar": "وآخر حاجة: الفريق بيقرر إنت آمن تشتغل معاه ولا لأ من طريقة تعاملك مع حد مش في إيده حاجة. القرار ده بيتاخد في ثواني، وصعب جدًا يتغير."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "In one briefing this week, hold back one sharp sentence and replace it with a question: what happened? Then watch the room, not the man you asked.",
+              "ar": "في بريفينج واحد الأسبوع ده، امنع جملة حادة واحدة وبدّلها بسؤال: «إيه اللي حصل؟» وبعدها بص على الأوضة، مش على اللي سألته."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Someone was treated rudely once. What does the evidence say happens?",
+                "ar": "حد اتعامل بخشونة مرة واحدة. الأرقام بتقول بيحصل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing lasting",
+                  "ar": "مفيش حاجة بتفضل"
+                },
+                {
+                  "en": "Most cut back their effort, many lose time worrying, and some leave",
+                  "ar": "أغلبهم بيقللوا مجهودهم، وكثير بيضيعوا وقت في التفكير، وبعضهم بيسيب الشغل"
+                },
+                {
+                  "en": "They work harder to prove themselves",
+                  "ar": "بيشتغلوا أكتر يثبتوا نفسهم"
+                },
+                {
+                  "en": "Only their mood changes",
+                  "ar": "مزاجهم بس بيتغير"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "66% cut effort, 80% lost time worrying, 12% left the job.",
+                "ar": "٦٦٪ قللوا المجهود، و٨٠٪ ضيعوا وقت في التفكير، و١٢٪ سابوا الشغل."
+              }
+            },
+            {
+              "q": {
+                "en": "What happens to the people who only watched it happen?",
+                "ar": "اللي بيتفرجوا بس بيحصلهم إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing, it was not directed at them",
+                  "ar": "مفيش، الحكاية مش ليهم"
+                },
+                {
+                  "en": "Their performance drops too",
+                  "ar": "أداءهم بينزل كمان"
+                },
+                {
+                  "en": "They work harder",
+                  "ar": "بيشتغلوا أكتر"
+                },
+                {
+                  "en": "They forget it quickly",
+                  "ar": "بينسوها بسرعة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "In the group study, the watchers' performance dropped with nothing said to them.",
+                "ar": "في الدراسة، أداء اللي شافوا نزل من غير ما حد يكلمهم."
+              }
+            },
+            {
+              "q": {
+                "en": "Why do people think they should not be civil?",
+                "ar": "ليه الناس بتفتكر إن الأدب مش مطلوب منهم؟"
+              },
+              "o": [
+                {
+                  "en": "Because it takes time",
+                  "ar": "لأنه بياخد وقت"
+                },
+                {
+                  "en": "Because they think it makes them look less like a leader",
+                  "ar": "لأنهم فاكرين إنه بيخليهم يبانوا أقل قيادة"
+                },
+                {
+                  "en": "Because the guests do not notice",
+                  "ar": "لأن الضيوف مش واخدين بالهم"
+                },
+                {
+                  "en": "Because it is not in the rules",
+                  "ar": "لأنه مش في القواعد"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "And the evidence says the opposite: civil people were seen as leaders twice as often.",
+                "ar": "والدليل بيقول العكس: اللي بيتعاملوا بأدب اتشافوا كقادة ضعف التانيين."
+              }
+            },
+            {
+              "q": {
+                "en": "An inspector corrects a dealer in front of the team. What do the ones standing next to him learn?",
+                "ar": "إنسپكتور صحح ديلر قدام الفريق. اللي واقفين جنبه بيتعلموا إيه؟"
+              },
+              "o": [
+                {
+                  "en": "To be careful and precise",
+                  "ar": "إنهم يبقوا حريصين ودقيقين"
+                },
+                {
+                  "en": "That mistakes get exposed, so they hide them next time",
+                  "ar": "إن الغلط بيتفضح، فبيخبوه المرة الجاية"
+                },
+                {
+                  "en": "Nothing, it is not their business",
+                  "ar": "مفيش، ده مش شغلهم"
+                },
+                {
+                  "en": "That the inspector cares",
+                  "ar": "إن الإنسپكتور مهتم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The floor loses its early warning when mistakes are exposed instead of raised.",
+                "ar": "الأرض بتخسر الإنذار المبكر لما الغلط يتفضح بدل ما يتقال."
+              }
+            },
+            {
+              "q": {
+                "en": "Is firmness the same as an insult in a crisis?",
+                "ar": "الحسم زي الإهانة في الأزمة؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, both get people moving",
+                  "ar": "أيوه، الاتنين بيحركوا الناس"
+                },
+                {
+                  "en": "No: firmness is a clear decision in a normal voice",
+                  "ar": "لأ: الحسم قرار واضح بصوت عادي"
+                },
+                {
+                  "en": "No, an insult works better",
+                  "ar": "لأ، الإهانة بتشتغل أحسن"
+                },
+                {
+                  "en": "It depends on the shift",
+                  "ar": "حسب الشيفت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "An insult costs you the team's attention at the moment you need it most.",
+                "ar": "الإهانة بتكلفك انتباه الفريق في اللحظة اللي إنت محتاجه فيها."
+              }
+            }
+          ]
+        }
       ]
     },
     {
       "id": "manager",
-      "live": false,
+      "live": true,
       "glyph": "🗝️",
-      "minutes": 60,
+      "minutes": 12,
       "title": {
         "en": "Shift manager",
         "ar": "شيفت مانجر"
@@ -8662,6 +10396,270 @@ window.CONTENT = {
         {
           "en": "Emergency procedures and incident command",
           "ar": "إجراءات الطوارئ وإدارة الموقف"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "n1",
+          "minutes": 12,
+          "title": {
+            "en": "Manners are not a luxury",
+            "ar": "الأدب مش رفاهية"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Rudeness at work is not a small thing. The one who is treated badly pays for it, and so does everyone who watched.",
+              "ar": "الخشونة في الشغل مش حاجة صغيرة. اللي بيتعامل وحش بيدفع تمنها، واللي بيتفرج بيدفع كمان."
+            },
+            {
+              "t": "h",
+              "en": "What it actually costs",
+              "ar": "بتكلّف إيه فعلًا"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Of people who were treated rudely once: 66% cut back their effort, 80% lost time worrying about what happened, and 12% left the job.",
+                "One company put the bill at about 12 million dollars a year.",
+                "The ones watching are hit too: in a study where a group member was insulted, the performance of the people who only watched dropped, even though nothing was said to them.",
+                "It spreads. Being around it makes people carriers of it without noticing."
+              ],
+              "ar": [
+                "من اللي اتعاملوا بخشونة مرة واحدة: ٦٦٪ قللوا مجهودهم، و٨٠٪ ضيعوا وقت في التفكير في اللي حصل، و١٢٪ سابوا الشغل.",
+                "شركة واحدة حسبت الفاتورة بحوالي ١٢ مليون دولار في السنة.",
+                "واللي بيتفرج بيتأثر كمان: في دراسة اتقالت فيها إهانة لواحد في مجموعة، أداء اللي شافوا بس نزل، من غير ما حد يكلمهم.",
+                "والحكاية بتنتقل: القعدة جنب الخشونة بتخلي الناس ناقلين ليها من غير ما يحسوا."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "Why it keeps happening",
+              "ar": "ليه بتفضل موجودة"
+            },
+            {
+              "t": "p",
+              "en": "Two reasons: pressure, and the belief that being civil makes you look less like a leader. The opposite is what the evidence says: in one firm, people seen as civil were twice as likely to be seen as leaders, and their work was rated better. Warmth and competence read together, not against each other.",
+              "ar": "سببين: الضغط، والاعتقاد إن الأدب بيخليك تبان أقل قيادة. العكس هو اللي بيحصل: في شركة، اللي بيتعاملوا بأدب اتشافوا كقادة ضعف التانيين، وشغلهم اتقيّم أحسن. الدفء والكفاءة بيتقروا مع بعض، مش ضد بعض."
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "An inspector corrects a dealer in front of the team. The dealer is embarrassed, and the ones standing next to him learn two things: that a mistake gets exposed, and that it is not safe to be seen making one. After that they hide mistakes instead of raising them, and the floor loses its early warning.",
+              "ar": "إنسپكتور بيصحح ديلر قدام الفريق. الديلر بيتكسف، واللي واقفين جنبه بيتعلموا حاجتين: إن الغلط بيتفضح، وإنه مش آمن إن حد يشوفك بتغلط. بعدها يخبوا الغلط بدل ما يقولوه، والأرض بتخسر الإنذار المبكر بتاعها."
+            },
+            {
+              "t": "p",
+              "en": "A shift manager says one sharp sentence to one man in the briefing. The sentence takes a second. The people who heard it think about it for the whole shift, and two of them are careful with him from then on.",
+              "ar": "شيفت مانجر قال جملة حادة لواحد في البريفينج. الجملة بتاخد ثانية. اللي سمعها بيفضل يفكر فيها الشيفت كله، واتنين منهم بيبقوا حريصين معاه من بعدها."
+            },
+            {
+              "t": "p",
+              "en": "A joke about a colleague in the break. The room laughs, the man it was about remembers it for years, and everyone who laughed learned that this is allowed here.",
+              "ar": "نكتة عن زميل في البريك. الأوضة بتضحك، واللي عليها بيفتكرها سنين، وكل اللي ضحك اتعلم إن ده مسموح هنا."
+            },
+            {
+              "t": "p",
+              "en": "The phone in the meeting. The man talking sees you looking at your screen, and next time he does not bring the idea. Nobody says anything, and the ideas stop.",
+              "ar": "الموبايل في الاجتماع. اللي بيتكلم شافك بتبص في شاشتك، والمرة الجاية مش هيجيب فكرة. محدش قال حاجة، والأفكار بتوقف."
+            },
+            {
+              "t": "p",
+              "en": "And the small things that work are genuinely small: thank you, that fixed the shift, said about one specific thing. Sharing the credit in front of the people above you. Listening to the end. Asking a question you do not know the answer to.",
+              "ar": "والحاجات الصغيرة اللي بتشتغل صغيرة فعلًا: «شكرًا، ده ظبط الشيفت» على حاجة محددة. إنك تدي الفضل قدام اللي فوقك. تسمع لآخر الكلام. تسأل سؤال إنت مش عارف جوابه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Manners are not softness. You can say no clearly and stay respectful in the same sentence, and people hear both halves. The manager who cannot say no without raising his voice is not strong, he is limited.",
+              "ar": "الأدب مش ميوعة. تقدر تقول «لأ» بوضوح وتفضل محترم في نفس الجملة، والناس بتسمع النصين. المدير اللي مش قادر يقول لأ من غير ما يعلّي صوته مش قوي، هو محدود."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking sharpness makes people listen. People obey the one they fear until they find a way out, and they listen to the one who respects them. Fear gets you a quiet shift; respect gets you a shift that tells you the truth.",
+              "ar": "الغلطة الشائعة إنك تفتكر الحدّة بتخلي الناس تسمع. الناس بتطيع اللي بتخافه لحد ما تلاقي مخرج، وبتسمع اللي بيحترمها. الخوف بيجيب شيفت ساكت، والاحترام بيجيب شيفت بيقولك الحق."
+            },
+            {
+              "t": "p",
+              "en": "One exception: danger or cheating. There firmness is required, and firmness is a clear decision in a normal voice. Firmness is not an insult, and an insult in a crisis costs you the team's attention at the moment you need it most.",
+              "ar": "وفي استثناء: الخطر أو الغش. هناك الحسم مطلوب، والحسم قرار واضح بصوت عادي. الحسم مش إهانة، والإهانة في لحظة أزمة بتكلفك انتباه الفريق في اللحظة اللي إنت محتاجه فيها."
+            },
+            {
+              "t": "p",
+              "en": "And one more: it travels. A team where people say thank you gets more thank you back, and a team where the manager snaps gets snapping back. You are setting the tone whether you mean to or not.",
+              "ar": "ونقطة كمان: الحكاية بتنتقل. الفريق اللي فيه شكر بيرجع له شكر، والفريق اللي مديره بيصرخ بيرجع له صراخ. إنت بتحدد النغمة، سواء قصدت أو لأ."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the team decides whether you are safe to work with by watching how you treat someone who has nothing to give you. That decision is made in seconds, and it is very hard to reverse.",
+              "ar": "وآخر حاجة: الفريق بيقرر إنت آمن تشتغل معاه ولا لأ من طريقة تعاملك مع حد مش في إيده حاجة. القرار ده بيتاخد في ثواني، وصعب جدًا يتغير."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "In one briefing this week, hold back one sharp sentence and replace it with a question: what happened? Then watch the room, not the man you asked.",
+              "ar": "في بريفينج واحد الأسبوع ده، امنع جملة حادة واحدة وبدّلها بسؤال: «إيه اللي حصل؟» وبعدها بص على الأوضة، مش على اللي سألته."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Someone was treated rudely once. What does the evidence say happens?",
+                "ar": "حد اتعامل بخشونة مرة واحدة. الأرقام بتقول بيحصل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing lasting",
+                  "ar": "مفيش حاجة بتفضل"
+                },
+                {
+                  "en": "Most cut back their effort, many lose time worrying, and some leave",
+                  "ar": "أغلبهم بيقللوا مجهودهم، وكثير بيضيعوا وقت في التفكير، وبعضهم بيسيب الشغل"
+                },
+                {
+                  "en": "They work harder to prove themselves",
+                  "ar": "بيشتغلوا أكتر يثبتوا نفسهم"
+                },
+                {
+                  "en": "Only their mood changes",
+                  "ar": "مزاجهم بس بيتغير"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "66% cut effort, 80% lost time worrying, 12% left the job.",
+                "ar": "٦٦٪ قللوا المجهود، و٨٠٪ ضيعوا وقت في التفكير، و١٢٪ سابوا الشغل."
+              }
+            },
+            {
+              "q": {
+                "en": "What happens to the people who only watched it happen?",
+                "ar": "اللي بيتفرجوا بس بيحصلهم إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing, it was not directed at them",
+                  "ar": "مفيش، الحكاية مش ليهم"
+                },
+                {
+                  "en": "Their performance drops too",
+                  "ar": "أداءهم بينزل كمان"
+                },
+                {
+                  "en": "They work harder",
+                  "ar": "بيشتغلوا أكتر"
+                },
+                {
+                  "en": "They forget it quickly",
+                  "ar": "بينسوها بسرعة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "In the group study, the watchers' performance dropped with nothing said to them.",
+                "ar": "في الدراسة، أداء اللي شافوا نزل من غير ما حد يكلمهم."
+              }
+            },
+            {
+              "q": {
+                "en": "Why do people think they should not be civil?",
+                "ar": "ليه الناس بتفتكر إن الأدب مش مطلوب منهم؟"
+              },
+              "o": [
+                {
+                  "en": "Because it takes time",
+                  "ar": "لأنه بياخد وقت"
+                },
+                {
+                  "en": "Because they think it makes them look less like a leader",
+                  "ar": "لأنهم فاكرين إنه بيخليهم يبانوا أقل قيادة"
+                },
+                {
+                  "en": "Because the guests do not notice",
+                  "ar": "لأن الضيوف مش واخدين بالهم"
+                },
+                {
+                  "en": "Because it is not in the rules",
+                  "ar": "لأنه مش في القواعد"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "And the evidence says the opposite: civil people were seen as leaders twice as often.",
+                "ar": "والدليل بيقول العكس: اللي بيتعاملوا بأدب اتشافوا كقادة ضعف التانيين."
+              }
+            },
+            {
+              "q": {
+                "en": "An inspector corrects a dealer in front of the team. What do the ones standing next to him learn?",
+                "ar": "إنسپكتور صحح ديلر قدام الفريق. اللي واقفين جنبه بيتعلموا إيه؟"
+              },
+              "o": [
+                {
+                  "en": "To be careful and precise",
+                  "ar": "إنهم يبقوا حريصين ودقيقين"
+                },
+                {
+                  "en": "That mistakes get exposed, so they hide them next time",
+                  "ar": "إن الغلط بيتفضح، فبيخبوه المرة الجاية"
+                },
+                {
+                  "en": "Nothing, it is not their business",
+                  "ar": "مفيش، ده مش شغلهم"
+                },
+                {
+                  "en": "That the inspector cares",
+                  "ar": "إن الإنسپكتور مهتم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The floor loses its early warning when mistakes are exposed instead of raised.",
+                "ar": "الأرض بتخسر الإنذار المبكر لما الغلط يتفضح بدل ما يتقال."
+              }
+            },
+            {
+              "q": {
+                "en": "Is firmness the same as an insult in a crisis?",
+                "ar": "الحسم زي الإهانة في الأزمة؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, both get people moving",
+                  "ar": "أيوه، الاتنين بيحركوا الناس"
+                },
+                {
+                  "en": "No: firmness is a clear decision in a normal voice",
+                  "ar": "لأ: الحسم قرار واضح بصوت عادي"
+                },
+                {
+                  "en": "No, an insult works better",
+                  "ar": "لأ، الإهانة بتشتغل أحسن"
+                },
+                {
+                  "en": "It depends on the shift",
+                  "ar": "حسب الشيفت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "An insult costs you the team's attention at the moment you need it most.",
+                "ar": "الإهانة بتكلفك انتباه الفريق في اللحظة اللي إنت محتاجه فيها."
+              }
+            }
+          ]
         }
       ]
     }
