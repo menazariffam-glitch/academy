@@ -99,7 +99,7 @@ function h(tag, cls, html) { var e = document.createElement(tag); if (cls) e.cla
 function $(id) { return document.getElementById(id); }
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function toast(msg) { var el = $('toast'); if (!el) return; el.textContent = msg; el.className = 'toast on'; clearTimeout(el._t); el._t = setTimeout(function () { el.className = 'toast'; }, 2200); }
-function num(n) { return (n == null ? 0 : n).toLocaleString(S.lang === 'ar' ? 'ar-EG' : 'en-US'); }
+function num(n) { return (n == null ? 0 : n).toLocaleString('en-US'); }
 function today() { try { return new Date().toLocaleDateString(S.lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return new Date().toDateString(); } }
 
 /* ---------------- api (jsonp) ---------------- */
