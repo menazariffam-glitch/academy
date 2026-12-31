@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -64,11 +64,11 @@ window.CONTENT = {
               "t": "ul",
               "en": [
                 "The dealer has to be loud and clear when he announces the bets. That is part of the job.",
-                "The problem is not the voice. The problem is arguing and answering back, which holds the table up."
+                "But your voice should not be loud when you are talking to a colleague or a guest. Arguing and too much back and forth is what makes the problem."
               ],
               "ar": [
                 "صوت الديلر لازم يبقى عالي وواضح في إعلان الرهانات — ده جزء من الشغل.",
-                "المشكلة مش في الصوت، المشكلة في الجدل والرد الزيادة اللي بيعطّل الطربيزة."
+                "بس مينفعش صوتك يبقى عالي وانت بتكلم زميلك أو ضيف. الجدال والرد الكتير هو اللي بيعمل المشكلة."
               ]
             },
             {
@@ -481,7 +481,7 @@ window.CONTENT = {
                 "A guest who has had too much: do not serve more, do not comment, do not joke about it with the table."
               ],
               "ar": [
-                "لو الضيف بقى بيتكلم بصوت عالي، متردش عليه بنفس الأسلوب. خليك في الإجراء، ومتجادلش.",
+                "لو الضيف بقى بيتكلم بصوت عالي، متعليش صوتك انت كمان. خليك في الإجراء، ومتجادلش.",
                 "متلمسوش، متأوشرش عليه، ومتبتسمش في وشه.",
                 "ندّي الانسبكتور بدري، قبل ما الموضوع يكبر.",
                 "الضيف اللي شرب زيادة: متخدمهوش تاني، ومتعلقش، ومتهزرش مع الطاولة في الموضوع."
