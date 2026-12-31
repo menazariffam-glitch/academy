@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -5209,6 +5209,1523 @@ window.CONTENT = {
               "why": {
                 "en": "Improvement in the numbers is the proof, not what was announced.",
                 "ar": "التحسن في الأرقام هو الدليل، مش اللي اتعلن."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b22",
+          "minutes": 12,
+          "title": {
+            "en": "Smart overlooking",
+            "ar": "التغافل الذكي"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Not every mistake needs a reckoning. Sometimes the one who leaves a man a door to walk out of keeps him, and the one who takes the door away gets an enemy who is still on the floor every night.",
+              "ar": "مش كل غلطة محتاجة وقفة. ساعات اللي بيسيب لحد باب يخرج منه بكلامه بيكسبه، واللي بيسحب منه الباب بيكسب خصم فضل على الأرض كل ليلة."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Overlooking is not silence about everything: it is choosing which mistake deserves a stop and which deserves to pass.",
+                "A cornered man either fights or runs, and either way you lost something.",
+                "It works once or twice. When it becomes the habit, it has become weakness."
+              ],
+              "ar": [
+                "التغافل مش سكوت عن كل حاجة: هو إنك تختار الغلطة اللي تستاهل وقفة، واللي تستاهل تعدي.",
+                "اللي بيتحاصر إما بيتخانق أو بيهرب، وفي الحالتين إنت خسرت حاجة.",
+                "بيشتغل مرة أو مرتين. لما يبقى عادة، يبقى ضعف."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A dealer was absent without permission and you know there was something behind it. Stop him in front of the team and he defends himself, then works scared instead of working. Talk to him once, in a closed room: you were out without permission, and I know there is something. I want to hear it from you.",
+              "ar": "ديلر غاب من غير إذن وإنت عارف إن في حاجة وراها. لو وقفته قدام الفريق، هيدافع عن نفسه، وبعدها هيشتغل خايف مش شغال. الكلام في مكان مقفول، مرة واحدة: «إنت غبت من غير إذن، وأنا عارف إن في حاجة. عايز أسمعها منك»."
+            },
+            {
+              "t": "p",
+              "en": "Someone misses a small detail: chips not squared, a call a little quiet. If you stop on every detail you become an inspector of details instead of a manager of a floor. Ask one question: does this touch the money or the guest? If not, let it pass.",
+              "ar": "واحد فاته تفصيلة صغيرة: شيب مش مرتب، إعلان صوته واطي. لو وقفت على كل تفصيلة تبقى مفتش تفاصيل مش مدير أرض. اسأل سؤال واحد: التفصيلة دي بتلمس الفلوس ولا الضيف؟ لو لأ، عدّي."
+            },
+            {
+              "t": "p",
+              "en": "A colleague said the wrong thing in the break and you heard it. Answer him in front of people and you took it to the next level. Let it pass and he knows you heard, which is usually enough.",
+              "ar": "زميل قال كلمة غلط في البريك وإنت سمعتها. لو رديت قدام الناس، خدتها لمستوى تاني. لو عدّيت، عرف إنك سمعت، وده كفاية في أغلب الأوقات."
+            },
+            {
+              "t": "p",
+              "en": "And the one who uses your overlooking: he now gets something wrong every week. That is not the moment for overlooking, that is the moment for a limit: this has happened three times, and this is what happens next time.",
+              "ar": "وواحد بيستغل إنك بتعدّي: بقى كل أسبوع بيغلط. ده مش وقت التغافل، ده وقت الحد: «الموضوع ده اتكرر تلات مرات، وده اللي هيحصل المرة الجاية»."
+            },
+            {
+              "t": "p",
+              "en": "And when you do overlook something, do not tell anyone you overlooked it. Overlooking that gets mentioned becomes a favour, and a favour turns into a debt the man resents paying.",
+              "ar": "ولما تتغاضى، ما تحكيش لحد إنك تغاضيت. التغافل اللي بيتقال بيبقى مِنّة، والمِنّة بتتحول لدَين بيزعل اللي عليه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Overlooking buys you time and information. The man who was not stripped bare in front of the team usually comes and tells you the truth himself the next day, and the truth is worth more than the reckoning you gave up.",
+              "ar": "التغافل بيشتري وقت ومعلومة. اللي ما اتعرّاش قدام الفريق بييجي يقولك الحق بنفسه في الغالب تاني يوم، والحق أغلى من الوقفة اللي سبتها."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is mixing overlooking with silence about a mistake that hurts someone: money, safety, cheating. That is not overlooking, that is covering a wrong, and the floor pays for it later.",
+              "ar": "الغلطة الشائعة إنك تخلط التغافل بالسكوت عن غلط بيضر حد: فلوس، سلامة، غش. ده مش تغافل، ده ستر على غلط، والأرض بتدفع تمنه بعدين."
+            },
+            {
+              "t": "p",
+              "en": "One exception: a mistake that repeats after you have spoken about it is not a candidate for overlooking any more, it is a decision waiting to be taken. Overlook once, set the limit once, decide after that.",
+              "ar": "وفي استثناء: الغلطة اللي بتتكرر بعد ما اتكلمت فيها مش مرشحة للتغافل تاني، دي قرار مستني يتاخد. تغاضى مرة، وحط الحد مرة، وقرر بعدها."
+            },
+            {
+              "t": "p",
+              "en": "And one more: the one who overlooks everything is liked for a month and respected for none. A team respects the one who knows where he stands, even when it complains about him.",
+              "ar": "ونقطة كمان: اللي بيتغاضى عن كل حاجة بيبقى محبوب شهر، ومش محترم ولا سنة. الفريق بيحترم اللي عارف هو فين، ولو بيشتكي منه."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: overlooking needs you to be watching. The one who is not watching is not overlooking, he is absent, and the difference shows the first time something small grows into a problem.",
+              "ar": "وآخر حاجة: التغافل محتاج إنك تكون شايف. اللي مش شايف مش بيتغاضى، هو غايب، والفرق بيبان أول مرة حاجة صغيرة تكبر لمشكلة."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week pick one small mistake you would normally stop on, and let it pass without mentioning it. Then pick one that touches money, safety or a guest, and deal with it clearly. Notice how each of the two felt and what each one changed.",
+              "ar": "الأسبوع ده اختار غلطة صغيرة إنت عادةً بتوقف عليها، وسيبها من غير ما تذكرها. وبعدها اختار غلطة بتلمس فلوس أو سلامة أو ضيف، وتعالجها بوضوح. وخد بالك كل واحدة حسّت بإيه وغيّرت إيه."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A dealer was absent without permission and you know there is something behind it. What is the move?",
+                "ar": "ديلر غاب من غير إذن وإنت عارف إن في حاجة وراها. الحركة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Stop him in front of the team",
+                  "ar": "توقفه قدام الفريق"
+                },
+                {
+                  "en": "Talk to him once in a closed room and ask to hear it from him",
+                  "ar": "تتكلم معاه مرة في مكان مقفول وتطلب تسمعها منه"
+                },
+                {
+                  "en": "Say nothing and watch him",
+                  "ar": "تسكت وتراقبه"
+                },
+                {
+                  "en": "Take him off the table for a week",
+                  "ar": "تشيله من الطربيزة أسبوع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The public stop gets a defence and a scared worker; the closed room gets the truth.",
+                "ar": "الوقفة قدام الناس بتجيب دفاع وموظف خايف، والمكان المقفول بيجيب الحق."
+              }
+            },
+            {
+              "q": {
+                "en": "How do you decide whether a small detail deserves a stop?",
+                "ar": "إزاي تقرر التفصيلة الصغيرة تستاهل وقفة ولا لأ؟"
+              },
+              "o": [
+                {
+                  "en": "If it annoys you",
+                  "ar": "لو ضايقتك"
+                },
+                {
+                  "en": "If it touches the money or the guest",
+                  "ar": "لو بتلمس الفلوس ولا الضيف"
+                },
+                {
+                  "en": "If someone else saw it",
+                  "ar": "لو حد تاني شافها"
+                },
+                {
+                  "en": "Always",
+                  "ar": "دايماً"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Stopping on everything makes you an inspector of details, not a manager of a floor.",
+                "ar": "الوقفة على كل حاجة بتخليك مفتش تفاصيل مش مدير أرض."
+              }
+            },
+            {
+              "q": {
+                "en": "The same man keeps getting something wrong every week after you let it pass. What now?",
+                "ar": "نفس الشخص بيغلط كل أسبوع بعد ما عدّيت. تعمل إيه دلوقتي؟"
+              },
+              "o": [
+                {
+                  "en": "Keep overlooking, he will learn",
+                  "ar": "تفضل تتغاضى، هيتعلم"
+                },
+                {
+                  "en": "Set a clear limit: it has happened three times, and this is what happens next",
+                  "ar": "تحط حد واضح: اتكرر تلات مرات، وده اللي هيحصل بعد كده"
+                },
+                {
+                  "en": "Stop him in front of everyone",
+                  "ar": "توقفه قدام الكل"
+                },
+                {
+                  "en": "Move him to another table quietly",
+                  "ar": "تنقله طربيزة في سكوت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Overlooking once is generosity; after the third time it is weakness.",
+                "ar": "التغافل مرة كرم، وبعد التالتة بيبقى ضعف."
+              }
+            },
+            {
+              "q": {
+                "en": "When is overlooking the wrong word for what you are doing?",
+                "ar": "إمتى «التغافل» مش الكلمة الصح للي إنت بتعمله؟"
+              },
+              "o": [
+                {
+                  "en": "When the mistake is small",
+                  "ar": "لما الغلطة صغيرة"
+                },
+                {
+                  "en": "When it is money, safety or cheating, which is covering a wrong",
+                  "ar": "لما تكون فلوس أو سلامة أو غش، وده ستر على غلط"
+                },
+                {
+                  "en": "When the man is new",
+                  "ar": "لما الشخص جديد"
+                },
+                {
+                  "en": "When the shift is busy",
+                  "ar": "لما الشيفت زحمة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Those three are not small details, and the floor pays for covering them.",
+                "ar": "التلاتة دول مش تفاصيل صغيرة، والأرض بتدفع تمن الستر عليهم."
+              }
+            },
+            {
+              "q": {
+                "en": "You overlooked something. Do you tell the man you overlooked it?",
+                "ar": "تغاضيت عن حاجة. تقول له إنك تغاضيت؟"
+              },
+              "o": [
+                {
+                  "en": "Yes, so he appreciates it",
+                  "ar": "أيوه، عشان يقدّرها"
+                },
+                {
+                  "en": "No, because it turns into a favour and then a debt he resents",
+                  "ar": "لأ، لأنها بتتحول لمِنّة وبعدها لدَين بيزعل منه"
+                },
+                {
+                  "en": "Yes, but only in front of the team",
+                  "ar": "أيوه، بس قدام الفريق"
+                },
+                {
+                  "en": "Only if he asks",
+                  "ar": "بس لو سأل"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Mentioned overlooking becomes a favour, and favours get resented.",
+                "ar": "التغافل اللي بيتقال بيبقى مِنّة، والمِنّة بتتزعل."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b23",
+          "minutes": 12,
+          "title": {
+            "en": "All or nothing",
+            "ar": "الكل أو لا شيء"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Perfection is the enemy of the work getting done. A floor that waits for the flawless step does not open, and a dealer who waits until he is perfect never stands on a table.",
+              "ar": "الكمال عدو إن الشغل يتعمل. الأرض اللي بتستنى الخطوة الكاملة مش بتفتح، والديلر اللي بيستنى لحد ما يبقى كامل مش بيقف على طربيزة أبدًا."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Perfection steals the joy first, then the confidence, then the work itself.",
+                "The one waiting for perfect stops starting; the one who starts gets better.",
+                "Work does not get done right in one go. It gets done, then it gets fixed."
+              ],
+              "ar": [
+                "الكمال بيسرق الفرحة الأول، وبعدها الثقة، وبعدها الشغل نفسه.",
+                "اللي بيستنى الكمال بيبطّل يبدأ، واللي بيبدأ بيتحسن.",
+                "الشغل مش بيتعمل مرة واحدة صح. بيتعمل، وبعدها بيتظبط."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A new dealer is learning to call the game. If he waits until it is perfect, he never stands on a table. He stands, gets it wrong, and it gets fixed on the next round. That is how the voice comes.",
+              "ar": "ديلر جديد بيتعلم الإعلان. لو استنى لحد ما يبقى كامل، مش هيقف على طربيزة أبدًا. بيقف، وبيغلط، وبيتصلح في اللفة الجاية. كده الصوت بيتظبط."
+            },
+            {
+              "t": "p",
+              "en": "A report is needed after the shift. The one waiting to write it perfectly never sends it. Three clear lines reach the shift manager tonight; a perfect page reaches nobody.",
+              "ar": "تقرير مطلوب بعد الشيفت. اللي بيستنى يكتبه بشكل مثالي مش بيبعته. تلات سطور واضحة بتوصل للشيفت مانجر الليلة؛ صفحة كاملة بتوصل لمحدش."
+            },
+            {
+              "t": "p",
+              "en": "Someone redoes the same round three times over a detail that does not matter. That is not precision, that is the table's time being spent on his comfort. Fix what touches the money or the guest, and let the rest go.",
+              "ar": "واحد بيعيد نفس اللفة تلات مرات على تفصيلة مش مؤثرة. ده مش دقة، ده وقت الطربيزة بيتصرف على راحته. ظبط اللي بيلمس الفلوس ولا الضيف، وسيب الباقي."
+            },
+            {
+              "t": "p",
+              "en": "Incomplete work gets handed over and fixed in ten minutes. Waiting for it to be complete would have cost a late handover, and a late handover is what gets remembered, not the small gap.",
+              "ar": "شغل ناقص اتسلّم واتظبط في عشر دقايق. الاستناه كان هيكلّف تسليم متأخر، والتسليم المتأخر هو اللي بيتفتكر، مش النقص الصغير."
+            },
+            {
+              "t": "p",
+              "en": "And when you feel you cannot do it properly, ask one question: what is the smallest version of this that works today? Then start from there.",
+              "ar": "ولما تحس إنك مش هتعملها صح، اسأل سؤال واحد: إيه أقل نسخة من الحاجة دي تنفع النهاردة؟ وابدأ منها."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Perfection shows up in a second place: it makes you doubt work you already finished, so you redo it, and you are late on the thing after it. The cost lands on the next task, not on this one.",
+              "ar": "الكمال بيبان في مكان تاني: بيخليك تشك في شغل خلصته، فتعيده، وتتأخر في اللي بعده. التكلفة بتقع على المهمة الجاية، مش على دي."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking the one who finishes fast does not care. The one who finishes and fixes afterwards hands over more than the one who is still polishing when the shift ends.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن اللي بيخلص بسرعة مش مهتم. اللي بيخلص ويظبط بعدها بيسلّم أكتر من اللي لسه بيلمّع والشيفت خلص."
+            },
+            {
+              "t": "p",
+              "en": "One exception, and it is not negotiable: some things cannot be incomplete. The count, the handover, anything touching money or someone's safety. There perfect is not a luxury, it is the job.",
+              "ar": "وفي استثناء مش قابل للتفاوض: في حاجات مينفعش تبقى ناقصة. الحساب، والتسليم، وأي حاجة بتلمس فلوس أو سلامة حد. هناك الكمال مش رفاهية، ده الشغل نفسه."
+            },
+            {
+              "t": "p",
+              "en": "And one more: perfection at your end is paid for by the person behind you. Reworking your part holds the next man's start, and he is the one who gets blamed for the delay.",
+              "ar": "ونقطة كمان: الكمال عندك بيتدفع تمنه اللي وراك. إعادة شغلك بتمنع اللي بعدك إنه يبدأ، وهو اللي بيتحاسب على التأخير."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: done beats perfect most nights, and perfect is required in a few. Knowing which one you are in is the skill, not the polishing.",
+              "ar": "وآخر حاجة: «تم» أحسن من «مثالي» في أغلب الليالي، و«مثالي» مطلوب في حاجات قليلة. إنك تعرف إنت في أنهي واحدة هي المهارة، مش اللمعنة."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week hand one thing over deliberately incomplete: a note, a report, a setup. Say plainly what is done and what is not. Then notice: was it actually a problem for anyone, or only in your head?",
+              "ar": "الأسبوع ده سلّم حاجة واحدة ناقصة عن قصد: ورقة، تقرير، تجهيز. وقول بوضوح إيه اللي خلص وإيه اللي لأ. وبعدها خد بالك: كانت مشكلة فعلًا لحد، ولا في دماغك بس؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A new dealer is learning to call the game. What gets him there?",
+                "ar": "ديلر جديد بيتعلم الإعلان. إيه اللي بيوصّله؟"
+              },
+              "o": [
+                {
+                  "en": "Waiting until it is perfect",
+                  "ar": "إنه يستنى لحد ما يبقى كامل"
+                },
+                {
+                  "en": "Standing on the table, getting it wrong, and fixing it the next round",
+                  "ar": "إنه يقف على الطربيزة، ويغلط، ويتصلح في اللفة الجاية"
+                },
+                {
+                  "en": "Watching from the side for a month",
+                  "ar": "يتفرج من الجناب شهر"
+                },
+                {
+                  "en": "Practising alone after hours only",
+                  "ar": "يتدرب لوحده بعد الشيفت بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The voice comes from doing it, not from waiting to be ready.",
+                "ar": "الصوت بيتظبط من الشغل نفسه، مش من الاستناه."
+              }
+            },
+            {
+              "q": {
+                "en": "A report is needed tonight. What reaches the shift manager?",
+                "ar": "تقرير مطلوب الليلة. إيه اللي بيوصل للشيفت مانجر؟"
+              },
+              "o": [
+                {
+                  "en": "A perfect page next week",
+                  "ar": "صفحة كاملة الأسبوع الجاي"
+                },
+                {
+                  "en": "Three clear lines tonight",
+                  "ar": "تلات سطور واضحة الليلة"
+                },
+                {
+                  "en": "Nothing until it is perfect",
+                  "ar": "ولا حاجة لحد ما يبقى كامل"
+                },
+                {
+                  "en": "A verbal note only",
+                  "ar": "كلام بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Three clear lines tonight beat a perfect page that arrives when it is no longer needed.",
+                "ar": "تلات سطور واضحة الليلة أحسن من صفحة كاملة توصل بعد ما الحاجة خلصت."
+              }
+            },
+            {
+              "q": {
+                "en": "Which of these cannot be incomplete?",
+                "ar": "أنهي حاجة مينفعش تبقى ناقصة؟"
+              },
+              "o": [
+                {
+                  "en": "A training note",
+                  "ar": "ورقة تدريب"
+                },
+                {
+                  "en": "The count, the handover, anything touching money or safety",
+                  "ar": "الحساب والتسليم وأي حاجة بتلمس فلوس أو سلامة"
+                },
+                {
+                  "en": "A setup detail",
+                  "ar": "تفصيلة تجهيز"
+                },
+                {
+                  "en": "A message to the team",
+                  "ar": "رسالة للفريق"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "There perfect is not a luxury, it is the job.",
+                "ar": "هناك الكمال مش رفاهية، ده الشغل نفسه."
+              }
+            },
+            {
+              "q": {
+                "en": "What does perfection cost the person behind you?",
+                "ar": "الكمال بيكلّف اللي وراك إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش"
+                },
+                {
+                  "en": "It holds his start, and he is blamed for the delay",
+                  "ar": "بيمنعه يبدأ، وهو اللي بيتحاسب على التأخير"
+                },
+                {
+                  "en": "It helps him",
+                  "ar": "بيساعده"
+                },
+                {
+                  "en": "It makes him faster",
+                  "ar": "بيخليه أسرع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Reworking your part is paid for by the next man's time.",
+                "ar": "إعادة شغلك بتتدفع من وقت اللي بعدك."
+              }
+            },
+            {
+              "q": {
+                "en": "When you feel you cannot do it properly, what is the useful question?",
+                "ar": "لما تحس إنك مش هتعملها صح، السؤال المفيد إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Why am I not good enough?",
+                  "ar": "«أنا ليه مش كفاية؟»"
+                },
+                {
+                  "en": "What is the smallest version that works today?",
+                  "ar": "«إيه أقل نسخة تنفع النهاردة؟»"
+                },
+                {
+                  "en": "Who else can do it?",
+                  "ar": "«مين تاني يعملها؟»"
+                },
+                {
+                  "en": "Can I postpone it?",
+                  "ar": "«ينفع تأجيل؟»"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The smallest working version is what gets the floor moving.",
+                "ar": "أقل نسخة شغالة هي اللي بتحرك الأرض."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b24",
+          "minutes": 12,
+          "title": {
+            "en": "Work is not just business",
+            "ar": "الشغل مش Business"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Work has no feelings is not true. Work is human relations: standing with your manager, being straight with your colleagues, mercy for the one who gets it wrong. Coldness is not professionalism, coldness is hiding.",
+              "ar": "«الشغل مشاعر ملهاش لازمة» مش صح. الشغل علاقات إنسانية: وقفة مع مديرك، وجدعنة مع زمايلك، ورحمة مع اللي بيغلط. البرود مش بروفيشنال، البرود تخبي."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The professional who feels is not weaker. He is the one people work well with.",
+                "Mercy for the one who erred is not letting go: you understand, you set the limit, you carry on.",
+                "Respect for the place you work in shows in small details, not in speeches."
+              ],
+              "ar": [
+                "البروفيشنال اللي بيحس مش أضعف. هو اللي الناس بتشتغل معاه كويس.",
+                "الرحمة باللي بيغلط مش تسييب: بتفهم، وبتحدد، وبتكمّل.",
+                "احترام المكان اللي بتشتغل فيه بيبان في تفاصيل صغيرة، مش في كلام."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "Someone got it wrong and there is a real situation behind it. Mercy is: lighten the load today and state plainly what happens tomorrow. Not letting it go, and not sweet words only.",
+              "ar": "واحد غلط وعنده ظرف حقيقي. الرحمة: تخفف الحمل النهاردة، وتقول بوضوح اللي هيحصل بكرة. مش تسييب، ومش كلام حلو بس."
+            },
+            {
+              "t": "p",
+              "en": "Your manager pressed you on a busy night and then apologised. Accepting the apology is part of the work. Answering the bad word with a bad word is not being strong, it is being expensive.",
+              "ar": "مديرك ضغط عليك في ليلة زحمة وبعدها اعتذر. قبول الاعتذار جزء من الشغل. رد الكلمة بكلمة مش شطارة، ده تكلفة."
+            },
+            {
+              "t": "p",
+              "en": "Someone on the team has a big problem at home. Coldness says: not my business. Humanity says: take today, tell me what you need, and here is what the shift needs from you this week. Both halves in the same sentence.",
+              "ar": "واحد في الفريق عنده مشكلة كبيرة في البيت. البرود بيقول: «مش شغلي». الإنسانية بتقول: «خد النهاردة، وقولّي محتاج إيه، وده اللي الشيفت محتاجه منك الأسبوع ده». النصين في نفس الجملة."
+            },
+            {
+              "t": "p",
+              "en": "A colleague was moved to another section and hates it. Being straight with him: I am with you, and I need you to finish this week properly. You can stand with a man without breaking the work.",
+              "ar": "زميلك اتنقل قسم ومش عاجبه. الجدعنة: «أنا معاك، ومحتاج منك تكمل الأسبوع ده صح». تقدر تقف مع حد من غير ما تكسر الشغل."
+            },
+            {
+              "t": "p",
+              "en": "Someone curses the place in front of a guest. This does not need a lecture, it needs one sentence: we work here, let us talk after. Said quietly, and then actually talked about after.",
+              "ar": "حد بيشتم المكان قدام ضيف. ده مش محتاج محاضرة، محتاج جملة: «إحنا هنا بنشتغل، خلينا نتكلم بعدين». تتقال بهدوء، وبعدين يتكلم فيها فعلًا."
+            },
+            {
+              "t": "p",
+              "en": "And respect for the place is not blind loyalty. If the place is wrong, say it, but say it from inside, to the person who can change it, not to a guest and not in the break room.",
+              "ar": "واحترام المكان مش ولاء أعمى. لو المكان غلطان، قول، بس من جوه، للشخص اللي يقدر يغيّر، مش لضيف ومش في البريك."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Coldness does not prevent problems, it turns them into silence, and silence costs more than a fight because you never hear it. The team that fights in the open is easier to run than the team that agrees with you and does something else.",
+              "ar": "البرود مش بيمنع المشاكل، بيحوّلها لسكوت، والسكوت أغلى من الخناق لأنك مش سامع بيه. الفريق اللي بيتخانق في النور أسهل في الإدارة من الفريق اللي بيوافقك ويعمل حاجة تانية."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking mercy lowers your standing. Standing comes from fairness, not from harshness. A team follows the one it trusts to be fair on a bad day.",
+              "ar": "الغلطة الشائعة إنك تفتكر الرحمة بتنقص هيبتك. الهيبة بتيجي من العدل مش من القسوة. الفريق بيمشي ورا اللي واثق إنه عادل في اليوم الوحش."
+            },
+            {
+              "t": "p",
+              "en": "One exception: the moment of a decision, cheating or a safety rule broken. There feelings do not decide. Mercy comes after the decision, not instead of it.",
+              "ar": "وفي استثناء: لحظة القرار، الغش أو كسر قاعدة أمان. هناك المشاعر ما بتقررش. الرحمة بتيجي بعد القرار، مش بدل عنه."
+            },
+            {
+              "t": "p",
+              "en": "And one more, and it matters: people will draw a picture of you and want you to act it. The strong one, the rescuer, the one who never gets it wrong. If you play the role, you live in something that is not you, and the first mistake reads as betrayal. Say your limits plainly: this is what I do, and this is what I do not do.",
+              "ar": "ونقطة كمان، ومهمة: الناس هترسم لك صورة وتحبك تمثلها. القوي، أو المنقذ، أو اللي مبيغلطش. لو مثلت الدور، هتعيش في حاجة مش إنت، وأول غلطة هتبان خيانة. قول حدودك بوضوح: «أنا بعمل كذا، ومش بعمل كذا»."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the relationships you build are what carry you when it gets tight, not the numbers. Numbers are read once a year, and people are there every night.",
+              "ar": "وآخر حاجة: العلاقات اللي بتبنيها هي اللي بتشيلك لما تتزنق، مش الأرقام. الأرقام بتتقرا مرة في السنة، والناس موجودة كل ليلة."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week do one thing that is purely human and has no work benefit: ask someone how he actually is, and stay for the answer. Then notice whether the shift after it ran easier with him.",
+              "ar": "الأسبوع ده اعمل حاجة إنسانية بحتة وملهاش فايدة شغل: اسأل حد هو عامل إيه فعلًا، واستنى الجواب. وبعدها خد بالك الشيفت اللي بعدها مشي أسهل معاه ولا لأ."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Someone got it wrong and there is a real situation behind it. What is mercy here?",
+                "ar": "واحد غلط وعنده ظرف حقيقي. الرحمة هنا إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Let it go completely",
+                  "ar": "تسيّبها خالص"
+                },
+                {
+                  "en": "Lighten today and state plainly what happens tomorrow",
+                  "ar": "تخفف النهاردة وتقول بوضوح اللي هيحصل بكرة"
+                },
+                {
+                  "en": "Say nothing and move on",
+                  "ar": "تسكت وتكمّل"
+                },
+                {
+                  "en": "Say sweet words only",
+                  "ar": "كلام حلو بس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Mercy is understanding plus a limit, not the absence of one.",
+                "ar": "الرحمة فهم مع حد، مش غياب الحد."
+              }
+            },
+            {
+              "q": {
+                "en": "Your manager pressed you and then apologised. What is the professional response?",
+                "ar": "مديرك ضغط عليك وبعدها اعتذر. الرد البروفيشنال إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Answer him back so he learns",
+                  "ar": "ترد عليه عشان يتعلم"
+                },
+                {
+                  "en": "Accept the apology and carry on",
+                  "ar": "تقبل الاعتذار وتكمّل"
+                },
+                {
+                  "en": "Go quiet for a week",
+                  "ar": "تسكت أسبوع"
+                },
+                {
+                  "en": "Tell the team about it",
+                  "ar": "تحكي للفريق"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Answering a bad word with a bad word is not strength, it is cost.",
+                "ar": "رد الكلمة بكلمة مش قوة، ده تكلفة."
+              }
+            },
+            {
+              "q": {
+                "en": "What does coldness actually do to a team?",
+                "ar": "البرود بيعمل إيه في الفريق فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "It keeps things professional",
+                  "ar": "بيخلي الشغل بروفيشنال"
+                },
+                {
+                  "en": "It turns problems into silence, and silence costs more",
+                  "ar": "بيحوّل المشاكل لسكوت، والسكوت أغلى"
+                },
+                {
+                  "en": "It prevents mistakes",
+                  "ar": "بيمنع الغلط"
+                },
+                {
+                  "en": "It makes people faster",
+                  "ar": "بيخلي الناس أسرع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A team that agrees with you and does something else is the hardest to run.",
+                "ar": "الفريق اللي بيوافقك ويعمل حاجة تانية هو الأصعب في الإدارة."
+              }
+            },
+            {
+              "q": {
+                "en": "People want you to play the image they drew of you. What is the safe move?",
+                "ar": "الناس عايزينك تمثل الصورة اللي رسموها عنك. الحركة الآمنة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Play it, it earns respect",
+                  "ar": "مثلها، ده بيجيب احترام"
+                },
+                {
+                  "en": "State your limits: this is what I do, and this is what I do not do",
+                  "ar": "قول حدودك: «أنا بعمل كذا، ومش بعمل كذا»"
+                },
+                {
+                  "en": "Say nothing and let them think what they want",
+                  "ar": "تسكت وتخليهم يفكروا اللي هما عايزينه"
+                },
+                {
+                  "en": "Break the image suddenly one day",
+                  "ar": "تكسر الصورة فجأة في يوم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Playing the role means the first mistake reads as betrayal.",
+                "ar": "تمثيل الدور معناه إن أول غلطة هتبان خيانة."
+              }
+            },
+            {
+              "q": {
+                "en": "When do feelings not decide?",
+                "ar": "المشاعر ما بتقررش إمتى؟"
+              },
+              "o": [
+                {
+                  "en": "On a busy night",
+                  "ar": "في ليلة زحمة"
+                },
+                {
+                  "en": "At the moment of a decision: cheating or a safety rule broken",
+                  "ar": "في لحظة القرار: غش أو كسر قاعدة أمان"
+                },
+                {
+                  "en": "When the person is new",
+                  "ar": "لما الشخص جديد"
+                },
+                {
+                  "en": "Never",
+                  "ar": "عمرها"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Mercy comes after the decision, not instead of it.",
+                "ar": "الرحمة بتيجي بعد القرار، مش بدل عنه."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b25",
+          "minutes": 13,
+          "title": {
+            "en": "Conduct on the floor",
+            "ar": "قواعد التعامل على الأرض"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Manners at work are not sweet talk. They are small rules repeated every day, and they are what makes people want to work next to you.",
+              "ar": "أدب الشغل مش كلام حلو. قواعد صغيرة بتتكرر كل يوم، وهي اللي بتخلي الناس تحب تشتغل جنبك."
+            },
+            {
+              "t": "h",
+              "en": "Nine rules that hold on any floor",
+              "ar": "تسع قواعد ماشية على أي أرض"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Return money you borrowed before anyone has to ask. The small loan you forgot is the one that breaks trust.",
+                "No personal questions: why are you not married, do you have kids, how much do you earn. Not to a colleague, and not to a guest.",
+                "Praise in front of people, correct in private.",
+                "Respect the cleaner the way you respect the manager. How you treat people by their position shows in a day.",
+                "The phone stays in your pocket while someone is talking to you.",
+                "Two calls in a row, then a message. Three is pressure.",
+                "Hold the door for the one behind you, and greet the one you pass.",
+                "Do not comment on how someone looks: weight, clothes, food. That is not criticism, it is a small cut.",
+                "A guest who has had too much: no joke and no comment, quiet service and call the inspector."
+              ],
+              "ar": [
+                "رد الفلوس اللي عليك قبل ما حد يطلبها. القرض الصغير اللي بتنساه هو اللي بيكسر الثقة.",
+                "بلاش أسئلة شخصية: «اتجوزت ليه؟»، «عندك عيال؟»، «بتاخد كام؟». لا لزميل، ولا لضيف.",
+                "المدح قدام الناس، والتصحيح لوحدك.",
+                "احترم عامل النضافة زي ما بتحترم المدير. معاملتك للناس على حسب مكانهم بتبان في يوم.",
+                "الموبايل في جيبك وانت بتتكلم مع حد.",
+                "اتنين مكالمات ورا بعض، وبعدها رسالة. التالتة ضغط.",
+                "افتح الباب للي وراك، وسلّم على اللي بتعدي عليه.",
+                "متعلقش على شكل حد: وزنه، لبسه، أكله. ده مش نقد، ده جرح صغير.",
+                "الضيف اللي شرب زيادة: لا هزار ولا تعليق، خدمة هادية وندّي الإنسپكتور."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "Someone starts talking about a colleague's looks in the break. You do not need a lecture: not my subject, and change the subject. Two people doing that ends the habit faster than one manager banning it.",
+              "ar": "حد بيبدأ كلام في البريك عن شكل زميل. مش محتاج محاضرة: «مش موضوعي»، وتغيّر الموضوع. اتنين بيعملوا كده بيقفلوا العادة أسرع من مدير بيمنعها."
+            },
+            {
+              "t": "p",
+              "en": "A colleague owes you a hundred and forgot. Do not ask in front of people. Quietly: about the hundred from the other day, when you get a chance. That keeps the money and the relationship.",
+              "ar": "زميل عليه مية ونسي. ما تسألش قدام الناس. بهدوء: «بخصوص المية بتاعت اليوم التاني، لما تبقى فاضي»."
+            },
+            {
+              "t": "p",
+              "en": "A guest asks how much you earn. You do not have to answer and you do not have to be rude: I do not talk about that, but I can help you with this.",
+              "ar": "ضيف بيسألك بتاخد كام. مش لازم ترد، ومش لازم تكون جاف: «مش بحب أتكلم في ده، بس أقدر أساعدك في كذا»."
+            },
+            {
+              "t": "p",
+              "en": "A colleague corrects you in front of a guest. Do not answer in the moment. After the round, alone: when you correct me, let it be after the round. That sentence fixes the habit without a fight.",
+              "ar": "زميل صححك قدام ضيف. ما تردش في اللحظة. بعد اللفة، لوحدك: «لما تصححني، خليها بعد اللفة». الجملة دي بتظبط العادة من غير خناق."
+            },
+            {
+              "t": "p",
+              "en": "The cleaner takes the empty chips from your table. Thank him by name, and on a busy night move your own bin closer to his route instead of leaving it in his way.",
+              "ar": "عامل النضافة بياخد الشيبس الفاضية من طربيزتك. اشكره بالاسم، وفي الليالي الزحمة قرّب الزبالة على طريقه بدل ما تسيبها في وشه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Manners are not weakness. You can be polite and hold your right in the same sentence: I understand, and I cannot do this. The two halves do not cancel each other.",
+              "ar": "الأدب مش ضعف. تقدر تكون مؤدب وواقف على حقك في نفس الجملة: «أنا فاهم، ومش هقدر أعمل ده». النصين مش بيلغوا بعض."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is saving your manners for the people above you. The one who is rude to the junior is seen faster than he expects, and the people he was rude to are the ones who answer the phone for him later.",
+              "ar": "الغلطة الشائعة إنك تحتفظ بأدبك للناس اللي فوق بس. اللي بيعامل الأصغر منه وحش بيبان أسرع مما يتوقع، والناس دي هي اللي هترد على تليفونه بعدين."
+            },
+            {
+              "t": "p",
+              "en": "One exception: harassment or an insult. Manners do not mean silence there. One clear sentence, then report it to the person above you. Politeness covers how you say it, not whether you say it.",
+              "ar": "وفي استثناء: التحرش أو الإهانة. الأدب مش معناه السكوت هناك. جملة واحدة واضحة، وبعدها بلّغ اللي فوقك. الأدب بيخص طريقة الكلام، مش إذا كنت هتتكلم ولا لأ."
+            },
+            {
+              "t": "p",
+              "en": "And one more: manners are not against limits. The one who respects his own limits respects people more, because they know where they stand with him. The one who says yes to everything ends up avoiding everyone.",
+              "ar": "ونقطة كمان: الأدب مش ضد الحدود. اللي بيحترم حدوده بيحترم الناس أكتر، لأنهم عارفين هو فين معاه. واللي بيقول حاضر على كل حاجة بينتهي بإنه يتجنب الكل."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the one who respects people gets better work out of them, and that shows on the busy night, not in the meeting.",
+              "ar": "وآخر حاجة: اللي بيحترم الناس بيشتغل معاه الناس أحسن، وده بيبان في الليلة الزحمة، مش في الاجتماع."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick three of the nine and hold them for a week: phone away while someone talks, praise in front of one other person, and greet everyone you pass by name. Then notice who started greeting you first.",
+              "ar": "اختار تلاتة من التسعة وامسكهم أسبوع: الموبايل بعيد وانت بتتكلم، ومدح قدام شخص تاني، وسلّم على كل واحد بتعدي عليه بالاسم. وبعدها خد بالك مين بدأ يسلم عليك الأول."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A colleague owes you a small amount and forgot. What do you do?",
+                "ar": "زميل عليه مبلغ صغير ونسي. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Ask in front of the team so he remembers",
+                  "ar": "تسأل قدام الفريق عشان يفتكر"
+                },
+                {
+                  "en": "Ask him quietly when he has a moment",
+                  "ar": "تسأله بهدوء لما يبقى فاضي"
+                },
+                {
+                  "en": "Let it go and stay upset",
+                  "ar": "تسيّبها وتزعل"
+                },
+                {
+                  "en": "Stop helping him until he pays",
+                  "ar": "تبطّل تساعده لحد ما يدفع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The quiet ask keeps the money and the relationship at the same time.",
+                "ar": "السؤال الهادي بيحفظ الفلوس والعلاقة في نفس الوقت."
+              }
+            },
+            {
+              "q": {
+                "en": "A colleague corrects you in front of a guest. What is the move?",
+                "ar": "زميل صححك قدام ضيف. الحركة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Correct him back so the guest knows",
+                  "ar": "تصححه قدام الضيف عشان يعرف"
+                },
+                {
+                  "en": "Say nothing now, then tell him alone: when you correct me, let it be after the round",
+                  "ar": "تسكت دلوقتي، وبعدها تقوله لوحده: «لما تصححني خليها بعد اللفة»"
+                },
+                {
+                  "en": "Report him immediately",
+                  "ar": "تبلّغ عنه على طول"
+                },
+                {
+                  "en": "Stay quiet and keep it in",
+                  "ar": "تسكت وتكتمها"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "One sentence alone fixes the habit without a fight in front of a guest.",
+                "ar": "جملة واحدة لوحده بتظبط العادة من غير خناق قدام ضيف."
+              }
+            },
+            {
+              "q": {
+                "en": "What is the fastest way to lose the respect of a team?",
+                "ar": "إيه أسرع طريقة تخسر بيها احترام فريق؟"
+              },
+              "o": [
+                {
+                  "en": "Correcting mistakes",
+                  "ar": "إنك تصحح الغلط"
+                },
+                {
+                  "en": "Being polite to those above you and rude to those below you",
+                  "ar": "إنك تكون مؤدب مع اللي فوق وجاف مع اللي تحت"
+                },
+                {
+                  "en": "Setting limits",
+                  "ar": "إنك تحط حدود"
+                },
+                {
+                  "en": "Asking for the work to be done",
+                  "ar": "إنك تطلب الشغل"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "How you treat people by their position shows faster than you expect.",
+                "ar": "معاملتك للناس على حسب مكانهم بتبان أسرع مما تتوقع."
+              }
+            },
+            {
+              "q": {
+                "en": "Harassment or an insult. What do manners require?",
+                "ar": "تحرش أو إهانة. الأدب بيطلب إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Silence, to keep the peace",
+                  "ar": "السكوت، عشان الهدوء"
+                },
+                {
+                  "en": "One clear sentence, then report it",
+                  "ar": "جملة واحدة واضحة، وبعدها بلّغ"
+                },
+                {
+                  "en": "A joke back",
+                  "ar": "هزار في المقابل"
+                },
+                {
+                  "en": "Leaving the shift",
+                  "ar": "إنك تسيب الشيفت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Politeness covers how you say it, not whether you say it.",
+                "ar": "الأدب بيخص طريقة الكلام، مش إذا كنت هتتكلم."
+              }
+            },
+            {
+              "q": {
+                "en": "Can you be polite and hold your right in the same sentence?",
+                "ar": "ينفع تكون مؤدب وواقف على حقك في نفس الجملة؟"
+              },
+              "o": [
+                {
+                  "en": "No, one cancels the other",
+                  "ar": "لأ، واحدة بتلغي التانية"
+                },
+                {
+                  "en": "Yes: I understand, and I cannot do this",
+                  "ar": "أيوه: «أنا فاهم، ومش هقدر أعمل ده»"
+                },
+                {
+                  "en": "Only with guests",
+                  "ar": "بس مع الضيوف"
+                },
+                {
+                  "en": "Only with managers",
+                  "ar": "بس مع المديرين"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The two halves sit in one sentence, and people can hear both.",
+                "ar": "النصين بيقعدوا في جملة واحدة، والناس بتسمع الاتنين."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b26",
+          "minutes": 12,
+          "title": {
+            "en": "Do not cut another man's living",
+            "ar": "متقطعش رزق حد"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The one who cuts another man's living to widen his own finds out he cut something he needed. And when the man everyone leaned on is removed, the place does not lose an employee, it loses the thing holding the shift together.",
+              "ar": "اللي بيقطع رزق حد عشان يوسّع رزقه بيكتشف إنه قطع حاجة هو محتاجها. واللي كان الكل بيتسند عليه لما يتشال، المكان مش بيخسر موظف، المكان بيخسر الحاجة اللي ماسكة الشيفت."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "A living is not divided by subtraction: one takes so another loses.",
+                "The one who clears people out of his road ends up alone in the crowd.",
+                "The one who teaches someone else wins twice: the work moves, and people remember him."
+              ],
+              "ar": [
+                "الرزق مش بيتقسم بالطرح: حد ياخد عشان حد يخسر.",
+                "اللي بيشيل الناس من طريقه بيفضل لوحده في الزحمة.",
+                "اللي بيعلّم غيره بيكسب مرتين: الشغل بيمشي، والناس بتفتكره."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A dealer is good but not on your wavelength, so you quietly shorten his work. First week is comfortable. Second week the table falls over and there is nobody to cover, because the man who covered was the one you shrank.",
+              "ar": "ديلر شاطر بس مش على مزاجك، فقررت تقصّر على شغله من غير كلام. أول أسبوع مرتاح. تاني أسبوع الطربيزة بتقع ومش لاقي حد يغطي، لأن اللي كان بيغطي هو اللي إنت قصّرت عليه."
+            },
+            {
+              "t": "p",
+              "en": "Before you reduce anyone, ask one question: if he leaves tomorrow, who carries his work? If the answer is nobody, you are cutting your own living, not his.",
+              "ar": "قبل ما تقلل حد، اسأل سؤال واحد: لو مشي بكرة، مين هيشيل شغله؟ لو الجواب «محدش»، إنت بتقطع رزقك إنت، مش رزقه."
+            },
+            {
+              "t": "p",
+              "en": "One man covered the gaps every busy night, so covering became expected. When he asked for something back he was told: we were helping you. The one who covers does not want a favour in return, he wants to be counted.",
+              "ar": "واحد بيغطي في الزنقة كل مرة، والغطا بقى متوقع. ولما طلب حاجة في المقابل، اتقال له: «إحنا كنا بنساعدك». اللي بيغطي مش عايز جميل، عايز يتعدّ."
+            },
+            {
+              "t": "p",
+              "en": "A colleague brought an opportunity to someone else and did not mention you. Do not sit in the anger: ask him how it came about, and get your name into the circle. The anger keeps you outside it.",
+              "ar": "زميلك جاب فرصة لحد تاني ومقالكش. ما تقعدش في الزعل: اسأله إزاي جت، وخلّي اسمك في الدايرة. الزعل بيخليك بره الدايرة."
+            },
+            {
+              "t": "p",
+              "en": "Someone teaches a younger colleague his work. That is not generosity only, it is insurance: the man who knows your job beside you is a support, not a replacement. The one who hides his knowledge makes himself the only point of failure on the floor.",
+              "ar": "واحد بيعلّم زميل أصغر منه شغله. ده مش كرم بس، ده تأمين: اللي يعرف شغلك جنبك يبقى سندك مش بديلك. واللي بيخبي معرفته بيخلي نفسه نقطة الفشل الوحيدة على الأرض."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Cutting someone's living comes back from another direction: the man who was pushed out talks, and talk travels faster than work. Six months later a new place asks about you and somebody remembers how you dealt with him.",
+              "ar": "قطع رزق حد بيرجع من ناحية تانية: اللي اتشال بيتكلم، والكلام بيمشي أسرع من الشغل. بعد ست شهور مكان جديد بيسأل عنك، وحد فاكر إنت عملت معاه إيه."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking the only limit that protects the work is a hard one. Sometimes the man you shrank is the one you needed on the night two people were absent.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن الحد الوحيد اللي بيحمي الشغل هو الحد القاسي. ساعات اللي إنت قللته هو اللي كنت محتاجه في ليلة غاب فيها اتنين."
+            },
+            {
+              "t": "p",
+              "en": "One exception: someone who really is harming the work or hurting people. Then the limit is a duty, not a choice. The question that separates the two: are you protecting the work, or protecting your place?",
+              "ar": "وفي استثناء: حد فعلًا بيضر الشغل أو بيأذي الناس. ساعتها الحد واجب، مش اختيار. السؤال اللي بيفرق: إنت بتحمي الشغل، ولا بتحمي مكانك؟"
+            },
+            {
+              "t": "p",
+              "en": "And one more: a living is not taken from anyone. The one who works on himself finds what is his, and the one who spends his nights cutting other people's roads spends them standing still.",
+              "ar": "ونقطة كمان: الرزق مش بيتاخد من حد. اللي بيشتغل على نفسه بيلاقي اللي ليه، واللي بيقضي لياليه يقطع في طرق الناس بيقضيها واقف مكانه."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the one who leaves a mark walks out with his name, and the one who was pushed out by a trick walks out with his story, and the story travels.",
+              "ar": "وآخر حاجة: اللي بيسيب بصمة بيمشي ومعاه اسمه، واللي اتشال بالحيلة بيمشي ومعاه حكايته، والحكاية بتمشي."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week pick the person on the floor whose absence would hurt most, and write down what he actually carries. Then do one thing that makes his work easier, and say nothing about it to anyone.",
+              "ar": "الأسبوع ده اختار الشخص اللي غيابه هيوجع أكتر على الأرض، واكتب هو شايل إيه فعلًا. وبعدها اعمل حاجة واحدة تخلي شغله أسهل، وما تقولهاش لحد."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A good dealer is not on your wavelength, so you quietly shorten his work. What happens?",
+                "ar": "ديلر شاطر بس مش على مزاجك، فقررت تقصّر على شغله في سكوت. بيحصل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "The floor runs smoother",
+                  "ar": "الأرض بتمشي أحسن"
+                },
+                {
+                  "en": "The table falls over and there is nobody to cover",
+                  "ar": "الطربيزة بتقع ومش لاقي حد يغطي"
+                },
+                {
+                  "en": "He improves",
+                  "ar": "هو بيتحسن"
+                },
+                {
+                  "en": "Nothing changes",
+                  "ar": "مفيش حاجة بتتغير"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The man you shrank is often the one who was carrying the gap.",
+                "ar": "اللي إنت قللته غالبًا هو اللي كان شايل الغطا."
+              }
+            },
+            {
+              "q": {
+                "en": "Before you reduce anyone, what is the question?",
+                "ar": "قبل ما تقلل حد، السؤال إيه؟"
+              },
+              "o": [
+                {
+                  "en": "How much does he cost?",
+                  "ar": "بيكلّف كام؟"
+                },
+                {
+                  "en": "If he leaves tomorrow, who carries his work?",
+                  "ar": "لو مشي بكرة، مين هيشيل شغله؟"
+                },
+                {
+                  "en": "Who likes him?",
+                  "ar": "مين بيحبه؟"
+                },
+                {
+                  "en": "How long has he been here?",
+                  "ar": "قعد كام سنة؟"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "If the answer is nobody, you are cutting your own living.",
+                "ar": "لو الجواب «محدش»، إنت بتقطع رزقك إنت."
+              }
+            },
+            {
+              "q": {
+                "en": "The one who covers every busy night gets told we were helping you. What does he actually want?",
+                "ar": "اللي بيغطي كل ليلة زحمة اتقال له «إحنا كنا بنساعدك». هو عايز إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "A favour in return",
+                  "ar": "جميل في المقابل"
+                },
+                {
+                  "en": "To be counted",
+                  "ar": "إنه يتعدّ"
+                },
+                {
+                  "en": "More money only",
+                  "ar": "فلوس أكتر بس"
+                },
+                {
+                  "en": "Nothing",
+                  "ar": "ولا حاجة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Covering is not a favour he did you, it is work he carried for the shift.",
+                "ar": "الغطا مش جميل عمله لك، ده شغل شاله عن الشيفت."
+              }
+            },
+            {
+              "q": {
+                "en": "What does teaching a younger colleague your work do for you?",
+                "ar": "تعليمك لزميل أصغر شغلك بيعمل لك إيه؟"
+              },
+              "o": [
+                {
+                  "en": "It makes you replaceable",
+                  "ar": "بيخليك سهل الاستبدال"
+                },
+                {
+                  "en": "It makes him a support instead of a replacement",
+                  "ar": "بيخليه سند بدل ما يبقى بديل"
+                },
+                {
+                  "en": "It costs you your place",
+                  "ar": "بيكلّفك مكانك"
+                },
+                {
+                  "en": "It changes nothing",
+                  "ar": "مش بيغير حاجة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Hiding your knowledge makes you the only point of failure on the floor.",
+                "ar": "خبيك لمعرفتك بيخليك نقطة الفشل الوحيدة على الأرض."
+              }
+            },
+            {
+              "q": {
+                "en": "Someone is really harming the work or hurting people. What separates a duty from a personal move?",
+                "ar": "حد فعلًا بيضر الشغل أو بيأذي الناس. إيه اللي بيفرق الواجب عن الحركة الشخصية؟"
+              },
+              "o": [
+                {
+                  "en": "How long he has been there",
+                  "ar": "قعد كام سنة"
+                },
+                {
+                  "en": "Whether you are protecting the work or protecting your place",
+                  "ar": "إنت بتحمي الشغل ولا بتحمي مكانك"
+                },
+                {
+                  "en": "Whether people like him",
+                  "ar": "الناس بتحبه ولا لأ"
+                },
+                {
+                  "en": "How much he costs",
+                  "ar": "بيكلّف كام"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The reason behind the limit decides whether it is protection or a move.",
+                "ar": "السبب اللي ورا الحد هو اللي بيحدد هو حماية ولا حركة."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b27",
+          "minutes": 12,
+          "title": {
+            "en": "Clean your head out",
+            "ar": "نضّف دماغك"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Anger and hate do not hurt the man who wronged you. They hurt you, and they keep the fight running in a room where nobody else is left. It ends when you take the lesson and leave the pain.",
+              "ar": "الغضب والكره مش بيوجعوا اللي ظلمك. بيوجعوك إنت، وبيخلوا الخناق شغال في أوضة مفيش فيها حد تاني. بيروح لما تاخد العبرة وتسيب الوجع."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The one who keeps thinking about who wronged him pays for that thinking out of his own time.",
+                "Cleaning out is not forgetting: you take the lesson and drop the pain.",
+                "Accepting is not accepting the wrong. It is putting the pain down so the work can move."
+              ],
+              "ar": [
+                "اللي بيفضل يفكر في اللي ظلمه بيدفع تمن التفكير من وقته هو.",
+                "التنظيف مش نسيان: بتاخد العبرة وتسيب الوجع.",
+                "الرضا مش رضا بالغلط. هو إنك تحط الوجع وتكمّل شغلك."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "You were treated unfairly in how the work was split. If you carry it every shift, you pay for it twice: once in the work and once in your head. And the one who did it is not paying anything.",
+              "ar": "اتظلمت في توزيع الشغل. لو شايلها كل شيفت، إنت بتدفع تمنها مرتين: مرة في الشغل ومرة في دماغك. واللي عملها مش دافع حاجة."
+            },
+            {
+              "t": "p",
+              "en": "A colleague said something about you. The one waiting for the moment to answer stays busy in his head, and his mistakes on the floor go up while he is rehearsing the answer.",
+              "ar": "زميل قال عليك كلام. اللي مستني اللحظة اللي يرد فيها بيفضل مشغول في دماغه، وغلطه على الأرض بيزيد وهو بيرتب الرد."
+            },
+            {
+              "t": "p",
+              "en": "Something practical: write the situation on a paper, write what you learned from it, then close the paper. The head needs to finish a thing, not to keep it.",
+              "ar": "حاجة عملية: اكتب الموقف في ورقة، واكتب إنت اتعلمت منه إيه، وبعدها اقفل الورقة. الدماغ محتاجة تخلّص حاجة، مش تفضل شايلاها."
+            },
+            {
+              "t": "p",
+              "en": "And if it needs a conversation, have it once, with the person who can change it. Then be done: this is finished from my side. Repeating it in the break every night is not closure, it is feeding it.",
+              "ar": "ولو محتاجة كلام، اتكلم مرة واحدة مع اللي يقدر يغيّر. وبعدها خلاص: «الموضوع ده خلص من ناحيتي». تكراره في البريك كل ليلة مش قفل للموضوع، ده تغذية له."
+            },
+            {
+              "t": "p",
+              "en": "And when someone opens it again in the break: we talked about it and it is done, and move the subject. You are allowed to close a subject without permission.",
+              "ar": "ولما حد يفتحه تاني في البريك: «اتكلمنا فيه وخلص»، وغيّر الموضوع. مسموح تقفل موضوع من غير إذن حد."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Holding a grudge runs on the same energy the work needs. The one who is carrying hate ends the shift exhausted without having done anything extra, and he does not connect the two.",
+              "ar": "الحقد بيشتغل على نفس الطاقة اللي الشغل محتاجها. اللي شايل كره بيخلص الشيفت مهدود من غير ما عمل حاجة زيادة، ومش رابط بين الاتنين."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking forgetting is weakness. Forgetting is not giving in, it is saving energy for something that deserves it. The one who remembers everything has nothing left for the table.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن النسيان ضعف. النسيان مش تنازل، هو توفير طاقة لحاجة تستاهل. اللي بيفتكر كل حاجة مش بيفضل معاه حاجة للطربيزة."
+            },
+            {
+              "t": "p",
+              "en": "One exception: if the wrong keeps repeating, forgetting is not the answer. Then it is talking, writing, and the proper route. Silence there is not cleaning out, it is storing.",
+              "ar": "وفي استثناء: لو الظلم بيتكرر، النسيان مش الحل. ساعتها كلام، وكتابة، والطريق الصح. السكوت هناك مش تنظيف، ده تخزين."
+            },
+            {
+              "t": "p",
+              "en": "And one more: not everyone who annoys you deserves a reaction. Some people take more from you than their size, and you are the one who gave them the space. Take the space back quietly.",
+              "ar": "ونقطة كمان: مش كل اللي بيضايقك يستاهل رد. في ناس بتاخد منك أكتر من حجمها، وإنت اللي مديها المساحة. خد المساحة بهدوء."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the one who lets go does it for himself, not for the other man. He does it so his head is free for the work he actually likes.",
+              "ar": "وآخر حاجة: اللي بيسامح بيعملها لنفسه، مش للتاني. بيعملها عشان دماغه تفضى للشغل اللي هو بيحبه فعلًا."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week take one thing you are still carrying and put it on paper: what happened, what you learned, and one sentence you would say if it came up again. Then close the paper and do not open it again.",
+              "ar": "الأسبوع ده خد حاجة واحدة لسه شايلها واكتبها على ورقة: إيه حصل، واتعلمت إيه، وجملة واحدة هتقولها لو الموضوع رجع تاني. وبعدها اقفل الورقة وما تفتحهاش تاني."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "You were treated unfairly in how the work was split. What does carrying it every shift cost you?",
+                "ar": "اتظلمت في توزيع الشغل. شيلك ليها كل شيفت بيكلّفك إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing, it is fair to be upset",
+                  "ar": "مفيش، من حقك تزعل"
+                },
+                {
+                  "en": "Twice: once in the work and once in your head",
+                  "ar": "مرتين: مرة في الشغل ومرة في دماغك"
+                },
+                {
+                  "en": "Only your relationship with the manager",
+                  "ar": "علاقتك بالمدير بس"
+                },
+                {
+                  "en": "Nothing that shows",
+                  "ar": "مفيش حاجة بتبان"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one who did it is not paying anything; you are paying both bills.",
+                "ar": "اللي عملها مش دافع حاجة، وإنت اللي بتدفع الفاتورتين."
+              }
+            },
+            {
+              "q": {
+                "en": "What does cleaning out actually mean?",
+                "ar": "التنظيف معناه إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Forgetting everything",
+                  "ar": "إنك تنسى كل حاجة"
+                },
+                {
+                  "en": "Taking the lesson and dropping the pain",
+                  "ar": "إنك تاخد العبرة وتسيب الوجع"
+                },
+                {
+                  "en": "Accepting the wrong",
+                  "ar": "إنك ترضى بالغلط"
+                },
+                {
+                  "en": "Saying nothing to anyone",
+                  "ar": "إنك متقولش لحد حاجة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Accepting is not accepting the wrong, it is putting the pain down.",
+                "ar": "الرضا مش رضا بالغلط، هو إنك تحط الوجع."
+              }
+            },
+            {
+              "q": {
+                "en": "Something needs a conversation. How many times do you have it?",
+                "ar": "في حاجة محتاجة كلام. تتكلم فيها كام مرة؟"
+              },
+              "o": [
+                {
+                  "en": "Every shift until it is fixed",
+                  "ar": "كل شيفت لحد ما تتظبط"
+                },
+                {
+                  "en": "Once, with the person who can change it, then it is finished from your side",
+                  "ar": "مرة واحدة، مع اللي يقدر يغيّر، وبعدها خلصت من ناحيتك"
+                },
+                {
+                  "en": "In the break with whoever listens",
+                  "ar": "في البريك مع أي حد يسمع"
+                },
+                {
+                  "en": "Never",
+                  "ar": "عمرها"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Repeating it every night is not closure, it is feeding it.",
+                "ar": "تكرارها كل ليلة مش قفل للموضوع، ده تغذية له."
+              }
+            },
+            {
+              "q": {
+                "en": "The wrong keeps repeating. What now?",
+                "ar": "الظلم بيتكرر. تعمل إيه دلوقتي؟"
+              },
+              "o": [
+                {
+                  "en": "Forget it and carry on",
+                  "ar": "تنساها وتكمّل"
+                },
+                {
+                  "en": "Talk, write it down, and take the proper route",
+                  "ar": "تتكلم، وتكتب، وتمشي في الطريق الصح"
+                },
+                {
+                  "en": "Keep it inside",
+                  "ar": "تكتمها"
+                },
+                {
+                  "en": "Leave without a word",
+                  "ar": "تمشي من غير كلام"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Silence there is not cleaning out, it is storing.",
+                "ar": "السكوت هناك مش تنظيف، ده تخزين."
+              }
+            },
+            {
+              "q": {
+                "en": "Who is letting go actually for?",
+                "ar": "اللي بيسامح بيعملها لمين فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "The other person",
+                  "ar": "للشخص التاني"
+                },
+                {
+                  "en": "The manager",
+                  "ar": "للمدير"
+                },
+                {
+                  "en": "Himself, so his head is free for the work",
+                  "ar": "لنفسه، عشان دماغه تفضى للشغل"
+                },
+                {
+                  "en": "The team",
+                  "ar": "للفريق"
+                }
+              ],
+              "a": 2,
+              "why": {
+                "en": "He does it so his head is free for the work he actually likes.",
+                "ar": "بيعملها عشان دماغه تفضى للشغل اللي بيحبه."
               }
             }
           ]
