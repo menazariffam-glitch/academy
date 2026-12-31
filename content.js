@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -11125,6 +11125,335 @@ window.CONTENT = {
               "why": {
                 "en": "And they admitted there was no training course for the role: it was learned by coaching on the floor.",
                 "ar": "واعترفوا إن مفيش كورس للوظيفة: كانت بتتعلم بالتدريب على الأرض."
+              }
+            }
+          ]
+        },
+        {
+          "id": "m2",
+          "minutes": 15,
+          "title": {
+            "en": "The five responsibilities, and how they get done",
+            "ar": "الخمس مسؤوليات وإزاي تتنفذ"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "A job description lists five responsibilities. Knowing them is not the job. The job is knowing how each one gets executed inside a shift.",
+              "ar": "الوصف الوظيفي بيقول خمس مسؤوليات. إنك تعرفهم مش هو الشغل. الشغل إنك تعرف كل واحدة بتتنفذ إزاي في شيفت."
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Running the floor day to day.",
+                "Leading the team.",
+                "The guests.",
+                "Compliance and security.",
+                "The integrity of the money."
+              ],
+              "ar": [
+                "إدارة الأرض يوم بيوم.",
+                "قيادة الفريق.",
+                "الضيوف.",
+                "الالتزام والأمان.",
+                "سلامة الفلوس."
+              ]
+            },
+            {
+              "t": "p",
+              "en": "A responsibility with no written how is just a line in a job description.",
+              "ar": "المسؤولية اللي مكتوبلهاش «إزاي» بتبقى سطر في وصف وظيفي وخلاص."
+            },
+            {
+              "t": "h",
+              "en": "1. Running the floor day to day",
+              "ar": "١. إدارة الأرض يوم بيوم"
+            },
+            {
+              "t": "p",
+              "en": "Before the shift starts, a written plan: who is on which table, when the breaks are, who is the spare. A plan in your head is not a plan, it is a mood.",
+              "ar": "قبل ما الشيفت يبدأ، خطة مكتوبة: مين على أنهي طربيزة، والبريك إمتى، ومين الاحتياطي. الخطة اللي في دماغك مش خطة، دي مزاج."
+            },
+            {
+              "t": "p",
+              "en": "One rule governs the day: the game must not be bigger than the dealer. When it gets heavy, change the shape of the game before you correct the man: another table, move the player, a stronger dealer.",
+              "ar": "قاعدة واحدة بتحكم اليوم: اللعبة ما تبقاش أكبر من الديلر. ولما تتقل، غيّر شكل اللعبة قبل ما تصحح الشخص: طاولة تانية، أو تحريك اللاعب، أو ديلر أقوى."
+            },
+            {
+              "t": "p",
+              "en": "And a fixed walk round every half hour, not only when something breaks. The one who walks finds the problem while it is still small; the one who waits gets called when it is already a scene.",
+              "ar": "ومشية ثابتة كل نص ساعة، مش لما حاجة تتكسر. اللي بيمشي بيلاقي المشكلة وهي صغيرة؛ واللي بيستنى بيتنده لما تكون بقت منظر."
+            },
+            {
+              "t": "h",
+              "en": "2. Leading the team",
+              "ar": "٢. قيادة الفريق"
+            },
+            {
+              "t": "p",
+              "en": "Coaching at the moment it happens, not a lecture after the shift. One sentence on the table: announce the bets so the whole table hears you. Then carry on, and let him do it.",
+              "ar": "التعليم في اللحظة، مش محاضرة بعد الشيفت. جملة واحدة على الطربيزة: «اعلن الرهانات عشان الطاولة كلها تسمعك». وبعدها كمّل وسيبه يعملها."
+            },
+            {
+              "t": "p",
+              "en": "Judge by numbers: the wrong payouts, the spin speed, the complaints carrying his name. Impression changes with the last conversation you had; the number does not.",
+              "ar": "الحكم بالأرقام: الدفعات الغلط، وسرعة اللفة، والشكاوى اللي على اسمه. الانطباع بيتغير مع آخر كلام اتكلمته؛ الرقم لأ."
+            },
+            {
+              "t": "p",
+              "en": "And a written promotion path: what exactly is required to become an inspector. Someone who does not know what is required works on what he thinks is required, and it is rarely the same thing.",
+              "ar": "ومسار ترقية مكتوب: إيه بالظبط المطلوب عشان يبقى انسبكتور. اللي مش عارف المطلوب بيشتغل على اللي هو فاكره مطلوب، ونادرًا ما يكون نفس الحاجة."
+            },
+            {
+              "t": "h",
+              "en": "3. The guests",
+              "ar": "٣. الضيوف"
+            },
+            {
+              "t": "p",
+              "en": "The big players by name. The man whose name you know gets his problem solved before he has to explain it twice.",
+              "ar": "اللاعبين الكبار بالاسم. اللي إنت عارف اسمه بتتحل مشكلته قبل ما يضطر يشرحها مرتين."
+            },
+            {
+              "t": "p",
+              "en": "Their limits, comps and credit, written and documented, not a verbal promise made at midnight by someone who is not on shift tomorrow.",
+              "ar": "حدودهم، والكومبس، والكريدت، مكتوبة وموثقة، مش وعد شفوي اتقال نص الليلة من حد مش موجود بكرة."
+            },
+            {
+              "t": "p",
+              "en": "The problem is solved on the floor in minutes, not escalated. Escalation that takes an hour costs reputation that takes a year.",
+              "ar": "المشكلة بتتحل على الأرض في دقايق، مش تتصعّد. التصعيد اللي بياخد ساعة بيكلّف سمعة بتاخد سنة."
+            },
+            {
+              "t": "p",
+              "en": "And a weekly review of complaints with one aim: find one recurring cause and fix it. Not a list to close, a cause to remove.",
+              "ar": "ومراجعة أسبوعية للشكاوى بهدف واحد: تلاقي سبب متكرر واحد وتشيله. مش قايمة تتقفل، سبب يتشال."
+            },
+            {
+              "t": "h",
+              "en": "4. Compliance and security",
+              "ar": "٤. الالتزام والأمان"
+            },
+            {
+              "t": "p",
+              "en": "Documenting at the time it happens, not two days later. What is written after two days is an opinion, not a record.",
+              "ar": "التوثيق في وقته، مش بعد يومين. اللي بيتكتب بعد يومين بيبقى رأي، مش سجل."
+            },
+            {
+              "t": "p",
+              "en": "Regular training on knowing your player and on money laundering, not one session a year to tick a box.",
+              "ar": "تدريب منتظم على معرفة اللاعب وعلى مكافحة غسيل الأموال، مش جلسة في السنة عشان تعلّم على ورق."
+            },
+            {
+              "t": "p",
+              "en": "And the information moves up. It does not stop at you, because the person above who cannot see is the person who cannot protect you when it lands.",
+              "ar": "والمعلومة بتطلع لفوق. ما بتوقفش عندك، لأن اللي فوق اللي مش شايف هو اللي مش هيحميك لما الموضوع يكبر."
+            },
+            {
+              "t": "h",
+              "en": "5. The integrity of the money",
+              "ar": "٥. سلامة الفلوس"
+            },
+            {
+              "t": "p",
+              "en": "Count out loud, handover with both people present, and any difference said in that moment. The difference that is announced is a procedure; the one that is discovered later is a suspicion.",
+              "ar": "العدّ بصوت عالي، والتسليم بحضور الاتنين، وأي فرق بيتقال في نفس اللحظة. الفرق اللي بيتعلن إجراء، واللي بيتكتشف بعدين شبهة."
+            },
+            {
+              "t": "p",
+              "en": "Fill and credit are written and signed before the money moves, never after.",
+              "ar": "الفل والكريت بيتكتبوا ويتوقّعوا قبل ما الفلوس تتحرك، مش بعدها."
+            },
+            {
+              "t": "p",
+              "en": "And the opening and closing of the table is checked by someone else once a day. You are the one accountable, so you are the last person who should be the only one checking.",
+              "ar": "وفتح وقفل الطربيزة بيتشاف من حد تاني مرة في اليوم. إنت المسؤول، فإنت آخر واحد المفروض يكون الوحيد اللي بيتأكد."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "The five read together. If the floor runs and the team is not learning, you are carrying it alone. If the team is learning and the floor is not running, there is no plan. The shift looks bad from its weakest responsibility, not from its strongest.",
+              "ar": "الخمسة بيتقروا مع بعض. لو الأرض ماشية والناس مش بتتعلم، إنت شايلها لوحدك. ولو الناس بتتعلم والأرض مش ماشية، مفيش خطة. الشيفت بيبان وحش من أضعف مسؤولية، مش من أقواها."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is working the responsibility you enjoy and leaving the rest. The rest is what gets asked about when something goes wrong.",
+              "ar": "الغلطة الشائعة إنك تشتغل في المسؤولية اللي بتحبها وتسيب الباقي. الباقي هو اللي بيتسأل عليه لما حاجة تغلط."
+            },
+            {
+              "t": "p",
+              "en": "One exception: in a crisis, danger, cheating or a big shortfall, the order changes. Safety first, then the money, then everything else, and the paperwork is written the same day while it is still fresh.",
+              "ar": "وفي استثناء: في الأزمة، خطر أو غش أو عجز كبير، الترتيب بيتغير. الأمان الأول، وبعدها الفلوس، وبعدها الباقي، والورق بيتكتب في نفس اليوم وهو لسه طازة."
+            },
+            {
+              "t": "p",
+              "en": "And one more: the written plan protects you. When someone asks what happened, you have a paper, not a memory.",
+              "ar": "ونقطة كمان: الخطة المكتوبة بتحميك. لما حد يسألك إيه اللي حصل، عندك ورقة، مش ذاكرة."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: these five are measured by the result, not by the effort. Effort with no result is still no result.",
+              "ar": "وآخر حاجة: الخمسة بيتقاسوا بالنتيجة، مش بالجهد. الجهد من غير نتيجة، برضه مفيش نتيجة."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Today, write the shift plan on paper before you start: tables, breaks, the spare. Walk the floor three times at fixed times. At the end of the shift, write one line: what did the plan prevent?",
+              "ar": "النهاردة، اكتب خطة الشيفت في ورقة قبل ما تبدأ: الطربيزات، والبريكات، والاحتياطي. وامشي على الأرض تلات مرات في مواعيد ثابتة. آخر الشيفت اكتب سطر واحد: الخطة منعت إيه؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A shift starts and you know the plan in your head. What is missing?",
+                "ar": "الشيفت بيبدأ والخطة في دماغك. الناقص إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش حاجة"
+                },
+                {
+                  "en": "The written plan: tables, breaks, the spare",
+                  "ar": "الخطة المكتوبة: الطربيزات، والبريكات، والاحتياطي"
+                },
+                {
+                  "en": "A meeting with the team",
+                  "ar": "اجتماع مع الفريق"
+                },
+                {
+                  "en": "The inspector's approval",
+                  "ar": "موافقة الإنسپكتور"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A plan in your head is a mood; the written one is what the shift can follow.",
+                "ar": "الخطة اللي في دماغك مزاج، والمكتوبة هي اللي الشيفت يقدر يمشي عليها."
+              }
+            },
+            {
+              "q": {
+                "en": "The game gets too heavy for the dealer running it. What comes first?",
+                "ar": "اللعبة اتقلت على الديلر اللي بيديرها. إيه اللي بييجي الأول؟"
+              },
+              "o": [
+                {
+                  "en": "Correcting the dealer",
+                  "ar": "تصحيح الديلر"
+                },
+                {
+                  "en": "Changing the shape of the game",
+                  "ar": "تغيير شكل اللعبة"
+                },
+                {
+                  "en": "Writing a report",
+                  "ar": "كتابة تقرير"
+                },
+                {
+                  "en": "Calling the guest",
+                  "ar": "نداء الضيف"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Another table, move the player, or a stronger dealer, then coach the man after.",
+                "ar": "طاولة تانية، أو تحريك اللاعب، أو ديلر أقوى، وبعدها تعليم الشخص."
+              }
+            },
+            {
+              "q": {
+                "en": "What does a written promotion path actually do?",
+                "ar": "مسار الترقية المكتوب بيعمل إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "It looks good in the file",
+                  "ar": "بيبان حلو في الملف"
+                },
+                {
+                  "en": "People work on what is actually required instead of what they assume",
+                  "ar": "الناس بتشتغل على المطلوب فعلًا بدل اللي هما فاكريه"
+                },
+                {
+                  "en": "It removes the need for coaching",
+                  "ar": "بيشيل الحاجة للتدريب"
+                },
+                {
+                  "en": "It replaces the numbers",
+                  "ar": "بيغني عن الأرقام"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "What is not written gets guessed, and the guess is rarely the requirement.",
+                "ar": "اللي مش مكتوب بيتخمن، والتخمين نادرًا ما يكون هو المطلوب."
+              }
+            },
+            {
+              "q": {
+                "en": "A complaint lands on the floor. What is the manager's move?",
+                "ar": "شكوى وصلت على الأرض. حركة المدير إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Escalate it so someone above owns it",
+                  "ar": "تصعّدها عشان حد فوق يتحملها"
+                },
+                {
+                  "en": "Solve it on the floor in minutes, then look for the recurring cause weekly",
+                  "ar": "تحلها على الأرض في دقايق، وبعدها تدور على السبب المتكرر أسبوعيًا"
+                },
+                {
+                  "en": "Log it and wait for the pattern",
+                  "ar": "تسجلها وتستنى النمط"
+                },
+                {
+                  "en": "Give the guest a comp and close it",
+                  "ar": "تدي الضيف كومب وتقفلها"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Slow escalation costs reputation; a weekly review turns complaints into one cause to remove.",
+                "ar": "التصعيد البطيء بيكلّف سمعة، والمراجعة الأسبوعية بتحوّل الشكاوى لسبب واحد يتشال."
+              }
+            },
+            {
+              "q": {
+                "en": "Who should be checking the opening and closing of the table?",
+                "ar": "مين المفروض يشوف فتح وقفل الطربيزة؟"
+              },
+              "o": [
+                {
+                  "en": "You, every time",
+                  "ar": "إنت، كل مرة"
+                },
+                {
+                  "en": "Someone else, once a day, because you are the one accountable",
+                  "ar": "حد تاني مرة في اليوم، لأنك إنت المسؤول"
+                },
+                {
+                  "en": "The dealer only",
+                  "ar": "الديلر بس"
+                },
+                {
+                  "en": "Nobody, the camera covers it",
+                  "ar": "محدش، الكاميرا بتغطي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one accountable should not be the only one checking.",
+                "ar": "المسؤول ما ينفعش يكون هو الوحيد اللي بيتأكد."
               }
             }
           ]
