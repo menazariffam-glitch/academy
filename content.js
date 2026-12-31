@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -57,8 +57,19 @@ window.CONTENT = {
           "body": [
             {
               "t": "p",
-              "en": "The floor runs on two things: the procedure, and the way the team talks to each other. A dealer who is right but loud breaks more tables than a dealer who is wrong and quiet.",
-              "ar": "الشغل ماشي على حاجتين: الإجراء، وطريقة كلام الفريق مع بعض. صوت الديلر لازم يبقى عالي في إعلان الرهانات - المشكلة مش في الصوت، المشكلة في الجدل والرد الزيادة اللي بيعطّل الطربيزة."
+              "en": "The floor runs on two things: the procedure, and the way the team talks to each other.",
+              "ar": "الشغل ماشي على حاجتين: الإجراء، وطريقة كلام الفريق مع بعض."
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The dealer has to be loud and clear when he announces the bets. That is part of the job.",
+                "The problem is not the voice. The problem is arguing and answering back, which holds the table up."
+              ],
+              "ar": [
+                "صوت الديلر لازم يبقى عالي وواضح في إعلان الرهانات — ده جزء من الشغل.",
+                "المشكلة مش في الصوت، المشكلة في الجدل والرد الزيادة اللي بيعطّل الطربيزة."
+              ]
             },
             {
               "t": "h",
