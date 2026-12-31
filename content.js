@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -6729,6 +6729,246 @@ window.CONTENT = {
               }
             }
           ]
+        },
+        {
+          "id": "b28",
+          "minutes": 11,
+          "title": {
+            "en": "How a dealer builds his mark",
+            "ar": "إزاي تبني بصمتك"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Every dealer can deal. What makes the difference is what stays on the table after you leave it: a count that never slipped, a guest who asks for you, a shift that ran easier because you were on it.",
+              "ar": "كل ديلر بيعرف يشتغل. اللي بيفرق هو اللي بيفضل على الطربيزة بعد ما تسيبها: حساب ما زلّش، وضيف بيسأل عليك، وشيفت مشي أسهل لأنك كنت فيه."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "A mark is a small detail repeated, not a loud voice.",
+                "A detail only you know is worth nothing until you write it down or teach it.",
+                "The work runs without you, but not with the same quality, and that gap is you."
+              ],
+              "ar": [
+                "البصمة تفصيلة صغيرة بتتكرر، مش صوت عالي.",
+                "التفصيلة اللي إنت لوحدك عارفها ملهاش قيمة لحد ما تكتبها أو تعلّمها.",
+                "الشغل بيمشي من غيرك، بس مش بنفس الكواليتي، والفرق ده هو إنت."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "You are the one who knows a certain guest always plays the same two numbers, or that a particular table needs the float checked before the rush, or where the handover always goes wrong. That is a mark. Write it in one line and give it to the man next to you.",
+              "ar": "إنت اللي عارف إن ضيف معين بيلعب نفس الرقمين دايماً، أو إن طربيزة معينة محتاجة الفلوت يتظبط قبل الزحمة، أو إن التسليم دايماً بيغلط في نقطة معينة. دي بصمة. اكتبها في سطر واحد وادّيها لللي جنبك."
+            },
+            {
+              "t": "p",
+              "en": "A guest asks for you by name. That did not happen because you were fast, it happened because you made him feel seen: you remembered his bet, or his drink, or the way he likes the chips stacked.",
+              "ar": "ضيف بيسأل عليك بالاسم. ده مش حصل لأنك كنت سريع، حصل لأنك خليته يحس إنه متشاف: افتكرت رهانه، أو مشروبه، أو طريقة ترتيب الشيبس اللي بيحبها."
+            },
+            {
+              "t": "p",
+              "en": "The shift runs easier when you are on it, and nobody says why. That is the hardest mark to build and the easiest to lose: it is built in the ten minutes before the rush, not in the rush.",
+              "ar": "الشيفت بيمشي أسهل وانت فيه، ومحدش بيقول ليه. دي أصعب بصمة تتبني وأسهل واحدة تتخسر: بتتبني في العشر دقايق اللي قبل الزحمة، مش في الزحمة."
+            },
+            {
+              "t": "p",
+              "en": "And if someone says anyone can do your job, do not answer with anger. Ask: who would you like me to teach so he can cover when I am away? That turns the sentence into something useful and shows you think like the floor, not like a shift.",
+              "ar": "ولو حد قال «أي حد يقدر يعمل شغلك»، ما تردش بالغضب. اسأله: «تحب أعلّم مين عشان يغطي لما أكون مش موجود؟» ده بيحوّل الجملة لحاجة مفيدة، وبيبين إنك بتفكر زي الأرض مش زي شيفت."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "A mark is not built by working more hours. The dealer who stays late every night and gets it wrong in the last hour has a reputation for being there, not for being good. Hours are seen; quality is remembered.",
+              "ar": "البصمة مش بتتبني بساعات زيادة. الديلر اللي بيفضل كل ليلة وبيلخبط في آخر ساعة سمعته إنه موجود، مش إنه شاطر. الساعات بتتشاف، والكواليتي بيتفتكر."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking a mark needs an audience. The things people remember about a dealer are almost always things nobody watched: the chip squared, the guest's name, the count that came out clean at the end of a hard night.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن البصمة محتاجة جمهور. الحاجات اللي الناس بتفتكرها عن ديلر غالبًا حاجات محدش شافها: الشيب المرتب، واسم الضيف، والعدّ اللي طلع نضيف آخر ليلة صعبة."
+            },
+            {
+              "t": "p",
+              "en": "One exception: if the place replaces people every month and never notices, that is about the place, not about your value. Then the question changes from how do I prove myself to where does this get seen.",
+              "ar": "وفي استثناء: لو المكان بيستبدل الناس كل شهر ومش شايف الفرق، ده عن المكان مش عن قيمتك. ساعتها السؤال يتغير من «أثبت نفسي إزاي» لـ «فين ده بيتشاف»."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: a mark is not a position. It is a habit, and habits travel with you to the next table and the next place.",
+              "ar": "وآخر حاجة: البصمة مش منصب. دي عادة، والعادة بتمشي معاك للطربيزة اللي بعدها والمكان اللي بعده."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Write one detail of your table that only you know, and teach it to one colleague this week. Then notice: did the shift run easier, and did anyone say your name next to it?",
+              "ar": "اكتب تفصيلة واحدة في طربيزتك إنت لوحدك عارفها، وعلّمها لزميل واحد الأسبوع ده. وبعدها خد بالك: الشيفت مشي أسهل؟ وحد قال اسمك جنبها؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "What is a dealer's mark actually made of?",
+                "ar": "بصمة الديلر بتتبني من إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "A loud voice on the table",
+                  "ar": "صوت عالي على الطربيزة"
+                },
+                {
+                  "en": "A small detail repeated",
+                  "ar": "تفصيلة صغيرة بتتكرر"
+                },
+                {
+                  "en": "Extra hours",
+                  "ar": "ساعات زيادة"
+                },
+                {
+                  "en": "Telling people about your work",
+                  "ar": "إنك تحكي عن شغلك"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Hours are seen, quality is remembered.",
+                "ar": "الساعات بتتشاف، والكواليتي بيتفتكر."
+              }
+            },
+            {
+              "q": {
+                "en": "You know a detail about a table that only you know. What gives it value?",
+                "ar": "عارف تفصيلة في طربيزة إنت لوحدك عارفها. إيه اللي بيخليها ليها قيمة؟"
+              },
+              "o": [
+                {
+                  "en": "Keeping it to yourself",
+                  "ar": "إنك تخبيها"
+                },
+                {
+                  "en": "Writing it down or teaching it",
+                  "ar": "إنك تكتبها أو تعلّمها"
+                },
+                {
+                  "en": "Mentioning it to the manager",
+                  "ar": "إنك تذكرها للمدير"
+                },
+                {
+                  "en": "Nothing, it is just experience",
+                  "ar": "مفيش، دي خبرة وخلاص"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A detail that does not travel dies with your shift.",
+                "ar": "التفصيلة اللي مش بتتنقل بتموت مع شيفتك."
+              }
+            },
+            {
+              "q": {
+                "en": "Why does a guest ask for you by name?",
+                "ar": "ليه الضيف بيسأل عليك بالاسم؟"
+              },
+              "o": [
+                {
+                  "en": "Because you were fast",
+                  "ar": "لأنك كنت سريع"
+                },
+                {
+                  "en": "Because you made him feel seen",
+                  "ar": "لأنك خليته يحس إنه متشاف"
+                },
+                {
+                  "en": "Because the table was lucky",
+                  "ar": "لأن الطربيزة كانت حلوة"
+                },
+                {
+                  "en": "Because you paid him more",
+                  "ar": "لأنك دفعتله أكتر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Remembering his bet or his drink is what stays with him.",
+                "ar": "افتكارك لرهانه أو مشروبه هو اللي بيفضل معاه."
+              }
+            },
+            {
+              "q": {
+                "en": "Someone says anyone can do your job. What is the useful reply?",
+                "ar": "حد قال «أي حد يقدر يعمل شغلك». الرد المفيد إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Argue that he is wrong",
+                  "ar": "تجادله إنه غلط"
+                },
+                {
+                  "en": "Ask who you should teach so he can cover when you are away",
+                  "ar": "تسأله تحب أعلّم مين يغطي لما أكون مش موجود"
+                },
+                {
+                  "en": "Say nothing and look for another job",
+                  "ar": "تسكت وتدور على شغل تاني"
+                },
+                {
+                  "en": "Agree and do less",
+                  "ar": "توافقه وتشتغل أقل"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "It shows you think like the floor, not like one shift.",
+                "ar": "ده بيبين إنك بتفكر زي الأرض مش زي شيفت."
+              }
+            },
+            {
+              "q": {
+                "en": "The place replaces people every month and never notices. What does that mean?",
+                "ar": "المكان بيستبدل الناس كل شهر ومش شايف الفرق. ده معناه إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Your value is low",
+                  "ar": "قيمتك قليلة"
+                },
+                {
+                  "en": "It is about the place, and the question becomes where this gets seen",
+                  "ar": "دي حاجة في المكان، والسؤال يبقى فين ده بيتشاف"
+                },
+                {
+                  "en": "Work more hours",
+                  "ar": "اشتغل ساعات أكتر"
+                },
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش حاجة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A place that never sees the difference is telling you about itself.",
+                "ar": "المكان اللي مش شايف الفرق بيقولك حاجة عن نفسه."
+              }
+            }
+          ]
         }
       ]
     },
@@ -7553,6 +7793,205 @@ window.CONTENT = {
               "ar": "اللاعب عمره ما يلمس الفلوت، وانت عمرك ما تلمس اللاعب. أي حاجة تانية على الطاولة إجراء وبتتعلّم. الاتنين دول هما الشغل نفسه."
             }
           ]
+        },
+        {
+          "id": "d9",
+          "minutes": 12,
+          "title": {
+            "en": "Where the payouts come from",
+            "ar": "من فين جت الدفعات"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Every payout on the table comes out of one rule: 36 divided by the number of numbers the bet covers, minus one, is what gets paid. The number on the layout is that rule, not a memory.",
+              "ar": "كل دفعة على الطربيزة طالعة من قاعدة واحدة: ٣٦ على عدد الأرقام اللي الرهان بيغطيها، ناقص واحد، هو اللي بيتدفع. الرقم اللي على اللاي أوت هو القاعدة دي، مش حفظ."
+            },
+            {
+              "t": "h",
+              "en": "The rule, bet by bet",
+              "ar": "القاعدة، رهان رهان"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "One number (straight): 36 ÷ 1 = 36, so it pays 35.",
+                "Two numbers (split): 36 ÷ 2 = 18, so it pays 17.",
+                "Three (street): 36 ÷ 3 = 12, so it pays 11.",
+                "Four (corner): 36 ÷ 4 = 9, so it pays 8.",
+                "Six (six line): 36 ÷ 6 = 6, so it pays 5.",
+                "Twelve (dozen or column): 36 ÷ 12 = 3, so it pays 2.",
+                "Eighteen (even money): 36 ÷ 18 = 2, so it pays 1."
+              ],
+              "ar": [
+                "رقم واحد (ستريت أب): ٣٦ ÷ ١ = ٣٦، يبقى الدفعة ٣٥.",
+                "رقمين (سبليت): ٣٦ ÷ ٢ = ١٨، يبقى الدفعة ١٧.",
+                "تلاتة (ستريت): ٣٦ ÷ ٣ = ١٢، يبقى الدفعة ١١.",
+                "أربعة (كورنر): ٣٦ ÷ ٤ = ٩، يبقى الدفعة ٨.",
+                "ستة (ستة لاين): ٣٦ ÷ ٦ = ٦، يبقى الدفعة ٥.",
+                "اتناشر (دستة أو كولوم): ٣٦ ÷ ١٢ = ٣، يبقى الدفعة ٢.",
+                "تمنتاشر (إيفن موني): ٣٦ ÷ ١٨ = ٢، يبقى الدفعة ١."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor: the arithmetic before you pay",
+              "ar": "على الأرض: الحساب قبل ما تدفع"
+            },
+            {
+              "t": "p",
+              "en": "Twenty chips on one number: 20 × 35 = 700 won, and the 20 comes back with it, so the player has 720 in front of him.",
+              "ar": "عشرين شيب على رقم واحد: ٢٠ × ٣٥ = ٧٠٠ مكسب، وبيرجع معاهم الـ ٢٠، فاللي قدام اللاعب ٧٢٠."
+            },
+            {
+              "t": "p",
+              "en": "Ten on a split: 10 × 17 = 170. Five on a street: 5 × 11 = 55. Four on a corner: 4 × 8 = 32. Three on a six line: 3 × 5 = 15. Ten on a dozen: 10 × 2 = 20.",
+              "ar": "عشرة على سبليت: ١٠ × ١٧ = ١٧٠. خمسة على ستريت: ٥ × ١١ = ٥٥. أربعة على كورنر: ٤ × ٨ = ٣٢. تلاتة على ستة لاين: ٣ × ٥ = ١٥. عشرة على دستة: ١٠ × ٢ = ٢٠."
+            },
+            {
+              "t": "p",
+              "en": "If the bet is spread over more than one spot, work each piece on its own and add them after. And pay in the chip the player used, if the float allows it.",
+              "ar": "ولو الرهان متوزع على أكتر من مكان، احسب كل جزء لوحده واجمعهم بعدين. وادفع بالفئة اللي اللاعب استخدمها لو الفلوت يسمح."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "This rule is why the house edge is the same on every bet on a single-zero wheel, about 2.7%: the payout is always 36 divided by the numbers covered, minus one, while the winning chance is 1 in 37. The gap between the two is the edge.",
+              "ar": "القاعدة دي هي سبب إن نسبة البيت واحدة على كل رهان في العجلة بصفر واحد، حوالي ٢.٧٪: الدفعة دايمًا ٣٦ على عدد الأرقام ناقص واحد، والفوز ١ من ٣٧. الفرق بين الاتنين هو نسبة البيت."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is paying 36 instead of 35, because you divided by the numbers and forgot to take the one off. Say the payout to yourself before your hand moves: split, seventeen.",
+              "ar": "الغلطة الشائعة إنك تدفع ٣٦ بدل ٣٥، لأنك قسمت على عدد الأرقام ونسيت تنقّص واحد. قول الدفعة لنفسك قبل ما إيدك تتحرك: «سبليت، ١٧»."
+            },
+            {
+              "t": "p",
+              "en": "One exception: the first five bet on 0 and 00 does not come out clean, because 36 ÷ 5 = 7.2 and it pays 6. Do not hold it to the same precision as the rest.",
+              "ar": "وفي استثناء: رهان الفرست فايف على ٠ و٠٠ مش طالع بالقاعدة نظيف، لأن ٣٦ ÷ ٥ = ٧.٢ وبيتدفع ٦. ما تحسبهوش بنفس دقة الباقي."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: if the number is not clear in your head, ask the inspector before you move a chip. The wrong payout is counted on you, not on the table.",
+              "ar": "وآخر حاجة: لو الرقم مش واضح في دماغك، اسأل الإنسپكتور قبل ما تحرك شيب. الدفعة الغلط بتتحسب عليك إنت، مش على الطربيزة."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Before every payout today, work it out from the rule in your head, then pay. Five payouts are enough for the rule to settle, and after that the number comes without the arithmetic.",
+              "ar": "النهاردة، قبل كل دفعة، احسبها في دماغك من القاعدة وبعدها ادفع. خمس دفعات كفاية عشان القاعدة تثبت، وبعدها الرقم ييجي من غير حساب."
+            }
+          ]
+        },
+        {
+          "id": "d10",
+          "minutes": 11,
+          "title": {
+            "en": "The count cannot be short",
+            "ar": "الحساب مينفعش يبقى ناقص"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Two things on a table cannot be almost right: the count and the handover. Everything else can be fixed after the round.",
+              "ar": "حاجتين على الطربيزة مينفعش يبقوا «تقريبًا»: الحساب والتسليم. الباقي ممكن يتظبط بعد اللفة."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "A chip you are not sure about does not get paid. You check first.",
+                "A handover you have not counted does not get signed.",
+                "Precision in the count is not slowness. It is the difference between a normal night and a night with a shortfall."
+              ],
+              "ar": [
+                "الشيب اللي مش متأكد منه مش بيتدفع. بتتأكد الأول.",
+                "التسليم اللي مش متعدّ مش بيتوقّع.",
+                "الدقة في الحساب مش بطء. هي الفرق بين ليلة عادية وليلة فيها عجز."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A payout is not clear: twenty chips on a corner. If the number does not feel right, say one moment, let me check, and count it again. That costs a second. The wrong payout costs you the whole night.",
+              "ar": "دفعة مش واضحة: عشرين شيب على كورنر. لو الرقم مش مريح، قول «لحظة أتأكد» وعدّها تاني. ده بيكلّف ثانية. الدفعة الغلط بتكلّفك الليلة كلها."
+            },
+            {
+              "t": "p",
+              "en": "At the end of the round, count the chips in your hand before they go into the float, not after. After is where the argument starts.",
+              "ar": "في آخر اللفة، عدّ الشيبس اللي في إيدك قبل ما تدخل الفلوت، مش بعده. «بعد» هو المكان اللي الخناق بيبدأ فيه."
+            },
+            {
+              "t": "p",
+              "en": "In the handover, count out loud with the man taking over, chip by chip, face by face. No side talk, and no it was fine when I left.",
+              "ar": "في التسليم، العدّ بصوت عالي مع اللي جاي يستلم، فئة فئة. مفيش كلام جانبي، ومفيش «كان مظبوط وأنا ماشي»."
+            },
+            {
+              "t": "p",
+              "en": "If you find a difference in the count, say it in that moment. A difference that gets hidden grows, and by the end of the shift nobody can tell where it came from.",
+              "ar": "لو لقيت فرق في العدّ، قوله في نفس اللحظة. الفرق اللي بيتخبى بيكبر، ولآخر الشيفت محدش يعرف هو جاي من فين."
+            },
+            {
+              "t": "p",
+              "en": "And anything written gets read again before it is signed. A slip you signed without reading is your signature on somebody else's number.",
+              "ar": "وأي حاجة مكتوبة بتتقرا تاني قبل ما تتوقّع. الورقة اللي وقّعتها من غير ما تقراها توقيعك على رقم حد تاني."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Precision does not mean redoing everything three times. It means the count and the handover get the full attention, and the rest of the shift keeps its rhythm. The dealer who is slow everywhere is as much a problem as the one who is fast everywhere.",
+              "ar": "الدقة مش إنك تعيد كل حاجة تلات مرات. معناها إن الحساب والتسليم بياخدوا التركيز الكامل، وباقي الشيفت بيمشي بإيقاعه. الديلر البطيء في كل حاجة مشكلة زي السريع في كل حاجة."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is covering a difference out of your own pocket so the night keeps moving. That hides the cause and makes you the cause next time.",
+              "ar": "الغلطة الشائعة إنك تغطي الفرق من جيبك عشان الليلة تمشي. ده بيخبي السبب، وبيخليك إنت السبب المرة الجاية."
+            },
+            {
+              "t": "p",
+              "en": "One exception: if the inspector tells you to carry on while you are not sure, say your objection once, plainly, then carry on as told, and write down that you raised it. Objection once, then the record.",
+              "ar": "وفي استثناء: لو الإنسپكتور قالك كمّل وانت مش متأكد، قول اعتراضك مرة واحدة بوضوح، وبعدها كمّل باللي اتقال، واكتب إنك قلت اعتراضك. اعتراض مرة، وبعدها السجل."
+            },
+            {
+              "t": "p",
+              "en": "And one more: counting out loud is not for the inspector, it is for you. The voice stops the head from skipping a stack.",
+              "ar": "ونقطة كمان: العدّ بصوت عالي مش للانسبكتور، ده لنفسك. الصوت بيمنع الدماغ إنها تعدّي على ستاك."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the one who says I am not sure gets trusted more than the one who always says it is fine. On a table, doubt said out loud is cheaper than a mistake found later.",
+              "ar": "وآخر حاجة: اللي بيقول «مش متأكد» بيتثق فيه أكتر من اللي بيقول «تمام» على طول. على الطربيزة، الشك اللي بيتقال أرخص من غلطة بتتكتشف بعدين."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week, count the chips in your hand out loud before they go into the float on every round, and read every slip before you sign it. At the end of the shift, notice whether the count came out clean.",
+              "ar": "الأسبوع ده، عدّ الشيبس اللي في إيدك بصوت عالي قبل الفلوت في كل لفة، واقرا كل ورقة قبل ما توقّعها. آخر الشيفت خد بالك العدّ طلع نضيف ولا لأ."
+            }
+          ]
         }
       ],
       "quiz": [
@@ -7844,6 +8283,296 @@ window.CONTENT = {
           "why": {
             "en": "The full call lets every player check the result and keeps disputes down.",
             "ar": "النداء الكامل بيخلّي كل لاعب يتأكد من النتيجة وبيقلل الخلافات."
+          }
+        },
+        {
+          "q": {
+            "en": "Five chips on a corner (four numbers). What is the win?",
+            "ar": "خمسة شيب على كورنر (أربع أرقام). المكسب كام؟"
+          },
+          "o": [
+            {
+              "en": "32",
+              "ar": "٣٢"
+            },
+            {
+              "en": "40",
+              "ar": "٤٠"
+            },
+            {
+              "en": "45",
+              "ar": "٤٥"
+            },
+            {
+              "en": "36",
+              "ar": "٣٦"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "36 ÷ 4 = 9, so it pays 8, and 5 × 8 = 40.",
+            "ar": "٣٦ ÷ ٤ = ٩، فالدفعة ٨، و٥ × ٨ = ٤٠."
+          }
+        },
+        {
+          "q": {
+            "en": "Ten chips on a split. What is the win?",
+            "ar": "عشرة شيب على سبليت. المكسب كام؟"
+          },
+          "o": [
+            {
+              "en": "180",
+              "ar": "١٨٠"
+            },
+            {
+              "en": "170",
+              "ar": "١٧٠"
+            },
+            {
+              "en": "160",
+              "ar": "١٦٠"
+            },
+            {
+              "en": "340",
+              "ar": "٣٤٠"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "36 ÷ 2 = 18, so it pays 17, and 10 × 17 = 170.",
+            "ar": "٣٦ ÷ ٢ = ١٨، فالدفعة ١٧، و١٠ × ١٧ = ١٧٠."
+          }
+        },
+        {
+          "q": {
+            "en": "Why does a single number pay 35 and not 36?",
+            "ar": "ليه الرقم الواحد بيدفع ٣٥ مش ٣٦؟"
+          },
+          "o": [
+            {
+              "en": "Because the casino takes a commission",
+              "ar": "لأن الكازينو بياخد عمولة"
+            },
+            {
+              "en": "Because 36 ÷ 1 = 36, and taking one off gives 35",
+              "ar": "لأن ٣٦ ÷ ١ = ٣٦، وناقص واحد تبقى ٣٥"
+            },
+            {
+              "en": "Because the zero takes a share",
+              "ar": "لأن الصفر بياخد نصيب"
+            },
+            {
+              "en": "Because the wheel has 37 numbers",
+              "ar": "لأن العجلة ٣٧ رقم"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "The rule is always 36 over the numbers covered, minus one.",
+            "ar": "القاعدة دايمًا ٣٦ على عدد الأرقام، ناقص واحد."
+          }
+        },
+        {
+          "q": {
+            "en": "Which bet does not come out of the rule cleanly?",
+            "ar": "أنهي رهان مش طالع من القاعدة نظيف؟"
+          },
+          "o": [
+            {
+              "en": "A six line",
+              "ar": "الستة لاين"
+            },
+            {
+              "en": "The first five on 0 and 00",
+              "ar": "الفرست فايف على ٠ و٠٠"
+            },
+            {
+              "en": "A dozen",
+              "ar": "الدستة"
+            },
+            {
+              "en": "A corner",
+              "ar": "الكورنر"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "36 ÷ 5 = 7.2 and it pays 6, so it is the approximate one.",
+            "ar": "٣٦ ÷ ٥ = ٧.٢ وبيتدفع ٦، فهو الرهان التقريبي."
+          }
+        },
+        {
+          "q": {
+            "en": "A bet is spread over three different spots. How do you pay it?",
+            "ar": "رهان متوزع على تلات أماكن. تدفعه إزاي؟"
+          },
+          "o": [
+            {
+              "en": "Work the whole thing on the biggest part",
+              "ar": "تحسبه كله على أكبر جزء"
+            },
+            {
+              "en": "Work each piece on its own, then add them",
+              "ar": "تحسب كل جزء لوحده وبعدها تجمع"
+            },
+            {
+              "en": "Ask the player to split it",
+              "ar": "تطلب من اللاعب يقسمه"
+            },
+            {
+              "en": "Pay the average",
+              "ar": "تدفع المتوسط"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "Each piece carries its own payout, and the total is their sum.",
+            "ar": "كل جزء ليه دفعته، والإجمالي مجموعهم."
+          }
+        },
+        {
+          "q": {
+            "en": "A payout does not feel right. What do you do?",
+            "ar": "دفعة مش مريحالك. تعمل إيه؟"
+          },
+          "o": [
+            {
+              "en": "Pay it, the player is waiting",
+              "ar": "تدفعها، اللاعب مستني"
+            },
+            {
+              "en": "Say one moment, let me check, and count it again",
+              "ar": "تقول «لحظة أتأكد» وتعدّها تاني"
+            },
+            {
+              "en": "Pay half and move on",
+              "ar": "تدفع نص وتكمّل"
+            },
+            {
+              "en": "Ask the player what he thinks",
+              "ar": "تسأل اللاعب رأيه"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "A second of checking is cheaper than a wrong payout counted on you.",
+            "ar": "ثانية تأكد أرخص من دفعة غلط بتتحسب عليك."
+          }
+        },
+        {
+          "q": {
+            "en": "When do you count the chips in your hand?",
+            "ar": "إمتى تعدّ الشيبس اللي في إيدك؟"
+          },
+          "o": [
+            {
+              "en": "After they go into the float",
+              "ar": "بعد ما تدخل الفلوت"
+            },
+            {
+              "en": "Before they go into the float",
+              "ar": "قبل ما تدخل الفلوت"
+            },
+            {
+              "en": "At the end of the shift only",
+              "ar": "آخر الشيفت بس"
+            },
+            {
+              "en": "Never, the float is counted at handover",
+              "ar": "عمرها، الفلوت بيتعد في التسليم"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "After is where the argument starts.",
+            "ar": "«بعد» هو المكان اللي الخناق بيبدأ فيه."
+          }
+        },
+        {
+          "q": {
+            "en": "You find a difference in the count mid-shift. What now?",
+            "ar": "لقيت فرق في العدّ في نص الشيفت. تعمل إيه؟"
+          },
+          "o": [
+            {
+              "en": "Cover it and keep going",
+              "ar": "تغطيه وتكمّل"
+            },
+            {
+              "en": "Say it in that moment",
+              "ar": "تقوله في نفس اللحظة"
+            },
+            {
+              "en": "Wait until the handover",
+              "ar": "تستنى التسليم"
+            },
+            {
+              "en": "Write it in your own notes only",
+              "ar": "تكتبه في ورقتك بس"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "A hidden difference grows until nobody can trace it.",
+            "ar": "الفرق المخبّي بيكبر لحد ما محدش يعرف مصدره."
+          }
+        },
+        {
+          "q": {
+            "en": "The inspector tells you to carry on and you are not sure. What is right?",
+            "ar": "الإنسپكتور قالك كمّل وانت مش متأكد. الصح إيه؟"
+          },
+          "o": [
+            {
+              "en": "Refuse until he agrees with you",
+              "ar": "ترفض لحد ما يوافقك"
+            },
+            {
+              "en": "Say your objection once, carry on as told, and write that you raised it",
+              "ar": "تقول اعتراضك مرة، وتكمّل باللي اتقال، وتكتب إنك قلت اعتراضك"
+            },
+            {
+              "en": "Carry on and say nothing",
+              "ar": "تكمّل وتسكت"
+            },
+            {
+              "en": "Ask another dealer what to do",
+              "ar": "تسأل ديلر تاني"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "Objection once, then the record, keeps the shift moving and protects you.",
+            "ar": "اعتراض مرة وبعدها السجل: بيمشي الشيفت ويحميك."
+          }
+        },
+        {
+          "q": {
+            "en": "Why count out loud?",
+            "ar": "ليه العدّ بصوت عالي؟"
+          },
+          "o": [
+            {
+              "en": "So the inspector can hear",
+              "ar": "عشان الإنسپكتور يسمع"
+            },
+            {
+              "en": "So your head does not skip a stack",
+              "ar": "عشان دماغك ما تعدّيش على ستاك"
+            },
+            {
+              "en": "Because it is the rule",
+              "ar": "لأنها القاعدة"
+            },
+            {
+              "en": "So the player trusts you",
+              "ar": "عشان اللاعب يثق فيك"
+            }
+          ],
+          "a": 1,
+          "why": {
+            "en": "The voice is a check on your own eyes.",
+            "ar": "الصوت رقابة على عينك إنت."
           }
         }
       ]
