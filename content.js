@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -2940,6 +2940,756 @@ window.CONTENT = {
               "why": {
                 "en": "Movement and learning, not the brain, is the difference.",
                 "ar": "الحركة والتعلم هو الفرق، مش المخ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b13",
+          "minutes": 12,
+          "title": {
+            "en": "The fight is with yourself",
+            "ar": "حربك مع نفسك"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The hardest opponent at work is not the colleague and not the manager. It is you, in the moment you find a ready excuse and take it.",
+              "ar": "أصعب خصم في الشغل مش الزميل ولا المدير. هو إنت، في اللحظة اللي بتلاقي فيها عذر جاهز وبتاخده."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Discipline is not working more than everyone. It is doing what you said you would do when nobody is watching.",
+                "Excuses arrive in a convincing voice: you are tired, the shift is long, nobody will notice.",
+                "The difference between the one who improves and the one who stands still is not talent. It is how many times he chose to continue."
+              ],
+              "ar": [
+                "الانضباط مش إنك تشتغل أكتر من الكل. إنك تعمل اللي قلت عليه لما محدش شايفك.",
+                "الأعذار بتيجي بصوت مقنع: إنت تعبان، الشيفت طويل، محدش هياخد باله.",
+                "الفرق بين اللي بيتحسن واللي واقف مش الموهبة. هو عدد المرات اللي اختار فيها إنه يكمل."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "The last two hours of a long shift. The excuse is: nobody is watching. The truth is that the mistake in the last hour is the expensive one, because focus is at its lowest and the money is still on the table. The move is small: thirty seconds between rounds, water, straighten your stance. That is discipline, not luxury.",
+              "ar": "آخر ساعتين في شيفت طويل. العذر: «مفيش حد شايف». الحقيقة إن الغلط في آخر ساعة هو الغالي، لأن التركيز بيكون في أقل حاجة والفلوس لسه على الطربيزة. الحركة صغيرة: تلاتين ثانية بين اللفات، مية، وظبط وقفتك. ده انضباط مش رفاهية."
+            },
+            {
+              "t": "p",
+              "en": "A colleague provokes you with one word. The excuse is: he started it. The truth is that what gets written on you is your answer, not his word. The move: one calm sentence, then go back to your work, and take the conversation after the shift if it still matters.",
+              "ar": "زميل استفزك بكلمة. العذر: «هو بدأ». الحقيقة إن اللي بيتكتب عليك هو ردك، مش كلمته. الحركة: جملة واحدة هادية، وبعدها ترجع لشغلك، وخد الكلام بعد الشيفت لو لسه مهم."
+            },
+            {
+              "t": "p",
+              "en": "You promised yourself you would learn something new and the day ends and there is no time. The excuse is: I cannot. The small move is fifteen minutes before you open the phone, not an hour on your day off. The one who does it every day beats the one who does it once.",
+              "ar": "وعدت نفسك تتعلم حاجة جديدة واليوم بيخلص ومفيش وقت. العذر: «مش قادر». الحركة الصغيرة: ربع ساعة قبل ما تفتح الموبايل، مش ساعة في يوم الأجازة. اللي بيعملها كل يوم بيغلب اللي بيعملها مرة."
+            },
+            {
+              "t": "p",
+              "en": "You told yourself you would stop coming late. First week fine, second week it slips. The excuse: things got tight. The move: measure the small thing, the number of times you were late, because what gets counted gets fixed.",
+              "ar": "وعدت نفسك تبطّل تتأخر. الأسبوع الأول تمام، والتاني بدأ يفلت. العذر: «الدنيا اتزنقت». الحركة: قيس الحاجة الصغيرة، عدد مرات التأخير، لأن اللي بيتقاس بيتظبط."
+            },
+            {
+              "t": "p",
+              "en": "And when you fail, do not hand yourself a final verdict. I am like that is a sentence that closes the file. I could not do it this time, I will try again tomorrow, keeps the file open.",
+              "ar": "ولما تفشل، ما تدّيش نفسك حكم نهائي. «أنا كده» جملة بتقفل الملف. «المرة دي مقدرتش، هجرب تاني بكرة» بتخلي الملف مفتوح."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Discipline is not being hard on yourself. If you slept four hours, you will get the count wrong; rest is part of the work, and real discipline is sleeping on time, not staying up to prove something.",
+              "ar": "الانضباط مش قسوة على نفسك. لو نمت أربع ساعات، هتغلط في الحساب؛ الراحة جزء من الشغل، والانضباط الحقيقي إنك تنام في وقتها، مش إنك تسهر تثبت حاجة."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is mixing discipline with punishment. Punishment lasts two days and then you are back where you were. Discipline is a small system you can keep for a year: same time, same place, same fifteen minutes.",
+              "ar": "الغلطة الشائعة إنك تخلط الانضباط بالعقاب. العقاب بيخلص بعد يومين وترجع مكانك. الانضباط نظام صغير تقدر تكمل عليه سنة: نفس الوقت، نفس المكان، نفس الربع ساعة."
+            },
+            {
+              "t": "p",
+              "en": "And there is an exception: the day you genuinely cannot, sick, or a real problem at home. Then discipline means saying I cannot today and asking for a swap, not breaking yourself and getting it wrong on the table. The floor pays for that mistake, not your pride.",
+              "ar": "وفي استثناء: اليوم اللي إنت فيه مش قادر فعلًا، مريض، أو مشكلة كبيرة في البيت. ساعتها الانضباط إنك تقول «مش قادر النهاردة» وتطلب تبديل، مش إنك تكسر نفسك وتغلط على الطربيزة. الغلط ده الأرض هي اللي بتدفعه، مش كرامتك."
+            },
+            {
+              "t": "p",
+              "en": "And one more: discipline travels. The one who arrives early and set up walks into a shift that goes with him, and the team copies it without a word being said. Same for the opposite.",
+              "ar": "ونقطة كمان: الانضباط معدي. اللي بيوصل بدري وجهّز، بيلاقي شيفت ماشي معاه، والفريق بيقلده من غير كلمة تتقال. ونفس الحكاية في العكس."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: you do not need a big motivation every day. You need a small system you keep even on the days you are not in the mood.",
+              "ar": "وآخر حاجة: إنت مش محتاج دافع كبير كل يوم. محتاج نظام صغير بتعمله ولو مش متحمس."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one small thing: fifteen minutes of review, or arriving ten minutes early. Do it five days in a row and mark a paper each day you do it. The goal is not perfection, the goal is not breaking the chain.",
+              "ar": "اختار حاجة واحدة صغيرة: ربع ساعة مراجعة، أو الوصول بدري عشر دقايق. اعملها خمس أيام ورا بعض، وعلّم على ورقة كل يوم عملتها. الهدف مش الكمال، الهدف إنك ما تكسرش السلسلة."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Last two hours of a long shift and you are running out. What is the real move?",
+                "ar": "آخر ساعتين في شيفت طويل وإنت خلصت. الحركة الحقيقية إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Nobody is watching, carry on as normal",
+                  "ar": "«مفيش حد شايف»، كمّل عادي"
+                },
+                {
+                  "en": "Admit focus dropped, take thirty seconds between rounds and straighten your stance",
+                  "ar": "تعترف إن التركيز قل، وتاخد تلاتين ثانية بين اللفات وتظبط وقفتك"
+                },
+                {
+                  "en": "Speed up to finish faster",
+                  "ar": "تسرّع عشان تخلص"
+                },
+                {
+                  "en": "Leave the table",
+                  "ar": "تسيب الطربيزة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The mistake in the last hour is the expensive one, and the small move protects it.",
+                "ar": "الغلط في آخر ساعة هو الغالي، والحركة الصغيرة بتحميها."
+              }
+            },
+            {
+              "q": {
+                "en": "A colleague provokes you. What actually gets written on you?",
+                "ar": "زميل استفزك. إيه اللي بيتكتب عليك فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "What he said",
+                  "ar": "اللي هو قاله"
+                },
+                {
+                  "en": "Your answer",
+                  "ar": "ردك إنت"
+                },
+                {
+                  "en": "Nothing at all",
+                  "ar": "مفيش حاجة"
+                },
+                {
+                  "en": "Everything said on the shift",
+                  "ar": "كل كلام الشيفت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "He started it, but your answer is the part you answer for.",
+                "ar": "هو بدأ، بس ردك هو اللي بتتحاسب عليه."
+              }
+            },
+            {
+              "q": {
+                "en": "You promised yourself you would learn something new and there is no time. What is better?",
+                "ar": "وعدت نفسك تتعلم حاجة جديدة ومفيش وقت. الأفضل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Wait for a free hour",
+                  "ar": "تستنى لما يبقى عندك ساعة فاضية"
+                },
+                {
+                  "en": "Fifteen minutes every day before you open the phone",
+                  "ar": "ربع ساعة كل يوم قبل ما تفتح الموبايل"
+                },
+                {
+                  "en": "Four hours every Friday",
+                  "ar": "أربع ساعات كل جمعة"
+                },
+                {
+                  "en": "Put it off to next month",
+                  "ar": "تأجلها للشهر الجاي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one who does it every day beats the one who does it once.",
+                "ar": "اللي بيعملها كل يوم بيغلب اللي بيعملها مرة."
+              }
+            },
+            {
+              "q": {
+                "en": "What is the difference between discipline and punishment?",
+                "ar": "إيه الفرق بين الانضباط والعقاب؟"
+              },
+              "o": [
+                {
+                  "en": "There is no difference",
+                  "ar": "مفيش فرق"
+                },
+                {
+                  "en": "Punishment is done in two days; discipline is a small system you keep for a year",
+                  "ar": "العقاب بيخلص بعد يومين، والانضباط نظام صغير بتكمل عليه سنة"
+                },
+                {
+                  "en": "Discipline is harder",
+                  "ar": "الانضباط أصعب"
+                },
+                {
+                  "en": "Punishment works better",
+                  "ar": "العقاب أنفع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "What you can keep is what makes the difference.",
+                "ar": "اللي بتقدر تكمل عليه هو اللي بيفرق."
+              }
+            },
+            {
+              "q": {
+                "en": "You genuinely cannot today, sick or a real problem at home. What is discipline here?",
+                "ar": "إنت فعلًا مش قادر النهاردة، مريض أو مشكلة كبيرة في البيت. الانضباط هنا إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Break yourself and carry on",
+                  "ar": "تكسر نفسك وتكمل"
+                },
+                {
+                  "en": "Say you cannot today and ask for a swap",
+                  "ar": "تقول مش قادر النهاردة وتطلب تبديل"
+                },
+                {
+                  "en": "Stay away without saying anything",
+                  "ar": "تغيب من غير كلام"
+                },
+                {
+                  "en": "Complain to the team",
+                  "ar": "تشتكي للفريق"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The floor pays for a mistake made to prove something, not your pride.",
+                "ar": "الأرض هي اللي بتدفع تمن غلطة تتعمل عشان تثبت حاجة."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b14",
+          "minutes": 12,
+          "title": {
+            "en": "Your road, not someone else's",
+            "ar": "طريقك إنت مش طريق حد تاني"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Two people arrive at the same floor. One saw himself on the way up, the other saw everyone else. The comparison is what eats the time, and while you are watching someone else's share, your own walks past you.",
+              "ar": "اتنين وصلوا نفس الدور. واحد شاف نفسه في الطريق، والتاني شاف الناس. المقارنة هي اللي بتاكل الوقت، ووانت بتبص على نصيب غيرك، نصيبك بيعدي من جنبك."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Not everyone climbs the same way, and that does not mean his way or yours is wrong.",
+                "The one watching another man's road loses his own: he stops looking at what is in front of him.",
+                "What is yours is not taken by him. The one who works on himself finds his own."
+              ],
+              "ar": [
+                "مش كل واحد بيطلع بنفس الطريقة، وده مش معناه إن طريقه أو طريقك غلط.",
+                "اللي بيبص على طريق غيره بيضيع طريقه: بيبطّل يشوف اللي قدامه.",
+                "نصيبك مش بيتاخد منه. اللي بيشتغل على نفسه بيلاقي اللي ليه."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "Someone moves up a year before you. It does not mean your work is bad, and it does not mean it was unfair. It means the two roads are different. The useful question is: what does he see on his road that I am not seeing on mine?",
+              "ar": "واحد اتقدم قبلك بسنة. مش معناه إن شغلك وحش، ومش معناه إنه ظلم. معناه إن الطريقين مختلفين. السؤال المفيد: إيه اللي هو شايفه في طريقه وأنا مش شايفه في طريقي؟"
+            },
+            {
+              "t": "p",
+              "en": "In the break the talk turns to why him and not me. The one who sits in that talk comes out more tired than he went in. The one who asks one older man one question comes out with something he can use.",
+              "ar": "في البريك الكلام بيبقى عن فلان ليه وفلان لأ. اللي بيقعد في الكلام ده بيخرج تعبان أكتر مما دخل. واللي بيسأل واحد أكبر منه سؤال واحد بيخرج بحاجة يستخدمها."
+            },
+            {
+              "t": "p",
+              "en": "The lift breaks down and the man on the stairs keeps climbing. Sometimes the chance that closed for someone else is the same one that opens for you, if you are standing in front of your own road instead of watching his.",
+              "ar": "الاسانسير بيعطل، واللي على السلم بيكمل. ساعات الفرصة اللي قفلت على حد هي نفسها اللي بتفتحلك، لو إنت واقف قدام طريقك مش بتتفرج على طريقه."
+            },
+            {
+              "t": "p",
+              "en": "Someone gets a better shift by connection. That is real and being upset will not change it. What is in your hands: a new game to learn, a skill you are weak at, a part of the work you avoid. Those do not get taken from you.",
+              "ar": "واحد جاله شيفت أحسن بالواسطة. ده واقع، والزعل مش هيغيره. اللي في إيدك: لعبة جديدة تتعلمها، أو مهارة إنت ضعيف فيها، أو جزء من الشغل بتتجنبه. دي حاجات مبتتاخدش منك."
+            },
+            {
+              "t": "p",
+              "en": "And when you feel you are behind everyone, write three things you are better at today than you were a year ago. If you cannot find three, the problem is not the comparison, it is that you are standing still.",
+              "ar": "ولما تحس إنك متأخر عن الكل، اكتب تلات حاجات إنت أحسن فيها النهاردة من السنة اللي فاتت. لو مش لاقي تلاتة، المشكلة مش في المقارنة، المشكلة إنك واقف."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Comparison is not always bad. If it makes you ask how did he do it, you gained something. If it makes you ask why him and not me, you are walking in place with your eyes on his road.",
+              "ar": "المقارنة مش دايماً وحشة. لو خلتك تسأل «إزاي عملها؟» يبقى كسبت حاجة. لو خلتك تسأل «ليه هو وأنا لأ؟» يبقى بتلف في مكانك وعينك على طريقه."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is measuring yourself against someone else's stage. He is in his fifth year on his road, you are in your second on yours. The comparison is wrong before it starts.",
+              "ar": "الغلطة الشائعة إنك تقيس نفسك بمرحلة حد تانية. هو في سنة خامسة في طريقه، وإنت في سنة تانية في طريقك. المقارنة غلط من الأساس."
+            },
+            {
+              "t": "p",
+              "en": "One exception: if someone really took what was yours with a broken rule, cheating, a decision that was wrong, that is not a comparison, it is a situation. Then ask, write it down, and take the proper route, without hanging your whole life on the answer.",
+              "ar": "وفي استثناء: لو حد أخد حقك فعلًا بقاعدة مكسورة، غش أو قرار ظالم، ده مش مقارنة، ده موقف. ساعتها اسأل، واكتب، وامشي في الطريق الرسمي، من غير ما تعلّق حياتك كلها على الجواب."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the time you spend comparing is the same time that would have moved you. It is not lost on someone else, it is lost between your hands.",
+              "ar": "وآخر حاجة: الوقت اللي بتقعد فيه بتقارن هو نفسه الوقت اللي كان هيوصّلك. مش ضايع على حد تاني، ضايع بين إيديك."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week, every time you catch yourself comparing, ask one question: what did he do that I could do on my own road? Write the answer. If there is no answer, it was talk, not work.",
+              "ar": "الأسبوع ده، كل مرة تلاقي نفسك بتقارن، اسأل سؤال واحد: «إيه اللي هو عمله وأنا أقدر أعمله في طريقي؟» واكتب الجواب. لو مفيش جواب، يبقى ده كلام مش شغل."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Someone moved up before you. Which question is useful?",
+                "ar": "واحد اتقدم قبلك. أنهي سؤال مفيد؟"
+              },
+              "o": [
+                {
+                  "en": "Why him and not me?",
+                  "ar": "«ليه هو وأنا لأ؟»"
+                },
+                {
+                  "en": "What did he do that I could do on my own road?",
+                  "ar": "«إيه اللي هو عمله وأنا أقدر أعمله في طريقي؟»"
+                },
+                {
+                  "en": "Who helped him?",
+                  "ar": "«مين ساعده؟»"
+                },
+                {
+                  "en": "Should I leave the job?",
+                  "ar": "«أسيب الشغل؟»"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The question that produces work is the useful one; the rest is walking in place.",
+                "ar": "السؤال اللي بيطلع منه شغل هو المفيد، والباقي لف في مكانك."
+              }
+            },
+            {
+              "q": {
+                "en": "The lift breaks down. What happens to the man on the stairs?",
+                "ar": "الاسانسير عطل. اللي على السلم بيحصله إيه؟"
+              },
+              "o": [
+                {
+                  "en": "He waits like the other one",
+                  "ar": "بيستنى زيه"
+                },
+                {
+                  "en": "He keeps climbing while the other one is stuck",
+                  "ar": "بيكمل طلوع واللي في الاسانسير متعطل"
+                },
+                {
+                  "en": "He goes back down",
+                  "ar": "بيرجع لتحت"
+                },
+                {
+                  "en": "He gets upset",
+                  "ar": "بيزعل"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Your road is not tied to someone else's road breaking down.",
+                "ar": "طريقك مش مربوط بتعطل طريق حد تاني."
+              }
+            },
+            {
+              "q": {
+                "en": "Which comparison actually helps?",
+                "ar": "أنهي مقارنة بتفيد فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Why him and not me?",
+                  "ar": "«ليه هو وأنا لأ؟»"
+                },
+                {
+                  "en": "How did he do it?",
+                  "ar": "«إزاي عملها؟»"
+                },
+                {
+                  "en": "He is better than me",
+                  "ar": "«هو أحسن مني»"
+                },
+                {
+                  "en": "I will never get there",
+                  "ar": "«أنا مش هوصل»"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The comparison that produces a step is the one worth keeping.",
+                "ar": "المقارنة اللي بتطلع منها خطوة هي اللي تستاهل تفضل."
+              }
+            },
+            {
+              "q": {
+                "en": "Someone took a chance with a broken rule. What do you do?",
+                "ar": "حد أخد فرصة بقاعدة مكسورة. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Get upset and stay quiet",
+                  "ar": "تزعل وتسكت"
+                },
+                {
+                  "en": "Ask, write it down, take the proper route, without hanging your life on the answer",
+                  "ar": "تسأل وتكتب وتمشي في الطريق الرسمي، من غير ما تعلّق حياتك على الجواب"
+                },
+                {
+                  "en": "Pick a fight with him",
+                  "ar": "تتشاكل معاه"
+                },
+                {
+                  "en": "Talk about him in the break",
+                  "ar": "تحكي عنه في البريك"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "That is a situation that needs a procedure, not a comparison.",
+                "ar": "ده موقف محتاج إجراء، مش مقارنة."
+              }
+            },
+            {
+              "q": {
+                "en": "When is comparison a waste of time?",
+                "ar": "إمتى المقارنة بتبقى مضيعة وقت؟"
+              },
+              "o": [
+                {
+                  "en": "When it pushes you to ask how did he do it",
+                  "ar": "لما تدفعك تسأل «إزاي عملها؟»"
+                },
+                {
+                  "en": "When it stays on why him and not me with no move after it",
+                  "ar": "لما تفضل على «ليه هو وأنا لأ؟» ومفيش حركة بعدها"
+                },
+                {
+                  "en": "When it is with someone older",
+                  "ar": "لما تبقى مع حد أكبر منك"
+                },
+                {
+                  "en": "When it happens after the shift",
+                  "ar": "لما تكون بعد الشيفت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A comparison with no move after it is the one that eats the time.",
+                "ar": "المقارنة اللي مفيش بعدها حركة هي اللي بتاكل الوقت."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b15",
+          "minutes": 12,
+          "title": {
+            "en": "The team's loyalty before the guest's",
+            "ar": "ولاء الفريق قبل ولاء العميل"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "A guest can be replaced by another guest who brings the same value. An employee who knows the work cannot be replaced in a week: months of training, mistakes, and a team that has to accept him. So build the loyalty inside the team first.",
+              "ar": "العميل ممكن يتعوّض بعميل تاني بيجيب نفس القيمة. الموظف اللي فاهم شغله مش بيتعوّض في أسبوع: شهور تدريب، وأخطاء، وفريق لازم يتقبله. عشان كده الولاء بيتبني جوه الأول."
+            },
+            {
+              "t": "h",
+              "en": "Three lines that hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "A new guest brings the same value. A new employee costs time: training, mistakes, and a team learning to trust him.",
+                "The one who stayed and covers is the one the shift leans on when it gets tight.",
+                "Loyalty is not built with words. It is built in small repeated moments."
+              ],
+              "ar": [
+                "العميل الجديد بيجيب نفس القيمة. الموظف الجديد بيكلّف وقت: تدريب، وأخطاء، وفريق بيتعلم يثق فيه.",
+                "اللي فضل وغطّى هو اللي الشيفت بيتسند عليه لما يتزنق.",
+                "الولاء مش بيتبني بكلام. بيتبني بمواقف صغيرة متكررة."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A dealer is missing at the last minute and one man closes his table and covers the other one. That is not an ordinary employee, that is the one who keeps the shift moving. If you do not know he is that, you will lose him on the busiest night.",
+              "ar": "ديلر غايب آخر لحظة، وواحد بيقفل طربيزته ويغطي التانية. ده مش موظف عادي، ده اللي بيخلي الشيفت يمشي. لو إنت مش عارف إنه هو ده، هتخسره في أزحم ليلة."
+            },
+            {
+              "t": "p",
+              "en": "A new dealer takes months before he runs alone, and in that time the inspector is standing over him and over his work. The cost of replacement is not the training only, it is the pressure on the whole team.",
+              "ar": "الديلر الجديد بياخد شهور لحد ما يمشي لوحده، وفي الفترة دي الإنسپكتور واقف عليه وعلى شغله. تكلفة الاستبدال مش التدريب بس، دي ضغط على الفريق كله."
+            },
+            {
+              "t": "p",
+              "en": "The inspector who holds his team: he splits the work, he covers the gaps, and he is the one who talks to the management about the people. If he walks, the team either follows him or loses its direction.",
+              "ar": "الإنسپكتور اللي بيمسك فريقه: بيوزع الشغل، وبيغطي الغياب، وهو اللي بيتكلم مع الإدارة عن الناس. لو مشي، الفريق إما بيمشي وراه أو بيفقد اتجاهه."
+            },
+            {
+              "t": "p",
+              "en": "The employee who asks about his work gets an answer. The one who asks and finds nothing comes back asking outside the company six months later. Nobody leaves in one day; they leave after a series of unanswered questions.",
+              "ar": "الموظف اللي بيسأل عن شغله بياخد جواب. اللي بيسأل ومش لاقي حاجة، بيرجع يسأل بره الشركة بعد ست شهور. محدش بيمشي في يوم؛ بيمشي بعد سلسلة أسئلة محدش رد عليها."
+            },
+            {
+              "t": "p",
+              "en": "When someone hands in his notice, the last conversation is about the work or about the person? One sentence settles it: what would have made you stay? That answer gives you more than any survey.",
+              "ar": "لما حد يقدم استقالته، آخر مقابلة بتتكلم عن الشغل ولا عن الشخص؟ جملة واحدة بتحسم: «إيه اللي كان يخليك تفضل؟» الجواب ده بيديك أكتر من أي استبيان."
+            },
+            {
+              "t": "p",
+              "en": "And the things that make loyalty without money: telling a man his work was clean today in front of one other person; asking him about a problem he told you about a month ago; and explaining why a decision he did not like was taken.",
+              "ar": "والحاجات اللي بتعمل ولاء من غير فلوس: إنك تقول لحد إن شغله النهاردة كان نضيف قدام شخص تاني؛ وتسأله عن مشكلة قالها لك من شهر؛ وتشرحله ليه قرار مش عاجبه اتاخد."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Loyalty does not buy silence. The loyal employee is the one who tells you the problem early, not the one who agrees with everything. If you reward the one who agrees, you keep a yes man and lose the one who warns you.",
+              "ar": "الولاء مش بيشتري السكوت. الموظف الوفي هو اللي يقولك المشكلة بدري، مش اللي يوافقك على كل حاجة. لو كافأت الموافق، هتكسب موافق وتخسر اللي بيحذرك."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking loyalty is built in a crisis. A crisis reveals loyalty, it does not build it. It is built on ordinary days: a small promise kept, and a problem that got fixed after you said you would fix it.",
+              "ar": "الغلطة الشائعة إنك تفتكر الولاء بيتبني في الأزمات. الأزمة بتكشف الولاء، مش بتبنيه. البناء في الأيام العادية: وعد صغير اتنفذ، ومشكلة اتحلت بعد ما قلت إنك هتحلها."
+            },
+            {
+              "t": "p",
+              "en": "One exception worth naming: the employee who uses I am irreplaceable as a weapon, asking and threatening to leave every month. That is not loyalty, that is pressure. The difference is simple: the one who works with a conscience asks, the one who blackmails demands.",
+              "ar": "وفي استثناء يستاهل يتقال: الموظف اللي بيستخدم «أنا مش هتلاقي زيي» كسلاح، وبيطلب ويهدد بالخروج كل شهر. ده مش ولاء، ده ابتزاز. الفرق بسيط: اللي بيشتغل بضمير بيسأل، واللي بيبتز بيطالب."
+            },
+            {
+              "t": "p",
+              "en": "And the team measures loyalty by the injustice it sees. If one man gets held to account and another does the same thing and passes, loyalty dies in a day, whatever you say after it.",
+              "ar": "والفريق بيقيس الولاء بالظلم اللي بيشوفه. لو واحد اتحاسب وواحد تاني عمل نفس الغلطة وعدّى، الولاء بيموت في يوم، مهما قلت بعده."
+            },
+            {
+              "t": "p",
+              "en": "And the guest feels the difference. A team that trusts the place it works in treats the guest better, and a team that is afraid just gets through the day. Loyalty inside is what shows on the outside.",
+              "ar": "والضيف بيحس بالفرق. الفريق اللي واثق في المكان اللي بيشتغل فيه بيعامل الضيف أحسن، والفريق اللي خايف بيعدّي اليوم. الولاء اللي جوه هو اللي بيبان بره."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one person from your team this week, tell him by name one thing he did that was clean, in front of at least one other person. Then ask him one question: what would make you stay here? Write the answer down, and do one thing about it.",
+              "ar": "اختار واحد من فريقك الأسبوع ده، وقول له بالاسم حاجة عملها كانت نضيفة، قدام شخص واحد على الأقل. وبعدها اسأله سؤال واحد: «إيه اللي يخليك تفضل هنا؟» واكتب الجواب، واعمل حاجة واحدة عنه."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A dealer is missing at the last minute and one man covers. What does that show?",
+                "ar": "ديلر غايب آخر لحظة وواحد غطّى. الموقف ده بيبان فيه إيه؟"
+              },
+              "o": [
+                {
+                  "en": "An ordinary employee doing his job",
+                  "ar": "موظف عادي بيعمل شغله"
+                },
+                {
+                  "en": "The shift leans on him, and losing him shows on a busy night",
+                  "ar": "الشيفت بيتسند عليه، وخسارته بتتحس في ليلة زحمة"
+                },
+                {
+                  "en": "He just likes extra work",
+                  "ar": "إنه بيحب يشتغل زيادة"
+                },
+                {
+                  "en": "He cannot say no",
+                  "ar": "إنه مش عارف يقول لأ"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one who covers when it is tight is the one who keeps the shift moving.",
+                "ar": "اللي بيغطي في الزنقة هو اللي بيمشي الشيفت."
+              }
+            },
+            {
+              "q": {
+                "en": "What does replacing a dealer who knows the work actually cost?",
+                "ar": "استبدال ديلر فاهم شغله بيكلّف إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Nothing",
+                  "ar": "مفيش تكلفة"
+                },
+                {
+                  "en": "Months of training, mistakes, and pressure on the team until they accept him",
+                  "ar": "شهور تدريب، وأخطاء، وضغط على الفريق لحد ما يتقبلوه"
+                },
+                {
+                  "en": "One day",
+                  "ar": "يوم واحد"
+                },
+                {
+                  "en": "A piece of paper",
+                  "ar": "ورقة وخلاص"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The cost is not the training alone, it is the pressure on the whole team.",
+                "ar": "التكلفة مش التدريب بس، دي ضغط على الفريق كله."
+              }
+            },
+            {
+              "q": {
+                "en": "An employee says I am irreplaceable every month and asks for more. What is that?",
+                "ar": "موظف بيقول «أنا مش هتلاقي زيي» كل شهر وبيطلب زيادة. ده إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Loyalty",
+                  "ar": "ولاء"
+                },
+                {
+                  "en": "Pressure, not loyalty",
+                  "ar": "ابتزاز، مش ولاء"
+                },
+                {
+                  "en": "Courage",
+                  "ar": "شجاعة"
+                },
+                {
+                  "en": "Proof he is good",
+                  "ar": "دليل إنه شاطر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one who works with a conscience asks; the one who blackmails demands.",
+                "ar": "اللي بيشتغل بضمير بيسأل، واللي بيبتز بيطالب."
+              }
+            },
+            {
+              "q": {
+                "en": "When is loyalty actually built?",
+                "ar": "الولاء بيتبني فعلًا إمتى؟"
+              },
+              "o": [
+                {
+                  "en": "In a crisis",
+                  "ar": "في الأزمات"
+                },
+                {
+                  "en": "On ordinary days: a small promise kept and a problem fixed",
+                  "ar": "في الأيام العادية: وعد صغير اتنفذ ومشكلة اتحلت"
+                },
+                {
+                  "en": "At the staff party",
+                  "ar": "في حفلة الفريق"
+                },
+                {
+                  "en": "In the salary sheet",
+                  "ar": "في كشف المرتبات"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A crisis reveals loyalty; it does not build it.",
+                "ar": "الأزمة بتكشف الولاء، مش بتبنيه."
+              }
+            },
+            {
+              "q": {
+                "en": "What kills a team's loyalty fastest?",
+                "ar": "إيه أسرع حاجة بتقتل ولاء الفريق؟"
+              },
+              "o": [
+                {
+                  "en": "Too much work",
+                  "ar": "الشغل الكتير"
+                },
+                {
+                  "en": "One man is held to account and another does the same and passes",
+                  "ar": "إن واحد يتحاسب وواحد يعمل نفس الغلطة ويعدّي"
+                },
+                {
+                  "en": "Meetings",
+                  "ar": "الاجتماعات"
+                },
+                {
+                  "en": "Shifts",
+                  "ar": "الورديات"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The team measures fairness by what it sees, and one injustice is enough.",
+                "ar": "الفريق بيقيس العدل باللي بيشوفه، وظلم واحد بيكفي."
               }
             }
           ]
