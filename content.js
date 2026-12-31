@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -10352,6 +10352,204 @@ window.CONTENT = {
               }
             }
           ]
+        },
+        {
+          "id": "n2",
+          "minutes": 9,
+          "title": {
+            "en": "How they managed (inspector)",
+            "ar": "إزاي بيديروا (للانسبكتور)"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The big operators worked on one idea: hire strong people, give them authority, hold them to the result, and keep the standard central while the application stays local. As an inspector you are the place where the standard meets the floor.",
+              "ar": "الشركات الكبيرة كانت ماشية على فكرة واحدة: هات ناس شاطرة، وادّي صلاحية، وحاسب على النتيجة، وخلي المعيار مركزي والتطبيق محلي. وإنت كإنسپكتور المكان اللي المعيار بيقابل فيه الأرض."
+            },
+            {
+              "t": "h",
+              "en": "Your job in four lines, as they described it",
+              "ar": "شغلك في أربع سطور، زي ما وصفوه"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Check the integrity of the game.",
+                "Make sure the game is not bigger than the level of the dealer running it.",
+                "Reassign or open a table when the game gets too heavy.",
+                "Coach the dealer, for example to speak up and announce the bets clearly."
+              ],
+              "ar": [
+                "تتأكد من نزاهة اللعبة.",
+                "تتأكد إن اللعبة مش أكبر من مستوى الديلر اللي بيديرها.",
+                "تعيد توزيع الطاولات أو تفتح طاولة لما اللعبة تتقل.",
+                "تعلّم الديلر، مثلاً إنه يعلّي صوته ويعلن الرهانات بوضوح."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A game gets heavy: high bets, fast decisions, a dealer who is still learning. The move is not to stand over him and correct every hand, it is to change the shape of the game: open another table, move the heavy player, or put a stronger dealer on it. Then coach the dealer after the round, not during it.",
+              "ar": "اللعبة بتتقل: رهانات كبيرة، وقرارات سريعة، وديلر لسه بيتعلم. الحركة مش إنك تقف فوقه وتصحح كل إيد، الحركة إنك تغيّر شكل اللعبة: افتح طاولة تانية، أو حرّك اللاعب الكبير، أو حط ديلر أقوى. وبعدين علّم الديلر بعد اللفة، مش في وسطها."
+            },
+            {
+              "t": "p",
+              "en": "And the coaching is specific, not general. Not be careful, but: announce the bets so the whole table hears you. A sentence he can do something with.",
+              "ar": "والتعليم محدد، مش عام. مش «خد بالك»، لكن «اعلن الرهانات عشان الطاولة كلها تسمعك». جملة يقدر يعمل بيها حاجة."
+            },
+            {
+              "t": "p",
+              "en": "They also admitted there was no training course for moving people into the inspector role: it was learned by coaching on the floor, with nothing to measure whether it was enough. That is the gap this course exists for.",
+              "ar": "واعترفوا كمان إن مفيش كورس لنقل الناس لوظيفة انسبكتور: كانت بتتعلم بالتدريب على الأرض، ومفيش حاجة تقيس إذا كانت كفاية. ده الفراغ اللي الكورس ده موجود عشانه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "When oversight is weak, the pattern is always the same: the people above stop seeing the floor, the person with the licence is not the person with the information, and the checks get left to whoever is closest to the money. Your job is to be the one who keeps the information moving up.",
+              "ar": "لما الإشراف يضعف، النمط دايماً واحد: اللي فوق بيبطّل يشوف الأرض، واللي معاه الرخصة مش هو اللي معاه المعلومة، والفحص بيتساب لأقرب واحد للفلوس. شغلك إنك تكون اللي بيخلي المعلومة تطلع لفوق."
+            },
+            {
+              "t": "p",
+              "en": "One exception: in danger or cheating, the authority stops and the check runs. Say it in that hour, plainly, and write it down.",
+              "ar": "وفي استثناء: في الخطر أو الغش، الصلاحية بتتوقف والفحص بيمشي. قولها في نفس الساعة، بوضوح، واكتبها."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week, on one heavy game, change the shape before you correct the man: move a table, move a player, or put a stronger dealer on it. Then coach him once, after the round, with one sentence he can act on.",
+              "ar": "الأسبوع ده، في لعبة تقيلة، غيّر الشكل قبل ما تصحح الشخص: حرّك طاولة، أو حرّك لاعب، أو حط ديلر أقوى. وبعدها علّمه مرة واحدة بعد اللفة، بجملة يقدر يعمل بيها حاجة."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "The game gets too heavy for the dealer running it. What is the first move?",
+                "ar": "اللعبة اتقلت على الديلر اللي بيديرها. أول حركة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Stand over him and correct every hand",
+                  "ar": "تقف فوقه وتصحح كل إيد"
+                },
+                {
+                  "en": "Change the shape of the game: another table, move the player, a stronger dealer",
+                  "ar": "تغيّر شكل اللعبة: طاولة تانية، أو تحريك اللاعب، أو ديلر أقوى"
+                },
+                {
+                  "en": "Close the table",
+                  "ar": "تقفل الطاولة"
+                },
+                {
+                  "en": "Let him carry it",
+                  "ar": "تسيبه يشيلها"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "You fix the game first, then coach the man after the round.",
+                "ar": "بتصلح اللعبة الأول، وبعدها تعلّم الشخص بعد اللفة."
+              }
+            },
+            {
+              "q": {
+                "en": "Which coaching sentence actually works?",
+                "ar": "أنهي جملة تعليم بتشتغل فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Be careful",
+                  "ar": "«خد بالك»"
+                },
+                {
+                  "en": "Announce the bets so the whole table hears you",
+                  "ar": "«اعلن الرهانات عشان الطاولة كلها تسمعك»"
+                },
+                {
+                  "en": "You need experience",
+                  "ar": "«إنت محتاج خبرة»"
+                },
+                {
+                  "en": "Watch how the others do it",
+                  "ar": "«بص على غيرك بيعملوا إيه»"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Coaching is specific: a sentence he can do something with.",
+                "ar": "التعليم محدد: جملة يقدر يعمل بيها حاجة."
+              }
+            },
+            {
+              "q": {
+                "en": "What did they admit about training people into the inspector role?",
+                "ar": "اعترفوا بإيه عن تدريب الناس لوظيفة انسبكتور؟"
+              },
+              "o": [
+                {
+                  "en": "There was a full course",
+                  "ar": "إن في كورس كامل"
+                },
+                {
+                  "en": "There was no course; it was learned by coaching on the floor with nothing to measure it",
+                  "ar": "مفيش كورس؛ كانت بتتعلم بالتدريب على الأرض ومفيش حاجة تقيسها"
+                },
+                {
+                  "en": "It took two weeks",
+                  "ar": "كان بياخد أسبوعين"
+                },
+                {
+                  "en": "It was done by the regulator",
+                  "ar": "الجهة الرقابية كانت بتعمله"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "That gap is exactly what this course is for.",
+                "ar": "الفراغ ده هو اللي الكورس ده موجود عشانه."
+              }
+            },
+            {
+              "q": {
+                "en": "When oversight is weak, what pattern appears?",
+                "ar": "لما الإشراف يضعف، النمط بيبقى إيه؟"
+              },
+              "o": [
+                {
+                  "en": "The floor gets faster",
+                  "ar": "الأرض بتبقى أسرع"
+                },
+                {
+                  "en": "The people above stop seeing the floor, and checks get left to whoever is closest to the money",
+                  "ar": "اللي فوق بيبطّلوا يشوفوا الأرض، والفحص بيتساب لأقرب واحد للفلوس"
+                },
+                {
+                  "en": "Nothing changes",
+                  "ar": "مفيش حاجة بتتغير"
+                },
+                {
+                  "en": "The team complains more",
+                  "ar": "الفريق بيشتكي أكتر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Your job is to keep the information moving up, not to hold it.",
+                "ar": "شغلك إنك تخلي المعلومة تطلع لفوق، مش تحتفظ بيها."
+              }
+            }
+          ]
         }
       ]
     },
@@ -10657,6 +10855,276 @@ window.CONTENT = {
               "why": {
                 "en": "An insult costs you the team's attention at the moment you need it most.",
                 "ar": "الإهانة بتكلفك انتباه الفريق في اللحظة اللي إنت محتاجه فيها."
+              }
+            }
+          ]
+        },
+        {
+          "id": "m1",
+          "minutes": 14,
+          "title": {
+            "en": "How they managed",
+            "ar": "إزاي بيديروا"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The companies that ran the big casinos in Egypt worked on one idea: hire strong people, give them the authority to run their own business, and hold them fully accountable. Head office gives direction, support, capability and technology. It does not run the floor. The standards are central; how they are applied belongs to each market.",
+              "ar": "الشركات اللي أدارت الكازينوهات الكبيرة في مصر كانت ماشية على فكرة واحدة: هات ناس شاطرة، وادّيهم صلاحية يديروا شغلهم، وحاسبهم على النتيجة. المكتب الرئيسي بيوجّه ويدعم ويدّي قدرات وتكنولوجيا، ومش بيدير الأرض. المعايير مركزية، وتطبيقها بيخص كل سوق."
+            },
+            {
+              "t": "h",
+              "en": "The model in three lines",
+              "ar": "النموذج في تلات سطور"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Hire the strong one, leave him the authority, hold him to the result.",
+                "Head office: direction, support, capability, technology. Not running the floor.",
+                "One standard everywhere, applied locally."
+              ],
+              "ar": [
+                "هات الشاطر، وسيب له الصلاحية، وحاسبه على النتيجة.",
+                "المكتب الرئيسي: توجيه ودعم وقدرات وتكنولوجيا. مش إدارة أرض.",
+                "معيار واحد في كل مكان، وبيتطبق محليًا."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "How they saw the team",
+              "ar": "نظرتهم للفريق"
+            },
+            {
+              "t": "p",
+              "en": "They believed in a simple chain: a happy team makes happy guests, and happy guests make happy shareholders. The important part is that they put the chain on leadership, not on the team. If the team is not happy, the first place to look is the one running it.",
+              "ar": "كانوا مؤمنين بسلسلة بسيطة: فريق مبسوط بيعمل ضيف مبسوط، والضيف المبسوط بيعمل مساهمين مبسوطين. والمهم إنهم حطّوا السلسلة على القيادة مش على الفريق. لو الفريق مش مبسوط، أول مكان تبص فيه هو اللي بيديره."
+            },
+            {
+              "t": "p",
+              "en": "In Egypt they described human capital as their biggest investment: reward and recognition, an annual employee opinion survey, guest service scores, and market share, which they put above thirty per cent of the Cairo market for years.",
+              "ar": "وفي مصر كانوا بيقولوا إن رأس المال البشري أكبر استثمار عندهم: تحفيز وتقدير، واستبيان رأي الموظفين كل سنة، ودرجات خدمة الضيوف، وحصة السوق، واللي قالوا إنها فوق التلاتين في المية من سوق القاهرة لسنين."
+            },
+            {
+              "t": "p",
+              "en": "And the leader they praised is a specific type: calm, listening, with integrity and authenticity, and judged by the venue's numbers, not by how he sounds in a meeting.",
+              "ar": "والقائد اللي بيمدحوه نوع معين: هادي، بيسمع، عنده نزاهة وصدق، وبيتحاسب على أرقام المكان، مش على شكله في الاجتماع."
+            },
+            {
+              "t": "h",
+              "en": "How discipline worked",
+              "ar": "الانضباط كان ماشي إزاي"
+            },
+            {
+              "t": "p",
+              "en": "Discipline ran on the personal licence, not on a warning sitting in a file. In 2020 their UK casinos were fined thirteen million pounds over failures in social responsibility and money laundering with high-value players, and three senior managers handed back their personal licences. The regulator described the pattern that let it happen: a disconnect between the operator and its casinos, weak oversight by the licence holders, and player checks left to casino management alone.",
+              "ar": "الانضباط كان ماشي على الرخصة الشخصية، مش على إنذار قاعد في ملف. في ٢٠٢٠ كازينوهاتهم في إنجلترا اتغرّمت تلاتاشر مليون جنيه إسترليني على فشل في المسؤولية الاجتماعية ومكافحة غسيل الأموال مع لاعبين كبار، وتلات مديرين كبار سلّموا رخصهم الشخصية. والجهة الرقابية وصفت النمط اللي ساب ده يحصل: انفصال بين الشركة وكازينوهاتها، وإشراف ضعيف من حاملي الرخصة، وفحص اللاعبين متروك لإدارة الكازينو لوحدها."
+            },
+            {
+              "t": "p",
+              "en": "That is what a floor looks like when it is left to itself: nobody above is watching the thing that matters, and the person with the licence is not the person with the information.",
+              "ar": "ده شكل الأرض لما تتساب لوحدها: مفيش حد فوق بيبص على الحاجة المهمة، واللي معاه الرخصة مش هو اللي معاه المعلومة."
+            },
+            {
+              "t": "h",
+              "en": "The inspector's job, in their own words",
+              "ar": "شغل الانسبكتور بكلامهم"
+            },
+            {
+              "t": "p",
+              "en": "In a 2026 employment case they described the role: check the integrity of the game, make sure the game is not bigger than the level of the dealer running it, reassign or open tables when the game gets too heavy, and coach the dealer, for example to speak up and announce the bets clearly.",
+              "ar": "في قضية عمل سنة ٢٠٢٦ وصفوا الوظيفة: يتأكد من نزاهة اللعبة، ويتأكد إن اللعبة مش أكبر من مستوى الديلر اللي بيديرها، ويعيد توزيع الطاولات أو يفتح طاولة لما اللعبة تتقل، ويعلّم الديلر — مثلاً إنه يعلّي صوته ويعلن الرهانات بوضوح."
+            },
+            {
+              "t": "p",
+              "en": "And the admission that matters for this course: they had no training course for moving people into inspector roles. It was learned by coaching on the floor, with no document to judge whether the training was enough.",
+              "ar": "والاعتراف المهم للكورس ده: مفيش عندهم كورس لنقل الناس لوظيفة انسبكتور. الحكاية كانت بتتعلم بالتدريب على الأرض، ومفيش ورقة تقيس إذا كان التدريب كفاية."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "The honest limit: their published thinking stops at the leader of the venue. Nobody in that line described how to correct a dealer, or what a shift manager does hour by hour. That is the space this course fills, and it is worth saying plainly rather than pretending the model covers everything.",
+              "ar": "الحد الأمين: تفكيرهم المكتوب بيوقف عند قائد المكان. محدش في السلسلة دي وصف إزاي تصحح ديلر، ولا الشيفت مانجر بيعمل إيه ساعة بساعة. ده الفراغ اللي الكورس ده بيملاه، ويستاهل يتقال بصراحة بدل ما ندّعي إن النموذج بيغطي كل حاجة."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is taking the good half and leaving the other: authority without accountability becomes a small kingdom, and accountability without authority becomes a man set up to fail.",
+              "ar": "الغلطة الشائعة إنك تاخد النص الحلو وتسيب التاني: صلاحية من غير محاسبة بتبقى مملكة صغيرة، ومحاسبة من غير صلاحية بتبقى حد اتحط في موقف بيخسره."
+            },
+            {
+              "t": "p",
+              "en": "One exception: in danger or cheating, accountability comes before authority. The authority stops, the check runs, and the person with the licence is told in that hour, not at the end of the month.",
+              "ar": "وفي استثناء: في الخطر أو الغش، المحاسبة بتسبق الصلاحية. الصلاحية بتتوقف، والفحص بيمشي، واللي معاه الرخصة بيتقاله في نفس الساعة، مش آخر الشهر."
+            },
+            {
+              "t": "p",
+              "en": "And one more: the annual survey is not a report to file. It is the difference between knowing what the team thinks now and finding out when they have already gone.",
+              "ar": "ونقطة كمان: الاستبيان السنوي مش تقرير بيتحفظ. هو الفرق بين إنك تعرف الفريق بيفكر إيه دلوقتي، وإنك تعرف لما يكونوا مشيوا خلاص."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: this model says what should happen, not how. The how is the shift manager's job, every hour of the shift.",
+              "ar": "وآخر حاجة: النموذج ده بيقول إيه اللي المفروض يحصل، مش إزاي. الجزء بتاع «إزاي» هو شغل الشيفت مانجر، كل ساعة في الشيفت."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Take one decision you keep making yourself that someone else could make. Hand it over with its limits written in one line, hold him to the result only, and at the end of the week write what improved and what broke.",
+              "ar": "خد قرار واحد إنت دايماً بتاخده وحد تاني يقدر ياخده. سلّمه بحدوده في سطر واحد، وحاسبه على النتيجة بس، وآخر الأسبوع اكتب إيه اللي اتحسن وإيه اللي اتكسر."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "In that model, what is head office for?",
+                "ar": "في النموذج ده، المكتب الرئيسي وظيفته إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Running the floor day to day",
+                  "ar": "يدير الأرض يوم بيوم"
+                },
+                {
+                  "en": "Direction, support, capability and technology",
+                  "ar": "توجيه ودعم وقدرات وتكنولوجيا"
+                },
+                {
+                  "en": "Approving every decision",
+                  "ar": "يوافق على كل قرار"
+                },
+                {
+                  "en": "Setting the duty rota",
+                  "ar": "يكتب الجدول"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Hire strong, give authority, hold accountable; head office supports, it does not run the floor.",
+                "ar": "هات الشاطر وادّي صلاحية وحاسب؛ المكتب بيدعم ومش بيدير الأرض."
+              }
+            },
+            {
+              "q": {
+                "en": "The happy team, happy guest, happy shareholder chain rests on whom?",
+                "ar": "سلسلة الفريق المبسوط والضيف المبسوط والمساهم المبسوط بتقف على مين؟"
+              },
+              "o": [
+                {
+                  "en": "The team",
+                  "ar": "الفريق"
+                },
+                {
+                  "en": "The leadership",
+                  "ar": "القيادة"
+                },
+                {
+                  "en": "The guests",
+                  "ar": "الضيوف"
+                },
+                {
+                  "en": "The market",
+                  "ar": "السوق"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "They put the chain on leadership: if the team is unhappy, look at who runs it.",
+                "ar": "حطّوا السلسلة على القيادة: لو الفريق مش مبسوط، بص على اللي بيديره."
+              }
+            },
+            {
+              "q": {
+                "en": "What did discipline actually hang on there?",
+                "ar": "الانضباط كان معلّق على إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "A warning in the file",
+                  "ar": "إنذار في الملف"
+                },
+                {
+                  "en": "The personal licence",
+                  "ar": "الرخصة الشخصية"
+                },
+                {
+                  "en": "The monthly report",
+                  "ar": "التقرير الشهري"
+                },
+                {
+                  "en": "The guest's word",
+                  "ar": "كلام الضيف"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The 2020 fine ended with three senior managers handing back their personal licences.",
+                "ar": "غرامة ٢٠٢٠ انتهت بتسليم تلات مديرين كبار رخصهم الشخصية."
+              }
+            },
+            {
+              "q": {
+                "en": "What did the regulator describe as the pattern that let the failures happen?",
+                "ar": "الجهة الرقابية وصفت النمط اللي ساب الفشل يحصل بإيه؟"
+              },
+              "o": [
+                {
+                  "en": "Too many inspectors",
+                  "ar": "زيادة الانسبكتورز"
+                },
+                {
+                  "en": "A disconnect between the operator and its casinos, weak oversight by licence holders, and player checks left to casino management alone",
+                  "ar": "انفصال بين الشركة وكازينوهاتها، وإشراف ضعيف من حاملي الرخصة، وفحص اللاعبين متروك لإدارة الكازينو لوحدها"
+                },
+                {
+                  "en": "Bad luck in the market",
+                  "ar": "حظ وحش في السوق"
+                },
+                {
+                  "en": "The wrong dealers",
+                  "ar": "ديلرز غلط"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "That is a description of a floor left to itself.",
+                "ar": "ده وصف لأرض اتسابت لوحدها."
+              }
+            },
+            {
+              "q": {
+                "en": "What does the inspector's job include, in their words?",
+                "ar": "شغل الانسبكتور فيه إيه بكلامهم؟"
+              },
+              "o": [
+                {
+                  "en": "Paying the big bets himself",
+                  "ar": "إنه يدفع الرهانات الكبيرة بنفسه"
+                },
+                {
+                  "en": "Checking the integrity of the game, keeping it within the dealer's level, moving tables, and coaching the dealer",
+                  "ar": "يتأكد من نزاهة اللعبة، ويخليها في مستوى الديلر، ويحرك الطاولات، ويعلّم الديلر"
+                },
+                {
+                  "en": "Writing the schedule",
+                  "ar": "إنه يكتب الجدول"
+                },
+                {
+                  "en": "Counting the tips",
+                  "ar": "إنه يعدّ التبس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "And they admitted there was no training course for the role: it was learned by coaching on the floor.",
+                "ar": "واعترفوا إن مفيش كورس للوظيفة: كانت بتتعلم بالتدريب على الأرض."
               }
             }
           ]
