@@ -1,5 +1,5 @@
 window.CONTENT = {
-  "version": "1.1.7",
+  "version": "1.2.0",
   "app": {
     "name": {
       "en": "Casino Academy",
@@ -43,8 +43,8 @@ window.CONTENT = {
         "ar": "إزاي بنتعامل مع بعض ومع الضيوف"
       },
       "desc": {
-        "en": "Five lessons built for the floor: colleagues, guests, the situations that go wrong, the kinds of guest you meet every shift, and keeping it clean at work. Each one ends with questions that test judgement, not memory.",
-        "ar": "خمس دروس معمولة للأرض: الزملاء، والضيوف، والمواقف اللي بتغلط، وأنواع الضيوف اللي بتقابلهم كل شيفت، والنضافة في الشغل. كل درس بيقفل بأسئلة بتختبر حكمك، مش حفظك."
+        "en": "Twelve lessons built for the floor: colleagues, guests, the situations that go wrong, the kinds of guest you meet every shift, keeping it clean, how a promotion is decided, handling conflict, emotional intelligence, leading people, staying the same when you rise, the interview after you leave, and the three traits that bury skill. Each one ends with questions that test judgement, not memory.",
+        "ar": "اتناشر درس معمولين للأرض: الزملاء، والضيوف، والمواقف اللي بتغلط، وأنواع الضيوف اللي بتقابلهم كل شيفت، والنضافة، والترقية بتتحدد إزاي، وإدارة النزاعات، والذكاء العاطفي، والقائد اللي بيشوف الإنسان، ولما تكبر ما تكبرش على الناس، والانترفيو بعد ما تسيب شغلك، والتلات صفات اللي بتدفن الشطارة. كل درس بيقفل بأسئلة بتختبر حكمك، مش حفظك."
       },
       "lessons": [
         {
@@ -1184,6 +1184,1762 @@ window.CONTENT = {
               "why": {
                 "en": "Being happy without feeling your share got smaller, then working on the real gap, is what moves you.",
                 "ar": "الفرح من غير إحساس إن رزقك نقص، وبعدها الشغل على الفرق الحقيقي، هو اللي بيوصلك."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b6",
+          "minutes": 12,
+          "title": {
+            "en": "A promotion is not appraisal day",
+            "ar": "الترقية مش يوم التقييم"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "A promotion is not decided in the appraisal meeting. It gets written for you while you are working, and the appraisal only announces what was already written.",
+              "ar": "الترقية مش بتتقرر في اجتماع التقييم. بتتكتب عليك وإنت شغال، والتقييم بس بيعلن اللي اتكتب."
+            },
+            {
+              "t": "h",
+              "en": "Four lines that decide it",
+              "ar": "أربع سطور بتحسموها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The picture your manager has of you is not made in one hour. It is made in every situation: the crisis, the meeting, the night everything got tight.",
+                "The work alone does not shout for you. It needs someone who sees its effect and understands it.",
+                "The difference between the one who stays where he is and the one who moves up is not the hours. It is that people know what he actually does.",
+                "The appraisal measures. It does not discover. What gets judged was already seen."
+              ],
+              "ar": [
+                "الصورة اللي في دماغ مديرك مش بتتكون في ساعة. بتتكون في كل موقف: في الأزمة، في الاجتماع، في الليلة اللي اتزنقت.",
+                "الشغل لوحده مش بيصرخ عنك. محتاج حد يشوف أثره ويفهمه.",
+                "الفرق بين اللي واقف مكانه واللي بيطلع مش الساعات. الفرق إن الناس عارفة هو بيعمل إيه.",
+                "التقييم بيقيس، مش بيكتشف. اللي بيتقيّم كان اتشاف قبل كده."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "Mid-shift a guest starts shouting at a new dealer and the shift manager has walked off to get something. The one who steps in, closes it and tells the shift manager after the shift what happened has his name written on the situation. The one who waits for the shift manager has his name written in another column.",
+              "ar": "في نص الليلة ضيف بيزعق على ديلر جديد، والشيفت مانجر مشي يجيب حاجة. اللي بيقف مع الديلر ويلمّها، وبعد الشيفت يقول للشيفت مانجر إيه اللي حصل، اسمه بيتكتب على الموقف. اللي بيستنى الشيفت مانجر، اسمه بيتكتب في خانة تانية."
+            },
+            {
+              "t": "p",
+              "en": "In the monthly meeting, the one who says there is a problem in handover between shifts, and adds how he can fix it, is seen. The one who says somebody should fix the handover and stops there is not.",
+              "ar": "في الاجتماع الشهري، اللي بيقول «في مشكلة في التسليم بين الورديات» ومعاها «وأنا أقدر أظبطها بكذا»، بيبان. اللي بيقول «إحنا محتاجين حد يظبط التسليم» ويسكت، مش بيبان."
+            },
+            {
+              "t": "p",
+              "en": "A dealer is missing and the floor is short. One man closes his table, stands on the other one and says: I am covering. Another says: not my job, I am on 3. Both are tired. The shift manager only remembers one of them.",
+              "ar": "ديلر غايب والأرض ناقصة. واحد بيقفل الطربيزة بتاعته، ويقف على التانية، ويقول: «أنا مغطي». وواحد بيقول: «مش شغلي، أنا على ٣». الاتنين تعبانين. الشيفت مانجر فاكر واحد بس."
+            },
+            {
+              "t": "p",
+              "en": "Before you say I work more than anyone, know your numbers: your wrong payouts, your spin speed, the call bets that get caught on your game, the guest complaints with your name on them. Your manager sees those numbers before he sees you.",
+              "ar": "قبل ما تقول «أنا بشتغل أكتر من الكل»، اعرف رقمك: الدفعات الغلط بتاعتك، سرعة اللفة، الكول بيتس اللي بتتمسك في شغلك، شكاوى الضيوف اللي على اسمك. مديرك بيشوف الأرقام دي قبلك."
+            },
+            {
+              "t": "p",
+              "en": "If your effect stays hidden, do not build a report. Give one sentence at the end of the shift about one thing you did that made the work better: today I closed the count problem on table 5 before it grew. One sentence, one real event.",
+              "ar": "لو أثرك مستخبي، ما تعملش تقرير. قول جملة واحدة في نهاية الشيفت عن حاجة عملتها خلّت الشغل أحسن: «النهاردة لمّيت مشكلة الحساب على ٥ قبل ما تكبر». جملة واحدة، وواقعة حقيقية."
+            },
+            {
+              "t": "p",
+              "en": "And when you get something wrong, say I got it wrong, and what you will do next time. That does not drop you. It makes you someone who can be relied on.",
+              "ar": "ولو غلطت، قول «أنا غلطت»، وإيه اللي هتعمله المرة الجاية. ده مش بيوّقعك، ده بيخليك حد يتعتمد عليه."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "A promotion is a bet, not a reward. The manager is handing you a bigger stage not because you got tired, but because he believes you can carry it. That is why the one who moves up is usually the one already doing work bigger than his title, without asking for it.",
+              "ar": "الترقية رهان مش مكافأة. المدير بيديك مرحلة أكبر مش عشان تعبت، عشان واثق إنك هتشيلها. عشان كده اللي بيترقى غالبًا هو اللي كان بيعمل شغل أكبر من مسماه، من غير ما يطلب."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking presence means showing off. Showing off reads in the first week and it costs you. Presence is that the work runs better while you are there, and that shows by itself.",
+              "ar": "الغلطة الشائعة إنك تفتكر الحضور معناه الاستعراض. الاستعراض بيبان من أول أسبوع وبيخسرك. الحضور إن الشغل يمشي أحسن وإنت موجود، وده بيبان لوحده."
+            },
+            {
+              "t": "p",
+              "en": "And there is an exception worth knowing: in some places a promotion really does go by connection, not by work. If that is the place you are in, the question changes from am I not good enough to is this a place that judges wrong? and the answer can be a different place, not a different you.",
+              "ar": "وفي استثناء يستاهل تعرفه: في أماكن الترقية فيها بتمشي بالواسطة أو بالعلاقات، مش بالشغل. لو المكان اللي إنت فيه كده، السؤال يتغير من «أنا مش كفاية؟» لـ «أنا في مكان بيقيّم غلط؟» والجواب ممكن يكون مكان تاني، مش إنسان تاني."
+            },
+            {
+              "t": "p",
+              "en": "Two more things. The one who only speaks the language of complaint gets sympathy in the moment and loses the picture over time: a manager does not want a man who describes the problem, he wants a man who makes it smaller. And a good picture built last year does not carry you: it protects you for two months and then it drops, because the appraisal looks at the last six months more than at January.",
+              "ar": "وحاجتين كمان. اللي بيتكلم بلغة شكوى بس، بيكسب تعاطف في اللحظة وبيخسر الصورة على المدى: المدير مش عايز حد يوصفله المشكلة، عايز حد يقلّلها. والصورة الحلوة اللي بنيتها السنة اللي فاتت مش بتحميلك: بتحميك شهرين وتقع بعدها، لأن التقييم بيبص على آخر ست شهور أكتر من يناير."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one situation this week where the work got tight, and move first before anyone tells you to. After the shift write three lines: the situation, what you did, the result. By the end of the month you will have a list of what people remember you by.",
+              "ar": "اختار موقف واحد الأسبوع ده الشغل فيه اتزنق، وقوم إنت الأول قبل ما حد يقولك. وبعد الشيفت اكتب تلات سطور: الموقف، عملت إيه، والنتيجة. آخر الشهر هتلاقي عندك قايمة بالناس فاكراك بيها."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Mid-shift a guest is shouting at a new dealer and the shift manager is away. What do you do?",
+                "ar": "في نص الليلة ضيف بيزعق على ديلر جديد والشيفت مانجر مشي. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Wait for the shift manager to come back",
+                  "ar": "تستنى الشيفت مانجر يرجع"
+                },
+                {
+                  "en": "Step in, close it, and tell the shift manager after the shift what happened",
+                  "ar": "تقف مع الديلر وتلمّها، وبعد الشيفت تقول للشيفت مانجر إيه اللي حصل"
+                },
+                {
+                  "en": "Tell the dealer to handle it alone",
+                  "ar": "تقول للديلر يتصرف لوحده"
+                },
+                {
+                  "en": "Call security straight away",
+                  "ar": "تنده الأمن على طول"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Situations you close before anyone asks are the ones that get written with your name.",
+                "ar": "المواقف اللي بتتقفل من غير ما حد يطلب هي اللي بتتكتب باسمك."
+              }
+            },
+            {
+              "q": {
+                "en": "You want your effect seen without looking like you are showing off. Which one?",
+                "ar": "عايز أثرك يبان من غير ما تبان بتطبّل. الأنسب إيه؟"
+              },
+              "o": [
+                {
+                  "en": "One sentence at the end of the shift about one real thing you fixed",
+                  "ar": "جملة واحدة في نهاية الشيفت عن واقعة حقيقية ظبطتها"
+                },
+                {
+                  "en": "Tell everyone about your work",
+                  "ar": "تحكي لكل الناس عن شغلك"
+                },
+                {
+                  "en": "Stay completely quiet and wait",
+                  "ar": "تسكت خالص وتستنى"
+                },
+                {
+                  "en": "Compare yourself to a colleague in front of people",
+                  "ar": "تقارن نفسك بزميل قدام الناس"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "One sentence about a real event explains your effect without a show.",
+                "ar": "جملة واحدة عن واقعة حقيقية بتشرح أثرك من غير استعراض."
+              }
+            },
+            {
+              "q": {
+                "en": "I work more than anyone is not enough. What does a manager actually look at?",
+                "ar": "«أنا بشتغل أكتر من الكل» مش كفاية. المدير بيبص على إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Your hours",
+                  "ar": "ساعاتك"
+                },
+                {
+                  "en": "Your numbers: wrong payouts, spin speed, complaints with your name on them",
+                  "ar": "أرقامك: الدفعات الغلط، سرعة اللفة، الشكاوى اللي على اسمك"
+                },
+                {
+                  "en": "How tired you look",
+                  "ar": "شكل التعب عليك"
+                },
+                {
+                  "en": "What you carried quietly",
+                  "ar": "اللي شيلته من غير ما حد يعرف"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The numbers reach him before you do, and a number says more than effort.",
+                "ar": "الأرقام بتوصله قبلك، والرقم بيحكي أكتر من التعب."
+              }
+            },
+            {
+              "q": {
+                "en": "You are in a place where promotion goes by connection, not by work. What is the right question?",
+                "ar": "إنت في مكان الترقية فيه بتمشي بالواسطة مش بالشغل. السؤال الصح إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Am I not good enough?",
+                  "ar": "أنا مش كفاية؟"
+                },
+                {
+                  "en": "Is this a place that judges wrong?",
+                  "ar": "أنا في مكان بيقيّم غلط؟"
+                },
+                {
+                  "en": "Should I work more hours?",
+                  "ar": "أزود ساعات شغل؟"
+                },
+                {
+                  "en": "Should I learn to play the game?",
+                  "ar": "أتعلم ألعب اللعبة؟"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "When the judging itself is broken, changing the place does more than changing yourself.",
+                "ar": "لما التقييم نفسه بظلم، تغيير المكان أنفع من تغيير نفسك."
+              }
+            },
+            {
+              "q": {
+                "en": "You got something wrong in front of the manager. What is the move?",
+                "ar": "غلطت في حاجة قدام المدير. الحركة الصح إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Find someone to put it on",
+                  "ar": "تدور على حد ترمي عليه الغلط"
+                },
+                {
+                  "en": "Say you got it wrong and what you will do next time",
+                  "ar": "تقول «أنا غلطت»، وإيه اللي هتعمله المرة الجاية"
+                },
+                {
+                  "en": "Say nothing and hope nobody noticed",
+                  "ar": "تسكت وتتمنى محدش ياخد باله"
+                },
+                {
+                  "en": "Explain that the work was too much",
+                  "ar": "تبرر إن الشغل كان كتير"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Owning it with a plan makes you someone who is relied on; justifying makes you someone who is watched.",
+                "ar": "الاعتراف ومعاه خطة بيخليك حد بيتعتمد عليه، والتبرير بيخليك حد بيتجنب."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b7",
+          "minutes": 14,
+          "title": {
+            "en": "Handling conflict",
+            "ar": "إدارة النزاعات"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Conflict in a casino is not a personal problem, it is part of the work. What separates people is not who wins the argument, it is who closes it with the least damage to everyone.",
+              "ar": "النزاع في الكازينو مش مشكلة شخصية، هو جزء من الشغل. اللي بيفرق مش مين بيكسب الخلاف، إنك تقفله بأقل خسارة للكل."
+            },
+            {
+              "t": "h",
+              "en": "Three kinds, three tools",
+              "ar": "تلات أنواع، وتلات أدوات"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Between two employees: separate the duty, not the people.",
+                "Between an employee and a guest: the guest first, the rule after.",
+                "Between two guests: neutral, apart from each other, and a quiet place.",
+                "The rule under all three: hit the problem, never the person."
+              ],
+              "ar": [
+                "بين موظفين: افصل المهمة، مش الأشخاص.",
+                "بين موظف وضيف: الضيف الأول، والقاعدة بعد كده.",
+                "بين ضيفين: حياد، وفصل، ومكان هادي.",
+                "القاعدة اللي تحت التلاتة: اضرب على المشكلة، ما تضربش على الشخص."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor: between employees",
+              "ar": "على الأرض: بين الموظفين"
+            },
+            {
+              "t": "p",
+              "en": "Duties overlap and nobody wrote down who does what: who closes the table, who takes the tip share, who does the handover. The first move is a clear split, out loud: we are both carrying the handover tonight, let us divide it, you the fill and me the credit.",
+              "ar": "الصلاحيات بتتداخل ومحدش كتب مين بيعمل إيه: مين بيقفل الطربيزة، مين بياخد التِبس، مين بيعمل التسليم. أول حركة: تقسيم واضح بالكلام: «إحنا الاتنين شايلين التسليم النهاردة، خلينا نقسمها: إنت الفل وأنا الكريت»."
+            },
+            {
+              "t": "p",
+              "en": "Then the feedback. You always come late is an attack and it opens a fight. The handover came late by ten minutes today, what happened? is a problem and it opens a conversation. Same information, two different nights.",
+              "ar": "وبعدها التغذية الراجعة. «إنت دايماً بتتأخر» هجوم وبيفتح خناق. «التسليم اتأخر عشر دقايق النهاردة، إيه اللي حصل؟» مشكلة وبتفتح كلام. نفس المعلومة، وليلتين مختلفتين."
+            },
+            {
+              "t": "p",
+              "en": "If you are the supervisor, do not walk in already holding a side. Ask each one: what happened from your side? Then put the rule: from tonight this is how we do it. Not who was right, what happens next.",
+              "ar": "ولو إنت المشرف، ما تدخلش وانت واخد جانب. اسأل كل واحد: «إيه اللي حصل من ناحيتك؟» وبعدين حط القاعدة: «من النهاردة الشغل هيبقى كذا». مش مين كان صح، إيه اللي هيحصل بعد كده."
+            },
+            {
+              "t": "h",
+              "en": "On the floor: employee and guest",
+              "ar": "على الأرض: موظف وضيف"
+            },
+            {
+              "t": "p",
+              "en": "This is the most dangerous kind because it hits the reputation immediately. The model is LAST. Listen: let him finish, do not cut him, the anger needs somewhere to go. Apologize: sorry this happened, let me see what I can do, which is about the situation and the upset, not a legal admission. Solve: a fast, real option, change the table, call the inspector, count the round again in front of him. Thank: thank him for raising it.",
+              "ar": "ده أخطر نوع لأنه بيضرب السمعة على طول. الموديل هو LAST. اسمع: سيبه يكمل، ما تقاطعوش، الغضب محتاج يطلع. اعتذر: «أنا آسف إن ده حصل، خليني أشوف إيه اللي أقدر أعمله»، وده عن الموقف والضايقان، مش اعتراف بغلط قانوني. حل: اختيار سريع وحقيقي، غيّر الطربيزة، انده الإنسپكتور، راجع اللفة قدامه. اشكر: اشكره إنه نبهك."
+            },
+            {
+              "t": "p",
+              "en": "The move that lights the fire is saying the rules say before you have heard him. The rule gets said after the guest feels heard, and then it lands.",
+              "ar": "الحركة اللي بتولّع الموقف إنك تقول «القواعد بتقول» قبل ما تسمعه. القاعدة بتتقال بعد ما الضيف يحس إنك سمعته، وساعتها بتوصل."
+            },
+            {
+              "t": "h",
+              "en": "On the floor: between two guests",
+              "ar": "على الأرض: بين ضيفين"
+            },
+            {
+              "t": "p",
+              "en": "Two guests argue at the machine and everyone is watching. Neutrality comes first: you must not look like you are standing with one of them. I am here for both of you, and I am looking for something that works for both. Then separate: take one aside, away from the crowd. Come with me a moment away from the crowd so we can understand this. If a hand goes up or a threat is made, the security step-in is immediate and by protocol, without a scene: the agreed signal or the radio.",
+              "ar": "اتنين ضيوف بيتخانقوا عند الماكينة والدنيا بتتفرج. الحياد أول حاجة: ما تبانش واقف مع واحد منهم. «أنا موجود للاتنين، وبهدور على حل يرضي الكل». وبعدها فصل: خد واحد على جنب بعيد عن الزحمة. «تعالى معايا لحظة بعيد عن الزحمة عشان نفهم الموضوع». ولو إيد اترفعت أو في تهديد، التدخل الأمني فوري وحسب البروتوكول، من غير جلبة: الإشارة المتفق عليها أو الجهاز."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "The one who wins the argument in front of guests loses it with the manager. A casino does not win when a guest is proven wrong, it wins when that guest comes back next month. Sometimes the guest is wrong and the right move is still to absorb it, then say the rule once, quietly, to the person who needs to hear it.",
+              "ar": "اللي بيكسب الخلاف قدام الضيوف بيخسره مع المدير. الكازينو مش بيكسب لما الضيف يبان غلطان، بيكسب لما الضيف ده يرجع الشهر الجاي. ساعات الضيف غلطان والحركة الصح إنك تمتص الموقف، وبعدها تقول القاعدة مرة واحدة بهدوء للشخص اللي محتاج يسمعها."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is fixing before understanding. An angry guest does not want a solution in the first thirty seconds, he wants to be heard. Hand him a solution before he has spoken and he hears it as being managed.",
+              "ar": "الغلطة الشائعة إنك تصلح قبل ما تفهم. الضيف الغضبان مش عايز حل في أول تلاتين ثانية، عايز يتسمع. لو ادّيته حل قبل ما يتكلم، هيسمعه كإنك بتديره."
+            },
+            {
+              "t": "p",
+              "en": "And there is one case where LAST is the wrong tool: cheating, a threat, or a guest putting a hand on someone. That is not a conversation, that is security and protocol, and it comes before any words.",
+              "ar": "وفي حالة واحدة LAST هي الأداة الغلط: الغش، أو التهديد، أو إن ضيف يمد إيده على حد. ده مش كلام، ده أمن وبروتوكول، وبيسبق أي كلام."
+            },
+            {
+              "t": "p",
+              "en": "Two more points. A conflict you closed but nobody wrote down comes back: write what happened, what you did, what the result was, because that protects you when it is questioned and protects the next shift. And a conflict between two employees that you leave alone travels with the shift; the next shift starts already carrying it.",
+              "ar": "ونقطتين كمان. نزاع قفلته ومحدش كتبه بيرجع: اكتب إيه حصل، عملت إيه، والنتيجة، لأن ده بيحميك وانت بتتحاسب ويحمي الشيفت اللي بعدك. ونزاع بين موظفين لو سيبته، بيمشي مع الشيفت: الشيفت اللي بعده يبدأ وهو شايله."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Next time someone comes at you with words, let him finish before you answer, then answer with one sentence that carries a solution. Notice afterwards: did it close faster than last time, and did the person stay easy with you after it?",
+              "ar": "المرة الجاية اللي حد يزنقك في الكلام، سيبه يكمل قبل ما ترد، وبعدها رد بجملة واحدة فيها حل. وخد بالك بعدها: الموقف اتقفل أسرع من المرة اللي فاتت ولا لأ، والشخص فضل مرتاح معاك بعدها ولا لأ؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "An angry guest cuts you off while you are explaining. What do you do?",
+                "ar": "ضيف غضبان بيقاطعك وإنت بتشرح. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Finish the explanation so he understands",
+                  "ar": "تكمّل الشرح عشان يفهم"
+                },
+                {
+                  "en": "Let him finish, apologise for the situation, then look for a solution",
+                  "ar": "تسيبه يكمل، وتعتذر عن الموقف، وبعدها تدور على حل"
+                },
+                {
+                  "en": "Tell him the rules say so and it has to be this way",
+                  "ar": "تقول القواعد بتقول كده ولازم يمشي عليها"
+                },
+                {
+                  "en": "Call security",
+                  "ar": "تنده الأمن"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The rule lands after the guest feels heard, not before.",
+                "ar": "القاعدة بتوصل بعد ما الضيف يحس إنك سمعته، مش قبل."
+              }
+            },
+            {
+              "q": {
+                "en": "A colleague's handover is late again. Which sentence opens a conversation instead of a fight?",
+                "ar": "زميلك التسليم بتاعه اتأخر تاني. أنهي جملة بتفتح كلام مش خناق؟"
+              },
+              "o": [
+                {
+                  "en": "You always come late",
+                  "ar": "«إنت دايماً بتتأخر»"
+                },
+                {
+                  "en": "The handover came late by ten minutes today, what happened?",
+                  "ar": "«التسليم اتأخر عشر دقايق النهاردة، إيه اللي حصل؟»"
+                },
+                {
+                  "en": "I am not working with you again",
+                  "ar": "«أنا مش هشتغل معاك تاني»"
+                },
+                {
+                  "en": "I am telling the shift manager",
+                  "ar": "«هقول للشيفت مانجر»"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Describing the event opens a conversation; attacking the person opens a fight.",
+                "ar": "وصف الواقعة بيفتح كلام، والهجوم على الشخص بيفتح خناق."
+              }
+            },
+            {
+              "q": {
+                "en": "Two guests are arguing at the machine and everyone is watching. First move?",
+                "ar": "اتنين ضيوف بيتخانقوا عند الماكينة والدنيا بتتفرج. أول حركة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Stand with the one who is right",
+                  "ar": "تقف مع اللي صح"
+                },
+                {
+                  "en": "Stay neutral and separate them into a quiet place",
+                  "ar": "تبقى حيادي وتفصلهم في مكان هادي"
+                },
+                {
+                  "en": "Leave them until they calm down",
+                  "ar": "تسيبهم لحد ما يهدوا"
+                },
+                {
+                  "en": "Raise your voice over theirs",
+                  "ar": "تعلّي صوتك عليهم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Neutrality and separating the sides protect the place's name and everyone's safety.",
+                "ar": "الحياد وفصل الأطراف بيحفظوا سمعة المكان وأمان الناس."
+              }
+            },
+            {
+              "q": {
+                "en": "When is LAST the wrong tool?",
+                "ar": "امتى LAST هي الأداة الغلط؟"
+              },
+              "o": [
+                {
+                  "en": "When the guest is very angry",
+                  "ar": "لما الضيف يبقى غضبان جدًا"
+                },
+                {
+                  "en": "When there is cheating, a threat, or a hand raised",
+                  "ar": "لما يكون فيه غش، أو تهديد، أو إيد اترفعت"
+                },
+                {
+                  "en": "When the guest is a foreigner",
+                  "ar": "لما الضيف يبقى أجنبي"
+                },
+                {
+                  "en": "When the shift is busy",
+                  "ar": "لما الشيفت يبقى زحمة"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Those are security and protocol, and they come before any words.",
+                "ar": "دي أمن وبروتوكول، وبتسبق أي كلام."
+              }
+            },
+            {
+              "q": {
+                "en": "Why write the conflict down after you close it?",
+                "ar": "ليه تكتب النزاع بعد ما تقفله؟"
+              },
+              "o": [
+                {
+                  "en": "To complain about someone",
+                  "ar": "عشان تشتكي على حد"
+                },
+                {
+                  "en": "It protects you when it is questioned and protects the next shift",
+                  "ar": "بيحميك وانت بتتحاسب ويحمي الشيفت اللي بعدك"
+                },
+                {
+                  "en": "So the manager knows you were working",
+                  "ar": "عشان المدير يعرف إنك كنت شغال"
+                },
+                {
+                  "en": "It does not matter",
+                  "ar": "مش مهم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "What is not written gets forgotten, and someone else pays for it later.",
+                "ar": "اللي مش مكتوب بيتنسي، وحد تاني بيدفع تمنه بعدين."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "minutes": 13,
+          "title": {
+            "en": "Emotional intelligence (EQ)",
+            "ar": "الذكاء العاطفي (EQ)"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Emotional intelligence is not being nice. It is the space between what happened and how you answer, and knowing what you are feeling and why before you move.",
+              "ar": "الذكاء العاطفي مش إنك تبقى طيب. هو المسافة اللي بين اللي حصل وبين رد فعلك، وإنك تعرف إنت حاسس بإيه وليه قبل ما تتحرك."
+            },
+            {
+              "t": "h",
+              "en": "The four pillars, in floor language",
+              "ar": "الأربع أعمدة بكلام الأرض"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Know yourself: what am I feeling right now, and why.",
+                "Manage the reaction: the space between the event and the answer.",
+                "See it from the other side: not pity, understanding why he is doing this.",
+                "Move with people: build the relationship, get your idea across, handle a conflict without losing anyone."
+              ],
+              "ar": [
+                "تعرف نفسك: إنت حاسس بإيه دلوقتي، وليه.",
+                "تدير انفعالك: المسافة اللي بين اللي حصل ورد فعلك.",
+                "تشوف من ناحية التاني: مش شفقة، فهم إنه بيعمل كده ليه.",
+                "تمشي مع الناس: تبني العلاقة، توصل فكرتك، وتدير الخلاف من غير ما تخسر حد."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A guest starts shouting at your table and you are eight hours in. What happens inside is fast: your face heats up, your hand closes. The first move is one breath before any word. The sentence: one moment sir, I am with you. That breath is the whole difference between a night that ends and a night that grows.",
+              "ar": "ضيف بيزعق عليك على الطربيزة وإنت داخل على ٨ ساعات. اللي بيحصل جواك سريع: وشك بيتسخن، وإيدك بتتقفل. أول حركة: نفس واحد قبل أي كلمة. الجملة: «لحظة واحدة يا فندم، أنا معاك». النفس ده هو الفرق كله بين ليلة بتخلص وليلة بتكبر."
+            },
+            {
+              "t": "p",
+              "en": "The inspector says in front of the team that your round was slow, and the delay was not yours. The reflex answer is: not me, the dealer was asking. The steady answer is: fine, let me see what happened and come back to you. The first protects your face for one minute and damages it for a month.",
+              "ar": "الإنسپكتور بيقول قدام الفريق إن اللفة كانت بطيئة، والتأخير مش منك. الرد الغريزي: «مش أنا، الديلر كان بيسأل». الرد الواعي: «معلش، هشوف إيه اللي حصل وأرجعلك». الأول بيحمي صورتك دقيقة وبيوحّشها شهر."
+            },
+            {
+              "t": "p",
+              "en": "A colleague snaps at you in the morning and you do not know why. Before answering, ask yourself: what did he come in with today? Most of the time you are not the reason, and if you answer the snap you become part of his bad day.",
+              "ar": "زميلك عصّب عليك الصبح وإنت مش عارف ليه. قبل ما ترد، اسأل نفسك: هو جه النهاردة وهو شايل إيه؟ غالبًا إنت مش السبب، ولو رديت على العصبية تبقى إنت جزء من يومه الوحش."
+            },
+            {
+              "t": "p",
+              "en": "When you feel you are about to blow, walk twenty steps, or ask yourself one question: what needs to happen now for the work to keep moving? The question takes you back to the shift instead of the person.",
+              "ar": "لما تحس إنك هتنفجر، امشي عشرين خطوة، أو اسأل نفسك سؤال واحد: إيه اللي محتاج يحصل دلوقتي عشان الشغل يمشي؟ السؤال بيرجّعك للشيفت بدل الشخص."
+            },
+            {
+              "t": "p",
+              "en": "The shift manager asks you something hard in front of people and you do not have the answer. I do not know, I will check and come back to you in ten minutes is a strong sentence, not a weak one. Inventing an answer to look good is what costs you later.",
+              "ar": "الشيفت مانجر سألك سؤال صعب قدام الناس ومعاكش الجواب. «مش عارف، هتأكد وأرد عليك بعد عشر دقايق» جملة قوية مش ضعيفة. اللي بيكلّفك بعدين إنك تخترع جواب عشان تبان شاطر."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Emotional intelligence is not absorbing everything and staying quiet. The one who swallows it all explodes once, at the worst possible time, in front of the wrong person. The difference between holding it in and expressing it is timing and size: this keeps happening and it bothers me, let us talk about it after the shift. Small and early beats big and late.",
+              "ar": "الذكاء العاطفي مش إنك تمتص كل حاجة وتسكت. اللي بيسكت على كل حاجة بينفجر مرة واحدة، في أسوأ وقت، وقدام الشخص الغلط. الفرق بين الكتم والتعبير هو التوقيت والحجم: «الحكاية دي بتتكرر ومضايقاني، عايز نتكلم فيها بعد الشيفت». صغيرة وبدري أحسن من كبيرة ومتأخرة."
+            },
+            {
+              "t": "p",
+              "en": "And feelings travel. If you walk into a shift wound up, the team reads it on your face before you say a word, and the mistakes go up. A calm inspector makes a calm table; a tense one makes a floor where everybody hides.",
+              "ar": "والانفعال معدي. لو دخلت الشيفت متوتر، الفريق بيقراها في وشك قبل ما تتكلم، والغلط بيزيد. الإنسپكتور الهادي بيعمل طربيزة هادية، والمتوتر بيعمل أرض كلها بتخبي."
+            },
+            {
+              "t": "p",
+              "en": "One exception: in a moment of real danger, a fire, a fight that is growing, someone down, there is no time for the full work. Protocol first, feelings after. And the common mistake is thinking empathy means agreeing: you can understand that a guest is upset and still not do what he wants, in the same sentence. I understand you are upset, and this is the only option I have.",
+              "ar": "وفي استثناء: في لحظة خطر حقيقي، حريقة، خناق بيكبر، حد وقع، مفيش وقت للشغل الكامل. البروتوكول الأول، والمشاعر بعدين. والغلطة الشائعة إنك تفتكر التعاطف معناه الموافقة: تقدر تفهم إن الضيف متضايق وبرضه ما تعملش اللي هو عايزه، في نفس الجملة. «أنا فاهم إنك متضايق، ومعنديش حل غير ده»."
+            },
+            {
+              "t": "p",
+              "en": "And the last thing: the one who controls himself buys time. A fast answer takes a second and makes a problem that takes a week to fix.",
+              "ar": "وآخر حاجة: اللي بيتحكم في نفسه بيكسب وقت. الرد السريع بياخد ثانية وبيعمل مشكلة بتاخد أسبوع تصلحها."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one moment this week where you felt you were about to blow. Take one breath before any word and ask yourself: what needs to happen now? Then write one line after it: what did my reaction actually do?",
+              "ar": "اختار موقف واحد الأسبوع ده حسيت فيه إنك هتنفجر. خد نفس واحد قبل أي كلمة، واسأل نفسك: إيه اللي محتاج يحصل دلوقتي؟ وبعدها اكتب سطر واحد: رد فعلي عمل إيه فعلًا؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A guest is shouting at you in the last hour of an eight-hour shift. First move?",
+                "ar": "ضيف بيزعق عليك في آخر ساعة من شيفت ٨ ساعات. أول حاجة تعملها؟"
+              },
+              "o": [
+                {
+                  "en": "Answer him in the same tone",
+                  "ar": "ترد بنفس النبرة"
+                },
+                {
+                  "en": "One breath, then: one moment sir, I am with you",
+                  "ar": "نفس واحد، وبعدها: «لحظة واحدة يا فندم، أنا معاك»"
+                },
+                {
+                  "en": "Call the shift manager",
+                  "ar": "تنده الشيفت مانجر"
+                },
+                {
+                  "en": "Leave the table and walk away",
+                  "ar": "تسيب الطربيزة وتمشي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The breath restores the space between what happened and how you answer.",
+                "ar": "النفس بيرجّعلك المسافة بين اللي حصل ورد فعلك."
+              }
+            },
+            {
+              "q": {
+                "en": "The inspector says in front of the team that your round was slow, and it was not your fault. What do you say?",
+                "ar": "الإنسپكتور قال قدام الفريق إن اللفة كانت بطيئة، والسبب مش إنت. تقول إيه؟"
+              },
+              "o": [
+                {
+                  "en": "It was not me, the dealer was asking",
+                  "ar": "«مش أنا، الديلر كان بيسأل»"
+                },
+                {
+                  "en": "Fine, let me see what happened and come back to you",
+                  "ar": "«معلش، هشوف إيه اللي حصل وأرجعلك»"
+                },
+                {
+                  "en": "Say nothing and go quiet",
+                  "ar": "تسكت وتزعل"
+                },
+                {
+                  "en": "Answer him back in front of the team",
+                  "ar": "ترد عليه قدام الفريق"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "That protects your name over the month; the instant defence damages it.",
+                "ar": "ده بيحمي صورتك على المدى، والدفاع اللحظي بيوحّشها."
+              }
+            },
+            {
+              "q": {
+                "en": "A colleague snaps at you and you do not know why. Before answering?",
+                "ar": "زميلك عصّب عليك وإنت مش عارف ليه. قبل ما ترد؟"
+              },
+              "o": [
+                {
+                  "en": "Answer in the same tone",
+                  "ar": "ترد بنفس النبرة"
+                },
+                {
+                  "en": "Ask yourself what he came in with today",
+                  "ar": "تسأل نفسك: هو جه النهاردة وهو شايل إيه؟"
+                },
+                {
+                  "en": "Report him",
+                  "ar": "تشكيه"
+                },
+                {
+                  "en": "Ignore him for good",
+                  "ar": "تتجاهله للأبد"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Most of the time you are not the reason, and the question brings you back to the facts.",
+                "ar": "غالبًا إنت مش السبب، والسؤال بيرجّعك للحقيقة مش للانفعال."
+              }
+            },
+            {
+              "q": {
+                "en": "What is the difference between holding it in and expressing it?",
+                "ar": "إيه الفرق بين الكتم والتعبير؟"
+              },
+              "o": [
+                {
+                  "en": "There is no difference",
+                  "ar": "مفيش فرق"
+                },
+                {
+                  "en": "Holding it in waits for the explosion; expressing says it small and early",
+                  "ar": "الكتم بيستنى الانفجار، والتعبير بيقولها صغيرة وبدري"
+                },
+                {
+                  "en": "Expressing means making a scene",
+                  "ar": "التعبير إنك تعمل مشكلة"
+                },
+                {
+                  "en": "Holding it in is smarter",
+                  "ar": "الكتم أذكى"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Small and early beats big and late, every time.",
+                "ar": "صغيرة وبدري أحسن من كبيرة ومتأخرة، كل مرة."
+              }
+            },
+            {
+              "q": {
+                "en": "A guest is upset and wants something you will not do. What is the sentence?",
+                "ar": "الضيف متضايق وعايز حاجة مش هتعملها. الجملة إيه؟"
+              },
+              "o": [
+                {
+                  "en": "The rules do not allow it",
+                  "ar": "«القواعد بتمنع»"
+                },
+                {
+                  "en": "I understand you are upset, and this is the only option I have",
+                  "ar": "«أنا فاهم إنك متضايق، ومعنديش حل غير ده»"
+                },
+                {
+                  "en": "Say nothing",
+                  "ar": "تسكت"
+                },
+                {
+                  "en": "Agree with him and then do the opposite",
+                  "ar": "توافقه وبعدين تعمل العكس"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Empathy is not agreement: you can hold the limit and still see his side.",
+                "ar": "التعاطف مش موافقة: تقدر تفهم إحساسه وانت واقف على الحد."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b9",
+          "minutes": 12,
+          "title": {
+            "en": "The leader who sees the person",
+            "ar": "القائد اللي بيشوف الإنسان"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Most people who fall apart at work are not falling apart from the work. Something at home, or something nobody saw. The leader who sees the person before the employee earns a loyalty that is not for sale.",
+              "ar": "أغلب اللي بيتعبوا في الشغل مش بيتعبوا من الشغل. في حاجة في البيت، أو حاجة محدش شافها. القائد اللي بيشوف الإنسان قبل الموظف بيكسب ولاء مش بيتباع."
+            },
+            {
+              "t": "h",
+              "en": "Three lines to hold",
+              "ar": "تلات سطور تمسكها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "You do not see everything: the one laughing in the break may be carrying a war inside.",
+                "A manager whose job is tasks and numbers knows who got it wrong and never knows why.",
+                "One question changes the night: are you okay? comes before what happened to your numbers."
+              ],
+              "ar": [
+                "إنت مش شايف كل حاجة: اللي بيضحك في البريك ممكن يكون جواه معركة.",
+                "المدير اللي شغله تاسكات وأرقام بيعرف مين غلط، وعمره ما يعرف ليه.",
+                "سؤال واحد بيغير الليلة: «إنت كويس؟» بييجي قبل «إيه اللي حصل لمستواك؟»"
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "A dealer's work was clean for two years and for two months he has been off on the count. The first answer is: what happened to your level? The answer that works is: are you okay, is something affecting the work? The first closes the conversation, the second opens it. Same concern, different door.",
+              "ar": "ديلر شغله كان نضيف سنتين، وشهرين بدأ يغلط في الحساب. الرد الأول: «إيه اللي حصل لمستواك؟» الرد اللي بيشتغل: «إنت كويس؟ في حاجة مأثرة على الشغل؟» الأول بيقفل الكلام، والتاني بيفتحه. نفس الاهتمام، باب مختلف."
+            },
+            {
+              "t": "p",
+              "en": "In the one-to-one, ask about the shift before you ask about the person: what is the hardest thing in your shift right now? And if he answers, you owe him something small about it within a week, or next time he will not answer.",
+              "ar": "في الاجتماع الفردي، اسأل عن الشيفت قبل ما تسأل عن الشخص: «إيه أصعب حاجة في الشيفت بتاعك دلوقتي؟» ولو رد عليك، لازم تعمل حاجة صغيرة عنها في أسبوع، وإلا المرة الجاية مش هيرد."
+            },
+            {
+              "t": "p",
+              "en": "The one who says yes sir to everything is not always satisfied. Sometimes he has stopped trying. Ask him: what do you think of this solution? And if he gives an opinion, do not run over it in front of people.",
+              "ar": "اللي بيقول «حاضر» على كل حاجة مش دايمًا راضي. ساعات ده وقف يحاول. اسأله: «إيه رأيك في الحل ده؟» ولو قال رأي، ما تدوسش عليه قدام الناس."
+            },
+            {
+              "t": "p",
+              "en": "Someone comes in with a problem at home. You are not asked to fix his life. You are asked to adjust the work for a while: a better shift for a week, or off the table he is not comfortable on. And while you arrange it, say plainly what is possible and what is not, because a vague promise is worse than a clear no.",
+              "ar": "حد جاله مشكلة في البيت. مش مطلوب منك تحل حياته. مطلوب منك تعدّل الشغل مؤقتًا: شيفت أنسب لمدة أسبوع، أو وقفة من الطربيزة اللي مش مرتاح عليها. ووانت بترتب، قول بوضوح إيه الممكن وإيه لأ، لأن وعد غامض أوحش من «لأ» واضحة."
+            },
+            {
+              "t": "p",
+              "en": "And when someone gets it wrong, ask why before you decide the punishment. Half the time the reason changes the whole response: a man who was trained wrong needs training, not a warning.",
+              "ar": "ولما حد يغلط، اسأل عن السبب قبل ما تحدد الإجراء. نص المرات السبب بيغير الرد كله: واحد اتدرب غلط محتاج تدريب، مش إنذار."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Caring is not letting things slide. If you let bad performance walk because he has circumstances, the whole team learns that circumstances are an excuse, and the one who is actually carrying the work gets quietly angry. Mercy without a limit is unfair to the good ones.",
+              "ar": "المراعاة مش تسييب. لو سبت الأداء الوحش يمشي عشان «ظروفه»، الفريق كله بيتعلم إن الظروف حجة، واللي شايل الشغل بجد بيزعل في سره. الرحمة من غير حد ظلم للشاطرين."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is asking once and forgetting. An employee measures your care by what happened after the question, not by the question. One small thing done beats ten good questions.",
+              "ar": "الغلطة الشائعة إنك تسأل مرة وتنسى. الموظف بيقيس اهتمامك باللي حصل بعد السؤال، مش بالسؤال. حاجة صغيرة اتعملت أحسن من عشر أسئلة حلوة."
+            },
+            {
+              "t": "p",
+              "en": "One exception, and it matters: if the problem is personal, health, money, a problem at home, the conversation does not happen in front of anyone. Not in the meeting, not in the corridor. A closed room, and only what he chooses to say.",
+              "ar": "وفي استثناء مهم: لو المشكلة شخصية، صحة، فلوس، مشكلة في البيت، الكلام مش بيحصل قدام حد. لا في الاجتماع ولا في الكوريدور. مكان مقفول، وبس اللي هو يختار يقوله."
+            },
+            {
+              "t": "p",
+              "en": "And the last point: if you cannot do anything about his situation, do not leave him hanging on a promise. I cannot do anything about this now, but I understand it is hard is a full sentence, and it keeps trust. A promise you will not keep costs you the next three years.",
+              "ar": "وآخر نقطة: لو مش قادر تعمل حاجة في موقفه، ما تسيبهوش معلق في وعد. «مش هقدر أعمل حاجة في الموضوع ده دلوقتي، بس أنا فاهم إنه صعب» جملة كاملة، وبتحفظ الثقة. وعد مش هتعمله بيكلفك التلات سنين اللي جايين."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one person from your team this week and ask one question that is not about the work: what is the hardest thing in your shift right now? Then do one small thing about the answer within seven days.",
+              "ar": "اختار واحد من فريقك الأسبوع ده، واسأله سؤال واحد مش عن الشغل: «إيه أصعب حاجة في الشيفت بتاعك دلوقتي؟» وبعدها اعمل حاجة صغيرة عن الجواب في خلال أسبوع."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "A dealer who was always clean has been off on the count for two months. What is the first question?",
+                "ar": "ديلر كان دايماً نضيف وبدأ يغلط في الحساب من شهرين. أول سؤال إيه؟"
+              },
+              "o": [
+                {
+                  "en": "What happened to your level?",
+                  "ar": "«إيه اللي حصل لمستواك؟»"
+                },
+                {
+                  "en": "Are you okay, is something affecting the work?",
+                  "ar": "«إنت كويس؟ في حاجة مأثرة على الشغل؟»"
+                },
+                {
+                  "en": "A written warning",
+                  "ar": "إنذار مكتوب"
+                },
+                {
+                  "en": "Move him to another table",
+                  "ar": "تنقله طربيزة تانية"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Asking about the person opens the conversation; asking about the level closes it.",
+                "ar": "السؤال عن الشخص بيفتح الكلام، والسؤال عن المستوى بيقفله."
+              }
+            },
+            {
+              "q": {
+                "en": "Someone on the team says yes sir to everything. What does that usually mean?",
+                "ar": "واحد في الفريق بيقول «حاضر» على كل حاجة. ده غالبًا معناه إيه؟"
+              },
+              "o": [
+                {
+                  "en": "He is satisfied",
+                  "ar": "إنه راضي"
+                },
+                {
+                  "en": "Sometimes he has stopped trying",
+                  "ar": "إنه ساعات وقف يحاول"
+                },
+                {
+                  "en": "He does not understand",
+                  "ar": "إنه مش فاهم"
+                },
+                {
+                  "en": "He is obedient",
+                  "ar": "إنه بيطيع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Constant yes is not proof of satisfaction; ask for his opinion.",
+                "ar": "«حاضر» على طول مش دليل رضا؛ اسأله عن رأيه."
+              }
+            },
+            {
+              "q": {
+                "en": "An employee has a problem at home and his performance dropped. What is the right kind of care?",
+                "ar": "موظف عنده مشكلة في البيت وأداءه وقع. المراعاة الصح إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Leave him and let the bad performance run",
+                  "ar": "تسيبه والأداء الوحش يمشي"
+                },
+                {
+                  "en": "Adjust the work for a while and say clearly what is possible and what is not",
+                  "ar": "تعدّل الشغل مؤقتًا وتقول بوضوح إيه الممكن وإيه لأ"
+                },
+                {
+                  "en": "Do not ask at all",
+                  "ar": "ما تسألش خالص"
+                },
+                {
+                  "en": "Tell the team so they help him",
+                  "ar": "تحكي للفريق عشان يساعدوه"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Mercy without a limit is unfair to the good ones; a bounded adjustment is the answer.",
+                "ar": "المراعاة من غير حد ظلم للشاطرين؛ التعديل المحدد هو الحل."
+              }
+            },
+            {
+              "q": {
+                "en": "When do you not ask about the person at all?",
+                "ar": "إمتى ما تسألش عن الشخص خالص؟"
+              },
+              "o": [
+                {
+                  "en": "Before the shift",
+                  "ar": "قبل الشيفت"
+                },
+                {
+                  "en": "When the problem is personal: a closed room, not in front of anyone",
+                  "ar": "لما المشكلة شخصية: مكان مقفول، مش قدام حد"
+                },
+                {
+                  "en": "After the shift",
+                  "ar": "بعد الشيفت"
+                },
+                {
+                  "en": "In the monthly meeting",
+                  "ar": "في الاجتماع الشهري"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Privacy is part of the care, not a detail of it.",
+                "ar": "الخصوصية جزء من المراعاة، مش تفصيلة فيها."
+              }
+            },
+            {
+              "q": {
+                "en": "You cannot do anything about someone's situation. What do you say?",
+                "ar": "مش قادر تعمل حاجة في موقف حد. تقول إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Make a promise and hope it works out",
+                  "ar": "توعد وتحاول تنسى"
+                },
+                {
+                  "en": "I cannot do anything now, but I understand it is hard",
+                  "ar": "«مش هقدر أعمل حاجة دلوقتي، بس أنا فاهم إنه صعب»"
+                },
+                {
+                  "en": "Say nothing",
+                  "ar": "تسكت"
+                },
+                {
+                  "en": "Say it is not my job",
+                  "ar": "تقول مش شغلي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A clear, honest answer keeps trust; an empty promise spends it.",
+                "ar": "الصدق الواضح بيحفظ الثقة، والوعد الفاضي بيصرفها."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b10",
+          "minutes": 11,
+          "title": {
+            "en": "When you rise, do not rise above people",
+            "ar": "لما تكبر في المنصب ما تكبرش على الناس"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The position gets bigger, and that is not a reason to get bigger than the people around you. The respect does not come from the title, it comes from how you deal with the person in front of you.",
+              "ar": "المنصب بيكبر، وده مش سبب إنك تكبر على اللي حواليك. الهيبة مش جاية من اللقب، دي جاية من طريقة تعاملك مع اللي قدامك."
+            },
+            {
+              "t": "h",
+              "en": "Three things that show it",
+              "ar": "تلات حاجات بتبيّنها"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "Humility is not acting: the same greeting for the security man at the door and the board member.",
+                "Owning a mistake in front of people is not weakness: it is what makes your word count after it.",
+                "Steadiness is the respect: the same person on the chair and off it."
+              ],
+              "ar": [
+                "التواضع مش تمثيل: نفس السلام للأمن على الباب ولعضو مجلس الإدارة.",
+                "الاعتراف بالغلط قدام الناس مش ضعف: ده اللي بيخلي كلامك يتوزن بعدها.",
+                "الثبات هو الهيبة: نفس الشخص على الكرسي وبره الكرسي."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "The shift manager walks the floor: greets the dealers on their tables, and greets the security man at the door the same way. If he greets the manager only and goes into his office, the floor reads the message in two days, and it changes how they talk to him.",
+              "ar": "الشيفت مانجر بينزل الأرض: بيسلم على الديلرز على الطربيزات، ويسلم على الأمن عند الباب بنفس الطريقة. لو سلم على المدير بس ودخل مكتبه، الأرض بتقرا الرسالة في يومين، وبتغير طريقة كلامها معاه."
+            },
+            {
+              "t": "p",
+              "en": "There is a mistake in the schedule and you made it. Say it in front of the team: the schedule has a mistake, I made it, and I fixed it. Do not go looking for the last name on the list to carry it.",
+              "ar": "في غلطة في الجدول وانت اللي عملتها. قولها قدام الفريق: «الجدول فيه غلطة، أنا عملتها، وعدلتها». ما تدورش على آخر اسم في اللستة يتحملها."
+            },
+            {
+              "t": "p",
+              "en": "Someone missed a meeting. Ask what happened before you raise your voice. If you shout in front of everyone, the next meetings will be attended out of fear, and fear produces silence, not work.",
+              "ar": "واحد من الفريق غاب عن اجتماع. اسأل إيه اللي حصل قبل ما تزعق. لو زعقت قدام الكل، الاجتماعات الجاية هتتحضر خوف، والخوف بيعمل سكوت مش شغل."
+            },
+            {
+              "t": "p",
+              "en": "Someone gives a better idea than yours in the meeting. Say: that is better, let us go with it. That does not make you smaller, it makes the team bring the next idea instead of keeping it.",
+              "ar": "حد جاب فكرة أحسن من فكرتك في الاجتماع. قول: «دي أحسن، خلينا نمشي بيها». ده مش بيصغّرك، ده بيخلي الفريق يجيب الفكرة اللي بعدها بدل ما يخبيها."
+            },
+            {
+              "t": "p",
+              "en": "Tips and tables get noticed. If your team keeps getting the hard tables and you put yourself on the easy one, the talk starts before you notice. Fair distribution is read before it is discussed.",
+              "ar": "التِبس والطربيزات بتتشاف. لو فريقك دايماً على الطربيزات الصعبة وانت بتحط نفسك على السهلة، الكلام بيبدأ قبل ما تاخد بالك. التوزيع العادل بيتقرا قبل ما يتناقش."
+            },
+            {
+              "t": "p",
+              "en": "Someone asks for something you cannot give. Answer with one sentence: I cannot do this, and this is why. Never say I will see and forget, because that is the fastest way to lose a team without a single argument.",
+              "ar": "حد طلب منك حاجة مش ممكن. رد بجملة واحدة: «مش هقدر أعمل ده، والسبب كذا». ما تقولش «هشوف» وتنسى، لأن دي أسرع طريقة تخسر فريق من غير خناق واحد."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Too much humility becomes weakness. If you are always one of the guys and you never take a decision, the team gets lost and the work stops. What is needed is close and clear, not close and vague.",
+              "ar": "التواضع الزيادة بيبقى ضعف. لو إنت دايماً «واحد من الشباب» ومش بتاخد قرار، الفريق بيتوه والشغل بيقف. المطلوب قريب وواضح، مش قريب ومبهم."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking respect arrives with the title. The title brings obedience. Respect is built in small details: you greet first, you remember his name, and you listen when he talks.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن الاحترام بييجي مع اللقب. اللقب بيجيب طاعة. الاحترام بيتبني في تفاصيل صغيرة: بتسلم الأول، وفاكر اسمه، وبتسمع لما يتكلم."
+            },
+            {
+              "t": "p",
+              "en": "One exception, and it is not negotiable: in a moment of discipline, someone breaking a safety rule, cheating, or coming in on something, humility is not the tool. The decision is clear, fast and written, and the explanation comes after it.",
+              "ar": "وفي استثناء مش قابل للتفاوض: في لحظة انضباط، حد كسر قاعدة أمان، أو غش، أو جه في حالة، التواضع مش الأداة. القرار واضح وسريع ومكتوب، والشرح بييجي بعده."
+            },
+            {
+              "t": "p",
+              "en": "And two last things. The one who deals from above earns fear, and fear makes people hide the mistake, so the first big problem on your shift will be a problem nobody told you about. And people will not remember your numbers. They will remember where you stood when it was hard.",
+              "ar": "وآخر حاجتين. اللي بيتعامل من فوق لتحت بيكسب خوف، والخوف بيخلي الناس تخبي الغلط، فأول مشكلة كبيرة في شيفتك هتبقى مشكلة محدش قالك عليها. والناس مش هتفتكر أرقامك. هتفتكر إنت وقفت فين لما الدنيا اتزنقت."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "This week, greet one person below you in position by name, ask him one question about his work, and stand there and listen to the answer to the end.",
+              "ar": "الأسبوع ده، سلّم على واحد أقل منك في المنصب باسمه، واسأله سؤال واحد عن شغله، واقف اسمع الجواب لآخره."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "There is a mistake in the schedule and you made it. What do you do?",
+                "ar": "في غلطة في الجدول وانت اللي عملتها. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Say in front of the team: I made it, and I fixed it",
+                  "ar": "تقول قدام الفريق: أنا عملتها، وعدلتها"
+                },
+                {
+                  "en": "Find someone to carry it",
+                  "ar": "تدور على حد يتحملها"
+                },
+                {
+                  "en": "Fix it quietly and say nothing",
+                  "ar": "تصلحها في السر وتسكت"
+                },
+                {
+                  "en": "Say the system did it",
+                  "ar": "تقول السيستم عملها"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "Owning it in front of people is what makes your word count after it.",
+                "ar": "الاعتراف قدام الناس هو اللي بيخلي كلامك يتوزن بعدها."
+              }
+            },
+            {
+              "q": {
+                "en": "Someone brings a better idea than yours in the meeting. What is the right move?",
+                "ar": "حد جاب فكرة أحسن من فكرتك في الاجتماع. الحركة الصح إيه؟"
+              },
+              "o": [
+                {
+                  "en": "That is better, let us go with it",
+                  "ar": "«دي أحسن، خلينا نمشي بيها»"
+                },
+                {
+                  "en": "Stay quiet and run your own idea anyway",
+                  "ar": "تسكت وتنفذ فكرتك"
+                },
+                {
+                  "en": "Say the idea is not new",
+                  "ar": "تقول الفكرة مش جديدة"
+                },
+                {
+                  "en": "Delay the whole subject",
+                  "ar": "تأجل الموضوع"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "It does not make you smaller; it makes the team bring the next idea.",
+                "ar": "ده مش بيصغّرك، ده بيخلي الفريق يجيب الفكرة اللي بعدها."
+              }
+            },
+            {
+              "q": {
+                "en": "What does too much humility become?",
+                "ar": "التواضع الزيادة بيبقى إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Strength",
+                  "ar": "قوة"
+                },
+                {
+                  "en": "Weakness: always one of the guys and never taking a decision",
+                  "ar": "ضعف: دايماً واحد من الشباب ومش بتاخد قرار"
+                },
+                {
+                  "en": "Respect",
+                  "ar": "احترام"
+                },
+                {
+                  "en": "Nothing harmful",
+                  "ar": "مفيش منه ضرر"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Close and clear is what a team needs, not close and vague.",
+                "ar": "المطلوب قريب وواضح، مش قريب ومبهم."
+              }
+            },
+            {
+              "q": {
+                "en": "When is humility not the right tool?",
+                "ar": "امتى التواضع مش هو الأداة الصح؟"
+              },
+              "o": [
+                {
+                  "en": "In meetings",
+                  "ar": "في الاجتماعات"
+                },
+                {
+                  "en": "In a moment of discipline: a safety rule broken, cheating, coming in on something",
+                  "ar": "في لحظة انضباط: كسر قاعدة أمان، غش، أو حد جه في حالة"
+                },
+                {
+                  "en": "With guests",
+                  "ar": "مع الضيوف"
+                },
+                {
+                  "en": "With a new team",
+                  "ar": "مع فريق جديد"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "There the decision is clear, fast and written, and the explanation comes after.",
+                "ar": "ساعتها القرار واضح وسريع ومكتوب، والشرح بييجي بعده."
+              }
+            },
+            {
+              "q": {
+                "en": "What does the one who deals from above actually earn?",
+                "ar": "اللي بيتعامل من فوق لتحت بيكسب إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "Respect",
+                  "ar": "احترام"
+                },
+                {
+                  "en": "Fear, and fear makes people hide the mistake",
+                  "ar": "خوف، والخوف بيخلي الناس تخبي الغلط"
+                },
+                {
+                  "en": "Productivity",
+                  "ar": "إنتاجية"
+                },
+                {
+                  "en": "Loyalty",
+                  "ar": "ولاء"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "So the first big problem on your shift is one nobody told you about.",
+                "ar": "فأول مشكلة كبيرة في شيفتك هتكون مشكلة محدش قالك عليها."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b11",
+          "minutes": 12,
+          "title": {
+            "en": "The interview after you leave a job",
+            "ar": "الانترفيو بعد ما تسيب شغلك"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "The hardest thing in the interview is not the question. It is the situation: someone younger than you, with less experience, judging you. And the situation is not a ruling on your history, it is one moment of measuring in a place where you are still a stranger.",
+              "ar": "أصعب حاجة في الانترفيو مش السؤال. الموقف: حد أصغر منك، خبرته أقل، وهو اللي بيقيّمك. والموقف مش حكم على تاريخك، هو لحظة تقييم في مكان إنت فيه لسه غريب."
+            },
+            {
+              "t": "h",
+              "en": "Three lines to hold before you walk in",
+              "ar": "تلات سطور تمسكها قبل ما تدخل"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The anger and the ache in your pride are normal, and they are not proof your value dropped.",
+                "Comparisons, if you let them eat your head, put you in a loop of self-blame you do not need.",
+                "This stage is a reshaping, not a return to zero."
+              ],
+              "ar": [
+                "الغضب ووجع الكرامة طبيعي، ومش دليل إن قيمتك قلت.",
+                "المقارنات لو سيبتها تاكل دماغك، بتدخلك دوامة جلد ذات إنت مش ناقصها.",
+                "المرحلة دي إعادة تشكيل، مش رجوع للصفر."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor: in the room",
+              "ar": "على الأرض: في الأوضة"
+            },
+            {
+              "t": "p",
+              "en": "He asks you a basic question about something you did for ten years. Do not answer with that is obvious. Answer in one clear sentence and put one example from your work behind it. Your experience shows in the example, not in the tone.",
+              "ar": "سألك سؤال أساسي عن حاجة عملتها عشر سنين. ما تردش بـ«ده بديهي». رد بجملة واحدة واضحة، وحط مثال من شغلك وراها. خبرتك بتبان في المثال، مش في النبرة."
+            },
+            {
+              "t": "p",
+              "en": "Why did you leave? The answer that works is one real reason, no complaint about anyone, and a link to where you are sitting now: the place was moving in a direction that did not fit my work, and I want to work in a place like this one.",
+              "ar": "«سيبت شغلك ليه؟» الجواب اللي بيشتغل: سبب واحد حقيقي، من غير شكوى على حد، ومربوط بالمكان اللي إنت فيه دلوقتي: «المكان كان بيتغير في اتجاه مش مناسب لشغلي، وأنا عايز أشتغل في مكان زي ده»."
+            },
+            {
+              "t": "p",
+              "en": "He asks about your old salary. One number, and a clear range for the new one. No inflating and no shrinking yourself to look reasonable, because the number you say today you live with for a year.",
+              "ar": "سألك عن مرتبك القديم. رقم واحد، ومدى واضح للجديد. لا مبالغة ولا تصغير لنفسك عشان تبان معقول، لأن الرقم اللي بتقوله النهاردة هتعيش بيه سنة."
+            },
+            {
+              "t": "p",
+              "en": "He tests you: your experience is bigger than this job. Do not defend yourself, ask him a question: what are the most important things you need in the first three months? That question turns the interview from an exam into work talk, and it puts you on the same side of the table.",
+              "ar": "بيختبرك: «خبرتك أكبر من الوظيفة دي». ما تدافعلش، اسأله سؤال: «إيه أهم حاجة محتاجينها في أول تلات شهور؟» السؤال ده بيحوّل الانترفيو من امتحان لكلام شغل، وبيحطك في نفس الناحية من الترابيزة."
+            },
+            {
+              "t": "p",
+              "en": "At the end, ask two questions about the work itself: what makes the person who succeeds here different, and what is the hardest thing in the shift. That shows you are coming to work, not to be rescued.",
+              "ar": "في الآخر، اسأل سؤالين عن الشغل نفسه: إيه اللي بيميز اللي بينجح هنا، وإيه أصعب حاجة في الشيفت. ده بيبين إنك جاي تشتغل، مش جاي حد ينقذك."
+            },
+            {
+              "t": "p",
+              "en": "And if you feel someone is talking down to you, do not raise your voice. One sentence: I understand my experience looks different, and this is what I can add.",
+              "ar": "ولو حسيت إن حد بيقلل منك، ما تعلّيش صوتك. جملة واحدة: «أنا فاهم إن خبرتي شكلها مختلف، وده اللي أقدر أضيفه»."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "The feeling of being wronged shows on your face, not in your words: a tone, a look, a short answer. The person in front of you reads it in a second and decides on that, not on your record. That is the trap, and it costs you interviews you were good enough for.",
+              "ar": "الإحساس بالظلم بيطلع في وشك مش في كلامك: نبرة، نظرة، إجابة قصيرة. اللي قدامك بيقراها في ثانية وبياخد قراره على أساسها، مش على أساس شغلك. ده الفخ، وبيضيّعلك انترفيوهات إنت كنت كفاية فيها."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is explaining why you are bigger than the job. The one who explains looks like he needs to prove it; the one who asks looks like he understands the work.",
+              "ar": "الغلطة الشائعة إنك تشرح ليه إنت أكبر من الوظيفة. اللي بيشرح بيبان محتاج يثبت، واللي بيسأل بيبان فاهم الشغل."
+            },
+            {
+              "t": "p",
+              "en": "And one exception worth knowing: if the place itself is putting you down, sarcasm, personal questions, being left waiting for hours, that is not a hard interview, that is a place you will not like. Walk out, and write the experience down.",
+              "ar": "وفي استثناء يستاهل تعرفه: لو المكان نفسه بيقلل منك، سخرية، أسئلة شخصية، وسيبت مستني ساعات، ده مش انترفيو صعب، ده مكان مش هتحبه. امشي، واكتب التجربة."
+            },
+            {
+              "t": "p",
+              "en": "And every interview hands you information about the market: the salaries, what they are looking for, the new tools. Collect it on one page. In a month you will have a picture of the market you are walking into, and that picture is worth more than the job you missed.",
+              "ar": "وكل انترفيو بيديك معلومة عن السوق: المرتبات، اللي بيدوروا عليه، الأدوات الجديدة. اجمعها في ورقة واحدة. في شهر هتلاقي عندك صورة للسوق اللي إنت داخل عليه، والصورة دي أغلى من الوظيفة اللي فاتتك."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Before the next interview, write three things: one thing you did that you are proud of, the reason you left in one sentence with no complaint in it, and two questions you will ask them. Read the three before you walk in.",
+              "ar": "قبل الانترفيو الجاي، اكتب تلات حاجات: حاجة عملتها وبتفتخر بيها، سبب سيبك لشغلك في جملة واحدة من غير شكوى، وسؤالين هتسألهم. اقرا التلاتة قبل ما تدخل."
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "Someone younger than you asks a basic question about work you did for ten years. How do you answer?",
+                "ar": "واحد أصغر منك سألك سؤال أساسي عن شغل عملته عشر سنين. ترد إزاي؟"
+              },
+              "o": [
+                {
+                  "en": "That is obvious",
+                  "ar": "«ده بديهي»"
+                },
+                {
+                  "en": "One clear sentence with one example from your work behind it",
+                  "ar": "بجملة واحدة واضحة ومعاها مثال من شغلك"
+                },
+                {
+                  "en": "Tell him the question is naive",
+                  "ar": "تقول له السؤال ساذج"
+                },
+                {
+                  "en": "Say nothing",
+                  "ar": "تسكت"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The example carries your experience without putting anyone down.",
+                "ar": "المثال بيوصّل خبرتك من غير ما تقلل من حد."
+              }
+            },
+            {
+              "q": {
+                "en": "Why did you leave your job? Which answer works?",
+                "ar": "«سيبت شغلك ليه؟» أنهي جواب بيشتغل؟"
+              },
+              "o": [
+                {
+                  "en": "Complain about your old manager",
+                  "ar": "تشكي من مديرك القديم"
+                },
+                {
+                  "en": "One real reason with no complaint, tied to the place you are in now",
+                  "ar": "سبب واحد حقيقي من غير شكوى، ومربوط بالمكان اللي إنت فيه"
+                },
+                {
+                  "en": "Say you cannot find work",
+                  "ar": "تقول مش لاقي شغل"
+                },
+                {
+                  "en": "Say circumstances",
+                  "ar": "تقول ظروف"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "A clear reason without complaint builds a respectable picture.",
+                "ar": "سبب واضح من غير شكوى بيبني صورة محترمة."
+              }
+            },
+            {
+              "q": {
+                "en": "He says your experience is bigger than this job. What do you do?",
+                "ar": "قالك خبرتك أكبر من الوظيفة دي. تعمل إيه؟"
+              },
+              "o": [
+                {
+                  "en": "Defend yourself",
+                  "ar": "تدافع عن نفسك"
+                },
+                {
+                  "en": "Ask: what do you need most in the first three months?",
+                  "ar": "تسأله: إيه أهم حاجة محتاجينها في أول تلات شهور؟"
+                },
+                {
+                  "en": "Say nothing",
+                  "ar": "تسكت"
+                },
+                {
+                  "en": "Say forget it then",
+                  "ar": "تقول خلاص مش مهتم"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The question turns the interview from an exam into work talk.",
+                "ar": "السؤال بيحول الانترفيو من امتحان لكلام شغل."
+              }
+            },
+            {
+              "q": {
+                "en": "When is the place itself the problem, not the interview?",
+                "ar": "إمتى المكان نفسه هو المشكلة، مش الانترفيو؟"
+              },
+              "o": [
+                {
+                  "en": "When the questions are hard",
+                  "ar": "لما الأسئلة تبقى صعبة"
+                },
+                {
+                  "en": "When there is sarcasm, personal questions and hours of waiting",
+                  "ar": "لما يبقى فيه سخرية وأسئلة شخصية وانتظار ساعات"
+                },
+                {
+                  "en": "When the interview runs long",
+                  "ar": "لما الانترفيو يطول"
+                },
+                {
+                  "en": "When they ask about salary",
+                  "ar": "لما يسألوك عن المرتب"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "That is not a hard interview, that is a place you will not like.",
+                "ar": "ده مش انترفيو صعب، ده مكان مش هتحبه."
+              }
+            },
+            {
+              "q": {
+                "en": "How does the pride come back?",
+                "ar": "الكرامة بترجع إزاي؟"
+              },
+              "o": [
+                {
+                  "en": "When someone tells you that you are good",
+                  "ar": "لما حد يقولك إنك كويس"
+                },
+                {
+                  "en": "When you find yourself learning something new in every interview",
+                  "ar": "لما تلاقي نفسك بتتعلم حاجة جديدة كل انترفيو"
+                },
+                {
+                  "en": "When you take any job",
+                  "ar": "لما تلاقي شغل بأي شكل"
+                },
+                {
+                  "en": "When you forget what happened",
+                  "ar": "لما تنسى اللي حصل"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "Learning brings the sense of value back from inside, not from what people say.",
+                "ar": "التعلم بيرجّع الإحساس بالقيمة من جوه، مش من كلام الناس."
+              }
+            }
+          ]
+        },
+        {
+          "id": "b12",
+          "minutes": 12,
+          "title": {
+            "en": "The three traits that bury skill",
+            "ar": "التلات صفات اللي بتدفن الشطارة"
+          },
+          "body": [
+            {
+              "t": "p",
+              "en": "Some people have the brain, the skill and good chances, and bury all three with three traits: hesitating, justifying, and waiting.",
+              "ar": "في ناس عندها مخ وشطارة وفرص حلوة، وبتدفن التلاتة بتلات صفات: التردد، والتبرير، والاستناه."
+            },
+            {
+              "t": "h",
+              "en": "The three, in one line each",
+              "ar": "التلاتة، كل واحد في سطر"
+            },
+            {
+              "t": "ul",
+              "en": [
+                "The hesitant one thinks a thousand times, and by the time he decides the chance has walked.",
+                "The justifier has a reason ready, and becomes better at defending his shortfall than at working on himself.",
+                "The one who waits sits waiting for the miracle, and then resents whoever moved before him."
+              ],
+              "ar": [
+                "المتردد بيفكر ألف مرة، ولما يقرر الفرصة تكون مشيت.",
+                "المبرر عنده سبب جاهز، وبيبقى أشطر في الدفاع عن تقصيره منه في الشغل على نفسه.",
+                "المتواكل قاعد يستنى المعجزة، وبعدها يزعل من اللي سبقه."
+              ]
+            },
+            {
+              "t": "h",
+              "en": "On the floor",
+              "ar": "على الأرض"
+            },
+            {
+              "t": "p",
+              "en": "They ask for volunteers to train on a new game. The hesitant one says let me see my time. The justifier says there is no time. The one who waits waits to be picked. The one who says I will try walks in and comes out with the skill the next shift needs.",
+              "ar": "طلبوا متطوعين للتدريب على لعبة جديدة. المتردد بيقول «هشوف وقتي». المبرر بيقول «مفيش وقت». المتواكل بيستنى حد يرشحه. اللي بيقول «أنا أجرب» بيدخل، وبيطلع بمهارة الشيفت الجاي محتاجها."
+            },
+            {
+              "t": "p",
+              "en": "The floor is short an inspector. The one who says I will try it learns the job. The one who waits to be nominated stays a dealer for three more years, and calls it bad luck.",
+              "ar": "الأرض ناقصة إنسپكتور. اللي بيقول «أنا أجرب» بيتعلم الشغل. اللي بيستنى حد يرشحه بيفضل ديلر تلات سنين كمان، ويسميها حظ وحش."
+            },
+            {
+              "t": "p",
+              "en": "You get turned down for a promotion. The justifier says it was connections. The one who asks what is missing in my file gets an answer he can use. Both of them might be right. Only one of them walks out with something.",
+              "ar": "اترفضت من ترقية. المبرر بيقول «الواسطة». اللي بيسأل «إيه اللي ناقص في ملفي؟» بياخد جواب يقدر يستخدمه. الاتنين ممكن يكونوا صح. واحد بس بيمشي وهو معاه حاجة."
+            },
+            {
+              "t": "p",
+              "en": "And before you say there are no chances here, write down three chances you saw last month and did not ask about. That list is usually the answer.",
+              "ar": "وقبل ما تقول «مفيش فرص هنا»، اكتب تلات فرص شفتها الشهر اللي فات ومسألتش عنها. اللستة دي غالبًا هي الجواب."
+            },
+            {
+              "t": "p",
+              "en": "One thing that is not hesitation: on the table, a clear cheat, a wrong payout you can see. There the decision takes a second, and calling the inspector is not thinking it over.",
+              "ar": "وحاجة واحدة مش تردد: على الطربيزة، غش واضح، أو دفعة غلط إنت شايفها. ساعتها القرار بياخد ثانية، ونده الإنسپكتور مش تفكير."
+            },
+            {
+              "t": "h",
+              "en": "Further than that",
+              "ar": "أبعد من كده"
+            },
+            {
+              "t": "p",
+              "en": "Hesitation builds on itself. Every chance you let go makes the next one harder, because your head has learned that trying hurts. After a year, the hesitation is not a decision any more, it is a habit you do not notice.",
+              "ar": "التردد بيتبني على نفسه. كل فرصة بتسيبها بتخلي اللي بعدها أصعب، لأن دماغك اتعلمت إن المحاولة بتوجع. بعد سنة، التردد مش قرار، ده عادة إنت مش واخد بالك منها."
+            },
+            {
+              "t": "p",
+              "en": "The common mistake is thinking the reason protects you. It protects you from criticism for a minute and locks you in the same place for a year. The people around you stop offering, because they know the answer already.",
+              "ar": "الغلطة الشائعة إنك تفتكر إن التبرير بيحميك. بيحميك من النقد دقيقة، وبيحبسك في نفس المكان سنة. والناس اللي حواليك بيبطّلوا يعرضوا عليك حاجة، لأنهم عارفين الجواب خلاص."
+            },
+            {
+              "t": "p",
+              "en": "And there is a right kind of waiting. A decision that could cost you your money, something that touches someone's safety, a contract you do not understand. The difference between patience and hesitation is what you are collecting: patience collects information, hesitation collects time.",
+              "ar": "وفي نوع صح من الاستناه. قرار ممكن يضيّعلك فلوسك، أو حاجة بتلمس سلامة حد، أو عقد مش فاهمه. الفرق بين التريث والتردد هو إنت بتجمع إيه: التريث بيجمع معلومة، والتردد بيجمع وقت."
+            },
+            {
+              "t": "p",
+              "en": "And the third one is the hardest, because it waits without asking, and then feels the world was unfair. Two years of waiting is two years that are not on your CV, and nobody counts them for you.",
+              "ar": "والتالتة أصعب واحدة، لأنها بتستنى من غير ما تطلب، وبعدها بتحس إن الدنيا ظلمتها. سنتين استناه هما سنتين مش موجودين في الـ CV، ومحدش هيعدّهم لك."
+            },
+            {
+              "t": "p",
+              "en": "The difference between you and the ones who went ahead is not the brain. They moved, got it wrong, learned, and moved again.",
+              "ar": "الفرق بينك وبين اللي سبقوك مش المخ. هما اتحركوا، وغلطوا، واتعلموا، واتحركوا تاني."
+            },
+            {
+              "t": "h",
+              "en": "Practise this week",
+              "ar": "جرّبها الأسبوع ده"
+            },
+            {
+              "t": "p",
+              "en": "Pick one thing you have been putting off, put a day and an hour on it, and do it this week even if it comes out incomplete. Then write one line: which was harder, starting or doing?",
+              "ar": "اختار حاجة واحدة كنت بتأجلها، حددلها يوم وساعة، ونفّذها الأسبوع ده ولو طلعت ناقصة. وبعدها اكتب سطر واحد: إيه اللي كان أصعب، البداية ولا التنفيذ؟"
+            }
+          ],
+          "quiz": [
+            {
+              "q": {
+                "en": "They ask for volunteers to train on a new game. Who gains?",
+                "ar": "طلبوا متطوعين للتدريب على لعبة جديدة. مين اللي بيكسب؟"
+              },
+              "o": [
+                {
+                  "en": "The one who waits to be picked",
+                  "ar": "اللي بيستنى يترشح"
+                },
+                {
+                  "en": "The one who says I will try and walks in",
+                  "ar": "اللي بيقول «أنا أجرب» ويدخل"
+                },
+                {
+                  "en": "The one who says there is no time",
+                  "ar": "اللي بيقول مفيش وقت"
+                },
+                {
+                  "en": "The one who waits for a free day",
+                  "ar": "اللي بيستنى يوم فاضي"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The one who moves comes out with the skill the next shift needs.",
+                "ar": "اللي بيتحرك بيطلع بمهارة الشيفت الجاي محتاجها."
+              }
+            },
+            {
+              "q": {
+                "en": "You were turned down for a promotion. Which reaction gets you something?",
+                "ar": "اترفضت من ترقية. أنهي رد بيجيبلك حاجة؟"
+              },
+              "o": [
+                {
+                  "en": "It was connections",
+                  "ar": "«الواسطة»"
+                },
+                {
+                  "en": "What is missing in my file?",
+                  "ar": "«إيه اللي ناقص في ملفي؟»"
+                },
+                {
+                  "en": "Go quiet and stay upset",
+                  "ar": "تسكت وتزعل"
+                },
+                {
+                  "en": "Say the place is unfair and leave",
+                  "ar": "تقول المكان ظالم وتخلع"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "The question gets an answer you can use; the reason closes the door.",
+                "ar": "السؤال بيجيب جواب تقدر تستخدمه، والتبرير بيقفل الباب."
+              }
+            },
+            {
+              "q": {
+                "en": "What separates patience from hesitation?",
+                "ar": "إيه الفرق بين التريث والتردد؟"
+              },
+              "o": [
+                {
+                  "en": "There is no difference",
+                  "ar": "مفيش فرق"
+                },
+                {
+                  "en": "Patience collects information, hesitation collects time",
+                  "ar": "التريث بيجمع معلومة، والتردد بيجمع وقت"
+                },
+                {
+                  "en": "Patience is slower",
+                  "ar": "التريث أبطأ"
+                },
+                {
+                  "en": "Hesitation is smarter",
+                  "ar": "التردد أذكى"
+                }
+              ],
+              "a": 1,
+              "why": {
+                "en": "One has a reason behind it, the other has fear.",
+                "ar": "واحد وراه سبب، والتاني وراه خوف."
+              }
+            },
+            {
+              "q": {
+                "en": "What does the justifier actually do to himself?",
+                "ar": "المبرر بيعمل في نفسه إيه فعلًا؟"
+              },
+              "o": [
+                {
+                  "en": "He protects himself from criticism for a minute and locks himself in place for a year",
+                  "ar": "بيحمي نفسه من النقد دقيقة، وبيحبس نفسه مكانه سنة"
+                },
+                {
+                  "en": "He learns faster",
+                  "ar": "بيتعلم أسرع"
+                },
+                {
+                  "en": "He gets more chances",
+                  "ar": "بياخد فرص أكتر"
+                },
+                {
+                  "en": "He improves",
+                  "ar": "بيتحسن"
+                }
+              ],
+              "a": 0,
+              "why": {
+                "en": "And people stop offering him anything, because they know the answer already.",
+                "ar": "والناس بيبطّلوا يعرضوا عليه حاجة، لأنهم عارفين الجواب خلاص."
+              }
+            },
+            {
+              "q": {
+                "en": "What separates you from the ones who went ahead?",
+                "ar": "الفرق بينك وبين اللي سبقوك إيه؟"
+              },
+              "o": [
+                {
+                  "en": "The brain",
+                  "ar": "المخ"
+                },
+                {
+                  "en": "Luck",
+                  "ar": "الحظ"
+                },
+                {
+                  "en": "They moved, got it wrong, and learned",
+                  "ar": "إنهم اتحركوا وغلطوا واتعلموا"
+                },
+                {
+                  "en": "Money",
+                  "ar": "الفلوس"
+                }
+              ],
+              "a": 2,
+              "why": {
+                "en": "Movement and learning, not the brain, is the difference.",
+                "ar": "الحركة والتعلم هو الفرق، مش المخ."
               }
             }
           ]
