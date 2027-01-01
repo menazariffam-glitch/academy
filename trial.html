@@ -213,6 +213,7 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
 <script>
 (function () {
   var SHEET_ID = '1Lp9IbAshWHwb3AOuq0UESOPlw-OgD0ws5TMPokbSHEo';
+  var LESSONS_API = 'https://script.google.com/macros/s/AKfycbwsnueUIEevuwOoqpjtDUQnECtoRdWcSV7sUsuC8VRkyrIMm_mek4Typ3LMrhW2j0tD/exec';
   var TAB_LESSONS = '%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B3';
   var TAB_QS = '%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9';
 
@@ -242,7 +243,7 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
     window[cb] = function (res) { done(null, res); };
     var s = document.createElement('script');
     s.onerror = function () { done(new Error('lessons api failed')); };
-    s.src = (window.API_URL || '') + '?action=lessons&callback=' + cb + '&_=' + Date.now();
+    s.src = LESSONS_API + '?action=lessons&callback=' + cb + '&_=' + Date.now();
     document.head.appendChild(s);
   }
 
