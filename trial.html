@@ -364,9 +364,33 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
 
 <script>
 (function () {
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { }); });
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
+
+  /* ---- service worker: works offline, updates as soon as the network is back ---- */
+  var reloading = false;
+  function reloadNow() { if (reloading) return; reloading = true; location.reload(); }
+  function showUpdate() {
+    if (document.getElementById('ca-update')) return;
+    var b = document.createElement('button');
+    b.id = 'ca-update'; b.type = 'button'; b.textContent = '\u062a\u062d\u062f\u064a\u062b \u062c\u0627\u0647\u0632 \u2014 \u0627\u0636\u063a\u0637';
+    b.style.cssText = 'position:fixed;z-index:71;inset-inline-start:14px;bottom:104px;background:#2fa86a;color:#06210f;border:0;border-radius:999px;padding:10px 16px;font:700 13px/1 Tahoma,Arial,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.45);cursor:pointer';
+    b.onclick = reloadNow;
+    document.body.appendChild(b);
   }
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(function () { });
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      var home = true;
+      try { home = !window.__ca || !__ca.S || !__ca.S.view || __ca.S.view.name === 'home'; } catch (e) { home = true; }
+      if (home) reloadNow(); else showUpdate();
+    });
+    window.addEventListener('online', function () {
+      navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update(); }).catch(function () { });
+    });
+  }
+
+  /* ---- install button ---- */
   var deferred = null, btn = null;
   function makeBtn() {
     btn = document.createElement('button');
@@ -387,8 +411,6 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
   });
   window.addEventListener('appinstalled', function () { if (btn) btn.style.display = 'none'; });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', makeBtn); else makeBtn();
-  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
   if (isIOS && !standalone) {
     window.addEventListener('load', function () {
       setTimeout(function () {
