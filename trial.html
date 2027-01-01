@@ -345,7 +345,7 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
 
   function fail(e) {
     var bar = document.getElementById('sheetbar');
-    if (bar) { bar.style.background = '#5a1e22'; bar.textContent = 'الشيت مش مقروء دلوقتي — التطبيق شغال بالنصوص المحفوظة'; }
+    if (bar) { bar.style.background = '#5a1e22'; bar.textContent = 'الشيت مش مقروء دلوقتي — التطبيق شغال بالنصوص المحفوظة · ' + String((e && e.message) || e || ''); }
     loadApp();
   }
 
