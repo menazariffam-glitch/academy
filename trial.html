@@ -244,12 +244,10 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
   }
 
   function apiLessons(done) {
-    var cb = 'caLessons' + Date.now();
-    window[cb] = function (res) { done(null, res); };
-    var s = document.createElement('script');
-    s.onerror = function () { done(new Error('lessons api failed')); };
-    s.src = LESSONS_API + '?action=lessons&callback=' + cb + '&_=' + Date.now();
-    document.head.appendChild(s);
+    fetch(LESSONS_API + '?action=lessons', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('lessons api ' + r.status);
+      return r.json();
+    }).then(function (j) { done(null, j); }).catch(function (e) { done(e); });
   }
 
   function blocks(text) {
