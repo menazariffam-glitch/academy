@@ -6,6 +6,11 @@
 <meta name="theme-color" content="#0f1216">
 <title>Casino Academy</title>
 <meta name="description" content="Casino Academy - learning and communications for casino staff. Created by Mina Fam.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Casino Academy">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1216'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d4af37'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -209,5 +214,45 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
 <script src="config.js?v=1.12.0"></script>
 <script src="content.js?v=1.12.0"></script>
 <script src="app.js?v=1.12.0"></script>
+<script>
+(function () {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { }); });
+  }
+  var deferred = null, btn = null;
+  function makeBtn() {
+    btn = document.createElement('button');
+    btn.id = 'ca-install';
+    btn.type = 'button';
+    btn.textContent = '\u2b07 \u062b\u0628\u0651\u062a \u0627\u0644\u062a\u0637\u0628\u064a\u0642';
+    btn.style.cssText = 'position:fixed;z-index:70;inset-inline-end:14px;bottom:74px;background:#d4af37;color:#1a1408;border:0;border-radius:999px;padding:10px 16px;font:700 13px/1 Tahoma,Arial,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.45);cursor:pointer;display:none';
+    btn.onclick = function () {
+      if (!deferred) { btn.style.display = 'none'; return; }
+      deferred.prompt();
+      deferred.userChoice.then(function () { deferred = null; btn.style.display = 'none'; });
+    };
+    document.body.appendChild(btn);
+  }
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); deferred = e;
+    if (btn) btn.style.display = 'block';
+  });
+  window.addEventListener('appinstalled', function () { if (btn) btn.style.display = 'none'; });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', makeBtn); else makeBtn();
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
+  if (isIOS && !standalone) {
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (btn && btn.style.display !== 'block') {
+          btn.textContent = '\u2b07 \u062b\u0628\u0651\u062a: \u0634\u0627\u0631\u0643 \u2190 \u0625\u0636\u0627\u0641\u0629 \u0644\u0644\u0634\u0627\u0634\u0629';
+          btn.style.display = 'block';
+          btn.onclick = function () { btn.style.display = 'none'; };
+        }
+      }, 2500);
+    });
+  }
+})();
+</script>
 </body>
 </html>
