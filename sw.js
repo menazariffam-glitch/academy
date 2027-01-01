@@ -17,7 +17,7 @@
    off for the worker; it never writes anything.
 */
 
-var CACHE = 'ca-shell-v1';
+var CACHE = 'ca-shell-v2';
 var SHELL = ['./', './index.html', './app.js', './content.js', './config.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 var TEST_OFFLINE = false;
 
@@ -42,6 +42,8 @@ self.addEventListener('message', function (e) {
 
 function offline() { return TEST_OFFLINE; }
 
+function canonical(u) { var x = new URL(u); return x.origin + x.pathname; }
+
 function isApi(url) { return /(^|\.)script\.google\.com$/.test(url.host); }
 
 function normalize(url) {
@@ -65,14 +67,17 @@ function networkFirstShell(req) {
   return fetch(req).then(function (res) {
     if (res && res.ok) {
       var copy = res.clone();
-      caches.open(CACHE).then(function (c) { c.put(req, copy); }).catch(function () { });
+      caches.open(CACHE).then(function (c) { c.put(canonical(req.url), copy); }).catch(function () { });
     }
     return res;
   }).catch(function () { return fromCache(req); });
 }
 
 function fromCache(req) {
-  return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+  return caches.match(canonical(req.url)).then(function (hit) {
+    if (hit) return hit;
+    return caches.match(req, { ignoreSearch: true });
+  }).then(function (hit) {
     if (hit) return hit;
     if (req.mode === 'navigate') {
       return caches.match('./index.html', { ignoreSearch: true }).then(function (page) {
