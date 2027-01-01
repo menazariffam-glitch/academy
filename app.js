@@ -132,6 +132,62 @@ function api(params) {
   });
 }
 
+/* ---------------- offline queue ---------------- */
+var QUEUE_KEY = 'ca.queue';
+
+function queueRead() {
+  try { return JSON.parse(localStorage.getItem(QUEUE_KEY) || '[]'); } catch (e) { return []; }
+}
+function queueWrite(q) {
+  try { localStorage.setItem(QUEUE_KEY, JSON.stringify(q)); } catch (e) { }
+}
+function queueWho() { return (S.user && S.user.id) || ''; }
+
+function queueAdd(item) {
+  var q = queueRead();
+  q = q.filter(function (x) {
+    if (x.who !== item.who) return true;
+    if (item.action === 'lesson') return !(x.action === 'lesson' && x.course === item.course && x.lesson === item.lesson);
+    return !(x.action === 'quiz' && x.course === item.course);
+  });
+  q.push(item);
+  queueWrite(q);
+}
+
+var flushing = false;
+function queueCount() {
+  var who = queueWho();
+  return queueRead().filter(function (x) { return x.who === who; }).length;
+}
+
+function queueFlush() {
+  if (flushing || !S.token) return Promise.resolve(0);
+  var who = queueWho();
+  var q = queueRead();
+  var item = null;
+  for (var i = 0; i < q.length; i++) { if (q[i].who === who) { item = q[i]; break; } }
+  if (!item) return Promise.resolve(0);
+  flushing = true;
+  var params = { action: item.action, token: S.token, course: item.course };
+  if (item.action === 'lesson') params.lesson = item.lesson;
+  else { params.score = item.score; params.total = item.total; }
+  return api(params).then(function (res) {
+    flushing = false;
+    var rest = queueRead().filter(function (x) { return !(x.who === item.who && x.action === item.action && x.course === item.course && (x.lesson || '') === (item.lesson || '')); });
+    queueWrite(rest);
+    if (res && res.ok && res.progress) { S.progress = res.progress; }
+    if (queueCount() > 0) return queueFlush().then(function (n) { return n + 1; });
+    return 1;
+  }).catch(function () { flushing = false; return 0; });
+}
+
+function queueAfterOnline() {
+  if (!queueCount()) return;
+  queueFlush().then(function (n) {
+    if (n > 0) { render(); toast(S.lang === 'ar' ? 'اتسجل اللي خلصته وأنت أوف لاين' : 'What you finished offline is saved'); }
+  });
+}
+
 function hashPass(pw) {
   if (window.crypto && crypto.subtle && crypto.subtle.digest) {
     try {
@@ -809,11 +865,16 @@ function viewLesson(id, n) {
       if (res && res.ok) {
         if (!S.progress[id]) S.progress[id] = { lessons: [], best: 0, attempts: 0 };
         if (!lessonDone(S.progress[id], ls.id)) S.progress[id].lessons.push(key);
+        queueFlush();
       }
       advance();
     }).catch(function () {
-      btn.disabled = false; btn.textContent = t('markDone');
-      toast(t('offline'));
+      /* no network: keep it here and send it when the connection is back */
+      queueAdd({ action: 'lesson', who: queueWho(), course: id, lesson: key, at: Date.now() });
+      if (!S.progress[id]) S.progress[id] = { lessons: [], best: 0, attempts: 0 };
+      if (!lessonDone(S.progress[id], ls.id)) S.progress[id].lessons.push(key);
+      toast(S.lang === 'ar' ? 'محفوظ على الجهاز، هيتسجل أول ما النت يرجع' : 'Saved on this device, it will sync when you are back online');
+      advance();
     });
   };
   function advance() {
@@ -887,7 +948,11 @@ function finishQuiz(c) {
   if (!S.progress[c.id]) S.progress[c.id] = { lessons: p.lessons || [], best: 0, attempts: 0 };
   if (score > S.progress[c.id].best) S.progress[c.id].best = score;
   S.progress[c.id].attempts = (S.progress[c.id].attempts || 0) + 1;
-  api({ action: 'quiz', token: S.token, course: c.id, score: score, total: c.quiz.length }).catch(function () { });
+  api({ action: 'quiz', token: S.token, course: c.id, score: score, total: c.quiz.length }).then(function (res) {
+    if (res && res.ok) queueFlush();
+  }).catch(function () {
+    queueAdd({ action: 'quiz', who: queueWho(), course: c.id, score: score, total: c.quiz.length, at: Date.now() });
+  });
   render();
 }
 
@@ -1143,10 +1208,12 @@ function boot() {
     }
     S.user = res.user; S.progress = res.progress || {}; S.messages = res.messages || []; S.unread = res.unread || 0;
     render();
+    queueAfterOnline();
   }).catch(function () { render(); });
 }
 
-window.__ca = { S: S, go: go, render: render, api: api };
+window.addEventListener('online', queueAfterOnline);
+window.__ca = { S: S, go: go, render: render, api: api, queue: queueRead, flush: queueFlush };
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
 else boot();
 
