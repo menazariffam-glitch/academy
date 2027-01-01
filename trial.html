@@ -237,12 +237,13 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
     return rows.filter(function (r) { return r.some(function (x) { return String(x).trim() !== ''; }); });
   }
 
-  function sheetTab(tab, done) {
-    var url = 'https://docs.google.com/spreadsheets/d/' + SHEET_ID + '/gviz/tq?tqx=out:csv&headers=1&sheet=' + tab + '&r=' + Math.random();
-    fetch(url, { cache: 'no-store' }).then(function (r) {
-      if (!r.ok) throw new Error('sheet ' + r.status);
-      return r.text();
-    }).then(function (t) { done(null, parseCsv(t)); }).catch(function (e) { done(e); });
+  function apiLessons(done) {
+    var cb = 'caLessons' + Date.now();
+    window[cb] = function (res) { done(null, res); };
+    var s = document.createElement('script');
+    s.onerror = function () { done(new Error('lessons api failed')); };
+    s.src = (window.API_URL || '') + '?action=lessons&callback=' + cb + '&_=' + Date.now();
+    document.head.appendChild(s);
   }
 
   function blocks(text) {
@@ -347,15 +348,10 @@ nav.tabs .nb{position:absolute;top:4px;inset-inline-end:calc(50% - 20px);min-wid
     loadApp();
   }
 
-  var lessons = null;
-  sheetTab(TAB_LESSONS, function (err, rows) {
-    if (err || !rows || !rows.length) return fail(err);
-    lessons = rows;
-    sheetTab(TAB_QS, function (err2, qrows) {
-      if (err2 || !qrows || !qrows.length) return fail(err2);
-      try { apply(build(lessons, qrows)); } catch (e) { return fail(e); }
-      loadApp();
-    });
+  apiLessons(function (err, res) {
+    if (err || !res || !res.ok || !res.lessons || !res.lessons.length) return fail(err || (res && res.error));
+    try { apply(build(res.lessons, res.questions || [])); } catch (e) { return fail(e); }
+    loadApp();
   });
 })();
 </script>
